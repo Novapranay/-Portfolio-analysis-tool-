@@ -1,0 +1,17 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      # downloads NAVs from MFapi.in on the first run (no API key needed)
+      - name: Warm the NAV cache
+        run: python -c "from agents.common import load_settings; from agents.a03_market_data import build_store; build_store(load_settings(), 'ci', None, offline=False)"
+      - run: python -m pytest -q
+      - name: Smoke run (200 paths, reference investor)
+        run: python run.py --persona p0 --quick --paths 200 --offline --batch ci

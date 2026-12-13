@@ -1,0 +1,264 @@
+{
+  "as_of": "2026-12-13",
+  "persona": {
+    "id": "a",
+    "name": "A Student, 19",
+    "short": "19, student, ₹1.5 lakh in a regular-plan fund, no income",
+    "age": 19.0,
+    "city": "Gandhinagar",
+    "occupation": "Engineering student",
+    "employment": "student",
+    "regime": "new",
+    "compare_regimes": false,
+    "resident": true,
+    "income": {},
+    "old_regime_deductions": {},
+    "deduction_detail_80C": {},
+    "expenses_annual": 120000.0,
+    "monthly_saving": 2500.0,
+    "saving_growth": 0.07,
+    "saving_start_age": null,
+    "saving_schedule": [
+      {
+        "from_age": 22,
+        "monthly": 15000
+      }
+    ],
+    "retirement_age": 60.0,
+    "life_expectancy": 90.0,
+    "retirement_spending_today": 600000.0,
+    "income_streams": [],
+    "risk": {
+      "ruin_limit": 0.1,
+      "liquidity_months": 1.0,
+      "life_cover_need": 0.0,
+      "existing_term_cover": 0.0,
+      "comfort": "high"
+    },
+    "ltcg_exemption_used_this_fy": 0.0,
+    "current_saving_allocation": {
+      "ci_flexi_regular": 1.0
+    },
+    "proposed_saving_allocation": {
+      "uti_nifty50_direct": 1.0
+    },
+    "direct_saving_allocation": {},
+    "chunked": 0,
+    "pension_scenarios": {},
+    "pension_case": null,
+    "advisor_note": "A cousin suggests moving to a direct index fund.",
+    "notes": [
+      "Gift of ₹1 lakh in June 2025, then a ₹2,500 monthly SIP."
+    ],
+    "assumptions": []
+  },
+  "holdings": [
+    {
+      "id": "ci_flexi_regular",
+      "name": "Flexi-cap fund, regular plan",
+      "product_type": "mutual_fund",
+      "fund_key": "ppfas_flexi_regular",
+      "value": 150000.0,
+      "cost_basis": 142500.0,
+      "buy_date": null,
+      "sip": {
+        "start": "2025-07-05",
+        "end": "2026-11-05",
+        "day": null,
+        "lump_sums": [
+          {
+            "date": "2025-06-15",
+            "amount": 100000
+          }
+        ]
+      },
+      "lots": [
+        {
+          "lot_id": "ci_flexi_regular-L001",
+          "buy_date": "2025-06-15",
+          "units": 1061.6151591771509,
+          "cost": 100000.0,
+          "value": 106161.51591771509,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L002",
+          "buy_date": "2025-07-05",
+          "units": 26.48231479898214,
+          "cost": 2500.0,
+          "value": 2648.2314798982143,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L003",
+          "buy_date": "2025-08-05",
+          "units": 26.39256626345069,
+          "cost": 2500.0,
+          "value": 2639.256626345069,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L004",
+          "buy_date": "2025-09-05",
+          "units": 26.303121885606778,
+          "cost": 2500.0,
+          "value": 2630.312188560678,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L005",
+          "buy_date": "2025-10-05",
+          "units": 26.21685143798189,
+          "cost": 2500.0,
+          "value": 2621.685143798189,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L006",
+          "buy_date": "2025-11-05",
+          "units": 26.128002557486933,
+          "cost": 2500.0,
+          "value": 2612.8002557486934,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L007",
+          "buy_date": "2025-12-05",
+          "units": 26.042306476011067,
+          "cost": 2500.0,
+          "value": 2604.2306476011067,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L008",
+          "buy_date": "2026-01-05",
+          "units": 25.954049128198964,
+          "cost": 2500.0,
+          "value": 2595.4049128198963,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L009",
+          "buy_date": "2026-02-05",
+          "units": 25.86609088444088,
+          "cost": 2500.0,
+          "value": 2586.609088444088,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L010",
+          "buy_date": "2026-03-05",
+          "units": 25.78690097187422,
+          "cost": 2500.0,
+          "value": 2578.690097187422,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L011",
+          "buy_date": "2026-04-05",
+          "units": 25.699509193032846,
+          "cost": 2500.0,
+          "value": 2569.9509193032845,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L012",
+          "buy_date": "2026-05-05",
+          "units": 25.615218508015865,
+          "cost": 2500.0,
+          "value": 2561.5218508015864,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L013",
+          "buy_date": "2026-06-05",
+          "units": 25.528408560854412,
+          "cost": 2500.0,
+          "value": 2552.8408560854414,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L014",
+          "buy_date": "2026-07-05",
+          "units": 25.444679061243146,
+          "cost": 2500.0,
+          "value": 2544.4679061243146,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L015",
+          "buy_date": "2026-08-05",
+          "units": 25.35844707207798,
+          "cost": 2500.0,
+          "value": 2535.844707207798,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L016",
+          "buy_date": "2026-09-05",
+          "units": 25.272507323028613,
+          "cost": 2500.0,
+          "value": 2527.2507323028613,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L017",
+          "buy_date": "2026-10-05",
+          "units": 25.189617142583753,
+          "cost": 2500.0,
+          "value": 2518.961714258375,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L018",
+          "buy_date": "2026-11-05",
+          "units": 25.10424955797851,
+          "cost": 2500.0,
+          "value": 2510.42495579788,
+          "fmv_31jan2018": null
+        }
+      ],
+      "locked": false,
+      "params": {},
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "uti_nifty50_direct",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_savings",
+      "name": "Savings account",
+      "product_type": "cash",
+      "fund_key": null,
+      "value": 20000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": false,
+      "params": {
+        "rate": 0.025
+      },
+      "proposal": {
+        "action": "retain",
+        "targets": [],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    }
+  ],
+  "total_value": 170000.0,
+  "switchable_value": 150000.0,
+  "defaults_applied": [],
+  "sheet_total": 170000.0,
+  "source_file": "personas\\a_student_19.yaml"
+}

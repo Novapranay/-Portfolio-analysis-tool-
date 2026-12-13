@@ -1,0 +1,16 @@
+case_id,description,regime,age,mode,salary,business,other_slab,base_other_slab,stcg_equity,ltcg_equity,ltcg_other,ded_80C,ded_80D,ded_80TTB,expected_tax,working
+T01,Brief hand case: 9L equity LTCG on top of 30L salary,new,45,incremental,3000000,0,0,0,0,900000,0,0,0,0,100750,(900000-125000)*12.5% = 96875; +4% cess = 100750
+T02,New regime: taxable income exactly 12L is fully rebated,new,30,total,1275000,0,0,0,0,0,0,0,0,0,0,1275000-75000 = 1200000 <= 12L so rebate wipes slab tax
+T03,New regime: taxable 13L,new,30,total,1375000,0,0,0,0,0,0,0,0,0,78000,20000+40000+15000 = 75000; marginal relief limit 100000 not binding; +4% = 78000
+T04,New regime marginal relief just above 12L,new,30,total,1285000,0,0,0,0,0,0,0,0,0,10400,slab tax 61500 > income above 12L (10000) so tax = 10000; +4% = 10400
+T05,Rebate never reduces STCG tax,new,30,total,875000,0,0,0,100000,0,0,0,0,0,20800,slab 20000 rebated (total income 9L); STCG 20% of 1L = 20000; +4% = 20800
+T06,Student: unused basic exemption absorbs STCG,new,19,total,0,0,0,0,100000,0,0,0,0,0,0,no other income so 4L shortfall covers the 1L STCG
+T07,Student: big LTCG partly absorbed by shortfall,new,19,total,0,0,0,0,0,600000,0,0,0,0,9750,600000-125000 = 475000; less 400000 shortfall = 75000 at 12.5% = 9375; +4% = 9750
+T08,Old regime salaried 30L with 80C and 80D,old,45,total,3000000,0,0,0,0,0,0,150000,25000,0,670800,taxable 30L-50k-1.5L-25k = 27.75L; 12500+100000+532500 = 645000; +4% = 670800
+T09,Old regime senior: pension plus FD interest with 80TTB,old,62,total,600000,0,200000,0,0,0,0,0,0,50000,52000,taxable 6L-50k+2L-50k = 7L; senior bands 10000+40000 = 50000; +4% = 52000
+T10,New regime business 80L: 10% surcharge,new,36,total,0,8000000,0,0,0,0,0,0,0,0,2265120,300000+30% of 56L = 1980000; +10% = 2178000; +4% = 2265120
+T11,New regime 2.5Cr salary: 25% surcharge on slab but 15% cap on LTCG,new,40,total,25075000,0,0,0,0,1000000,0,0,0,0,9334812.5,slab 7080000 + LTCG 109375; surcharge 1770000 + 16406.25; +4% = 9334812.5
+T12,Debt-fund gain at slab on top of 30L salary,new,45,incremental,3000000,0,200000,0,0,0,0,0,0,0,62400,30% of 2L = 60000; +4% = 62400
+T13,Marginal relief at the 50L surcharge threshold,new,45,total,0,5050000,0,0,0,0,0,0,0,0,1175200,without relief 1204500; capped at tax on 50L (1080000) + 50000 = 1130000; +4% = 1175200
+T14,Gold long-term gain at 12.5% (no exemption),new,45,incremental,3000000,0,0,0,0,0,300000,0,0,0,39000,12.5% of 3L = 37500; +4% = 39000
+T15,Old regime rebate at 5L taxable,old,30,total,550000,0,0,0,0,0,0,0,0,0,0,taxable 5L; tax 12500 fully rebated

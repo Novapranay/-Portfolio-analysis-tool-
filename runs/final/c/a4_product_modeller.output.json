@@ -1,0 +1,92 @@
+{
+  "m_slab": 0.3432,
+  "models": {
+    "ci_flexi_regular": {
+      "kind": "mutual_fund",
+      "value_today": 4000000.0,
+      "describe": {
+        "fund": "ppfas_flexi_regular",
+        "TER": "1.33%",
+        "asset driver": "equity_active",
+        "tax class": "equity",
+        "exit load": "ppfas_flexi",
+        "lots": 93,
+        "cost": "₹22,00,000"
+      },
+      "mc_spec": {
+        "id": "ci_flexi_regular",
+        "kind": "mutual_fund",
+        "value": 4000000.0,
+        "cost": 2200000.0,
+        "driver": "equity_active",
+        "ter": 0.0133,
+        "tax_kind": "equity",
+        "fund_key": "ppfas_flexi_regular",
+        "liquid_from": null
+      }
+    },
+    "ci_fd": {
+      "kind": "fd",
+      "value_today": 6000000.0,
+      "describe": {
+        "rate": "7.25%",
+        "post-tax rate": "4.76%",
+        "months to maturity": 4,
+        "penalty": "1.0%"
+      },
+      "mc_spec": {
+        "id": "ci_fd",
+        "kind": "fd",
+        "value": 6000000.0,
+        "cost": 6000000.0,
+        "driver": "fixed",
+        "rate": 0.0725,
+        "ter": 0.0,
+        "tax_kind": "interest",
+        "liquid_from": null,
+        "matures_in_months": 4,
+        "renew": true
+      }
+    },
+    "ci_gold_physical": {
+      "kind": "gold_physical",
+      "value_today": 1500000.0,
+      "describe": {
+        "buy-back deduction": "3.0%",
+        "storage a year": "₹6,000",
+        "cost": "₹6,00,000"
+      },
+      "mc_spec": {
+        "id": "ci_gold_physical",
+        "kind": "gold_physical",
+        "value": 1500000.0,
+        "cost": 600000.0,
+        "driver": "gold",
+        "ter": 0.004,
+        "tax_kind": "gold",
+        "liquid_from": null,
+        "exit_cost": 0.03
+      }
+    },
+    "ci_property": {
+      "kind": "real_estate",
+      "value_today": 76000000.0,
+      "describe": {
+        "growth": "inflation + 1% real (approximate)",
+        "liquid": "no"
+      },
+      "mc_spec": {
+        "id": "ci_property",
+        "kind": "real_estate",
+        "value": 76000000.0,
+        "cost": 76000000.0,
+        "driver": "real_estate",
+        "ter": 0.0,
+        "tax_kind": "exempt",
+        "liquid_from": "never",
+        "financial": false
+      }
+    }
+  },
+  "endowments": {}
+}

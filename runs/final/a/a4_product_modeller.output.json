@@ -1,0 +1,48 @@
+{
+  "m_slab": 0.0,
+  "models": {
+    "ci_flexi_regular": {
+      "kind": "mutual_fund",
+      "value_today": 150000.0,
+      "describe": {
+        "fund": "ppfas_flexi_regular",
+        "TER": "1.33%",
+        "asset driver": "equity_active",
+        "tax class": "equity",
+        "exit load": "ppfas_flexi",
+        "lots": 18,
+        "cost": "₹1,42,500"
+      },
+      "mc_spec": {
+        "id": "ci_flexi_regular",
+        "kind": "mutual_fund",
+        "value": 150000.0,
+        "cost": 142500.0,
+        "driver": "equity_active",
+        "ter": 0.0133,
+        "tax_kind": "equity",
+        "fund_key": "ppfas_flexi_regular",
+        "liquid_from": null
+      }
+    },
+    "ci_savings": {
+      "kind": "cash",
+      "value_today": 20000.0,
+      "describe": {
+        "rate": "2.50%"
+      },
+      "mc_spec": {
+        "id": "ci_savings",
+        "kind": "cash",
+        "value": 20000.0,
+        "cost": 20000.0,
+        "driver": "fixed",
+        "rate": 0.025,
+        "ter": 0.0,
+        "tax_kind": "interest",
+        "liquid_from": null
+      }
+    }
+  },
+  "endowments": {}
+}

@@ -1,0 +1,60 @@
+{
+  "case_id": "b_ops",
+  "persona": "b",
+  "regime": "new",
+  "pension_case": "ops",
+  "pick": "stay",
+  "why": [
+    "Failed a gate: advisor_full_switch (liquidity), chunked (liquidity)."
+  ],
+  "audit_passed": true,
+  "failures": 0,
+  "warnings": 1,
+  "flips": [],
+  "thresholds": {
+    "equity_shift": null
+  },
+  "objective": {
+    "stay": 9322239.648375534,
+    "advisor_full_switch": 7031732.473724296,
+    "new_money_only": 7980455.383256033,
+    "selective_switch": 7603720.946542995,
+    "tax_smart": 7804790.193745104,
+    "chunked": 7025752.683383066
+  },
+  "ruin": {
+    "stay": 0.0,
+    "advisor_full_switch": 0.0,
+    "new_money_only": 0.0,
+    "selective_switch": 0.0,
+    "tax_smart": 0.0,
+    "chunked": 0.0
+  },
+  "regime_cmp": {
+    "tax_new": 0.0,
+    "tax_old": 70803.2,
+    "better": "new",
+    "lost_80c_on_surrender": 0.0,
+    "notes": [
+      "The new regime costs ₹70,803 less tax a year for this person today."
+    ]
+  },
+  "commission": {
+    "now_per_year": 1250.0,
+    "after_per_year": 6263.6868,
+    "term_first_year": 2700.0,
+    "lifetime": {
+      "stay": 6592.684577693644,
+      "advisor_full_switch": 1429877.166939931,
+      "new_money_only": 768795.3782271973,
+      "selective_switch": 6592.684577693644,
+      "tax_smart": 6592.684577693644,
+      "chunked": 1425240.6211022814
+    },
+    "notes": [
+      "Advisor/distributor earns about ₹1,250 a year from what you hold today; after the advisor's proposal about ₹6,264 a year, plus ~₹2,700 first-year term-insurance commission.",
+      "CONFLICT FLAG: the proposal increases what the advisor earns from you.",
+      "Lifetime commission (median path, today's rupees): stay ₹0.1 L, advisor_full_switch ₹14.3 L, new_money_only ₹7.7 L, selective_switch ₹0.1 L, tax_smart ₹0.1 L, chunked ₹14.3 L."
+    ]
+  }
+}

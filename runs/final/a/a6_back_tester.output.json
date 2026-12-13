@@ -1,0 +1,109 @@
+{
+  "pairs": {
+    "ci_flexi_regular": {
+      "ci": "ppfas_flexi_regular",
+      "pi": "uti_nifty50_direct 100%",
+      "switch_cost_frac": 0.011931537076129848,
+      "windows": {
+        "1": {
+          "n_windows": 151,
+          "first_start": "2013-05-31",
+          "last_start": "2025-11-30",
+          "median_cagr_ci": 0.15690260849312931,
+          "median_cagr_pi": 0.11581708317690476,
+          "median_vol_ci": 0.096668492633564,
+          "median_vol_pi": 0.1293986493558157,
+          "worst_mdd_ci": -0.23229303343847207,
+          "worst_mdd_pi": -0.29352885539162754,
+          "switch_won_share": 0.15894039735099338,
+          "median_advantage": -0.05333221814544367,
+          "worst_advantage": -0.2659152257992323,
+          "best_advantage": 0.12558960557735138,
+          "median_break_even_months": 8.5,
+          "never_broke_even_share": 0.8410596026490066,
+          "synthetic_share": 0.0,
+          "latest": {
+            "start": "2025-11-30",
+            "cagr_ci": 0.0229445088978244,
+            "cagr_pi": 0.006244401721538839,
+            "advantage": -0.028706149563074188
+          }
+        },
+        "3": {
+          "n_windows": 127,
+          "first_start": "2013-05-31",
+          "last_start": "2023-11-30",
+          "median_cagr_ci": 0.1815437387946588,
+          "median_cagr_pi": 0.1299756476606837,
+          "median_vol_ci": 0.11214228941170606,
+          "median_vol_pi": 0.13573815791600963,
+          "worst_mdd_ci": -0.23229303343847207,
+          "worst_mdd_pi": -0.29352885539162754,
+          "switch_won_share": 0.07874015748031496,
+          "median_advantage": -0.23611155802473155,
+          "worst_advantage": -0.5814538140637651,
+          "best_advantage": 0.06297614826110444,
+          "median_break_even_months": 31.0,
+          "never_broke_even_share": 0.9212598425196851,
+          "synthetic_share": 0.0,
+          "latest": {
+            "start": "2023-11-30",
+            "cagr_ci": 0.12674468268501293,
+            "cagr_pi": 0.10121992193597262,
+            "advantage": -0.11096328715882788
+          }
+        },
+        "5": {
+          "n_windows": 103,
+          "first_start": "2013-05-31",
+          "last_start": "2021-11-30",
+          "median_cagr_ci": 0.18045858386025104,
+          "median_cagr_pi": 0.1340887992181865,
+          "median_vol_ci": 0.15622035085926728,
+          "median_vol_pi": 0.18898623386943086,
+          "worst_mdd_ci": -0.23229303343847207,
+          "worst_mdd_pi": -0.29352885539162754,
+          "switch_won_share": 0.0,
+          "median_advantage": -0.4684506706544035,
+          "worst_advantage": -1.0175489873961372,
+          "best_advantage": -0.13083664425818387,
+          "median_break_even_months": null,
+          "never_broke_even_share": 1.0,
+          "synthetic_share": 0.0,
+          "latest": {
+            "start": "2021-11-30",
+            "cagr_ci": 0.1209908474753223,
+            "cagr_pi": 0.10044657241064714,
+            "advantage": -0.17562418558176296
+          }
+        },
+        "10": {
+          "n_windows": 43,
+          "first_start": "2013-05-31",
+          "last_start": "2016-11-30",
+          "median_cagr_ci": 0.1787617144000737,
+          "median_cagr_pi": 0.13044275531187144,
+          "median_vol_ci": 0.13662069534648588,
+          "median_vol_pi": 0.16431003885584114,
+          "worst_mdd_ci": -0.23229303343847207,
+          "worst_mdd_pi": -0.29352885539162754,
+          "switch_won_share": 0.0,
+          "median_advantage": -1.9130019002679899,
+          "worst_advantage": -2.429196483790466,
+          "best_advantage": -1.3504420468438867,
+          "median_break_even_months": null,
+          "never_broke_even_share": 1.0,
+          "synthetic_share": 0.0,
+          "latest": {
+            "start": "2016-11-30",
+            "cagr_ci": 0.17215579306997575,
+            "cagr_pi": 0.13319096153549848,
+            "advantage": -1.4461432366495879
+          }
+        }
+      }
+    }
+  },
+  "index_vs_tri_gap": 0.0025884170363092984,
+  "last_full_month": "2026-11-30"
+}

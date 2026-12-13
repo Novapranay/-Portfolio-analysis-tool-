@@ -1,0 +1,74 @@
+{
+  "m_slab": 0.3588,
+  "models": {
+    "ci_active_regular": {
+      "kind": "mutual_fund",
+      "value_today": 15000000.0,
+      "describe": {
+        "fund": "icici_largecap_regular",
+        "TER": "1.60%",
+        "asset driver": "equity_active",
+        "tax class": "equity",
+        "exit load": "one_pct_1y",
+        "lots": 131,
+        "cost": "₹80,00,000",
+        "cost for tax (grandfathered)": "₹81,81,861"
+      },
+      "mc_spec": {
+        "id": "ci_active_regular",
+        "kind": "mutual_fund",
+        "value": 15000000.0,
+        "cost": 8181860.737325834,
+        "driver": "equity_active",
+        "ter": 0.016,
+        "tax_kind": "equity",
+        "fund_key": "icici_largecap_regular",
+        "liquid_from": null
+      }
+    },
+    "ci_liquid_regular": {
+      "kind": "mutual_fund",
+      "value_today": 5000000.0,
+      "describe": {
+        "fund": "hdfc_liquid_regular",
+        "TER": "0.30%",
+        "asset driver": "liquid",
+        "tax class": "debt_specified",
+        "exit load": "liquid_graded",
+        "lots": 1,
+        "cost": "₹44,00,000"
+      },
+      "mc_spec": {
+        "id": "ci_liquid_regular",
+        "kind": "mutual_fund",
+        "value": 5000000.0,
+        "cost": 4400000.0,
+        "driver": "liquid",
+        "ter": 0.003,
+        "tax_kind": "debt_slab",
+        "fund_key": "hdfc_liquid_regular",
+        "liquid_from": null
+      }
+    },
+    "ci_unlisted": {
+      "kind": "unlisted_shares",
+      "value_today": 20000000.0,
+      "describe": {
+        "growth": "14% with 30% extra volatility (approximate)",
+        "liquid": "no (locked)",
+        "cost": "₹1,00,00,000"
+      },
+      "mc_spec": {
+        "id": "ci_unlisted",
+        "kind": "unlisted_shares",
+        "value": 20000000.0,
+        "cost": 10000000.0,
+        "driver": "unlisted",
+        "ter": 0.0,
+        "tax_kind": "unlisted",
+        "liquid_from": "never"
+      }
+    }
+  },
+  "endowments": {}
+}

@@ -1,0 +1,157 @@
+{
+  "rulebook": "tax_FY2026-27.yaml",
+  "version": "2026-12-13.1",
+  "sha": "2bdbeb20ab6261c8",
+  "comparison_rulebook": "tax_FY2025-26.yaml",
+  "regime": "new",
+  "hand_case": {
+    "fy2026_27": 100750.0,
+    "fy2025_26": 100750.0
+  },
+  "persona_tax_now": {
+    "new": {
+      "regime": "new",
+      "age": 43.0,
+      "std_deduction": 75000,
+      "chapter_via": 0.0,
+      "slab_income": 837900.0,
+      "total_income": 837900.0,
+      "basic_exemption_shortfall_used": 0.0,
+      "tax_slab": 23790.0,
+      "tax_stcg_equity": 0.0,
+      "tax_ltcg_equity": 0.0,
+      "tax_ltcg_other": 0.0,
+      "rebate": 23790.0,
+      "marginal_relief_rebate": 0.0,
+      "surcharge_rate": 0.0,
+      "surcharge": 0.0,
+      "marginal_relief_surcharge": 0.0,
+      "before_cess": 0.0,
+      "cess": 0.0,
+      "total": 0.0
+    },
+    "old": {
+      "regime": "old",
+      "age": 43.0,
+      "std_deduction": 50000,
+      "chapter_via": 85000.0,
+      "slab_income": 777900.0,
+      "total_income": 777900.0,
+      "basic_exemption_shortfall_used": 0.0,
+      "tax_slab": 68080.0,
+      "tax_stcg_equity": 0.0,
+      "tax_ltcg_equity": 0.0,
+      "tax_ltcg_other": 0.0,
+      "rebate": 0.0,
+      "marginal_relief_rebate": 0.0,
+      "surcharge_rate": 0.0,
+      "surcharge": 0.0,
+      "marginal_relief_surcharge": 0.0,
+      "before_cess": 68080.0,
+      "cess": 2723.2000000000003,
+      "total": 70803.2
+    }
+  },
+  "marginal_rates_now": {
+    "slab": 0.0,
+    "stcg_equity": 0.208,
+    "ltcg_equity": 0.13,
+    "ltcg_other": 0.13
+  },
+  "rule_status_counts": {
+    "to_verify": 16,
+    "partly_checked": 11
+  },
+  "cases": [
+    {
+      "case": "T01",
+      "expected": "₹1,00,750",
+      "got": "₹1,00,750",
+      "result": "PASS"
+    },
+    {
+      "case": "T02",
+      "expected": "₹0",
+      "got": "₹0",
+      "result": "PASS"
+    },
+    {
+      "case": "T03",
+      "expected": "₹78,000",
+      "got": "₹78,000",
+      "result": "PASS"
+    },
+    {
+      "case": "T04",
+      "expected": "₹10,400",
+      "got": "₹10,400",
+      "result": "PASS"
+    },
+    {
+      "case": "T05",
+      "expected": "₹20,800",
+      "got": "₹20,800",
+      "result": "PASS"
+    },
+    {
+      "case": "T06",
+      "expected": "₹0",
+      "got": "₹0",
+      "result": "PASS"
+    },
+    {
+      "case": "T07",
+      "expected": "₹9,750",
+      "got": "₹9,750",
+      "result": "PASS"
+    },
+    {
+      "case": "T08",
+      "expected": "₹6,70,800",
+      "got": "₹6,70,800",
+      "result": "PASS"
+    },
+    {
+      "case": "T09",
+      "expected": "₹52,000",
+      "got": "₹52,000",
+      "result": "PASS"
+    },
+    {
+      "case": "T10",
+      "expected": "₹22,65,120",
+      "got": "₹22,65,120",
+      "result": "PASS"
+    },
+    {
+      "case": "T11",
+      "expected": "₹93,34,812",
+      "got": "₹93,34,812",
+      "result": "PASS"
+    },
+    {
+      "case": "T12",
+      "expected": "₹62,400",
+      "got": "₹62,400",
+      "result": "PASS"
+    },
+    {
+      "case": "T13",
+      "expected": "₹11,75,200",
+      "got": "₹11,75,200",
+      "result": "PASS"
+    },
+    {
+      "case": "T14",
+      "expected": "₹39,000",
+      "got": "₹39,000",
+      "result": "PASS"
+    },
+    {
+      "case": "T15",
+      "expected": "₹0",
+      "got": "₹0",
+      "result": "PASS"
+    }
+  ]
+}

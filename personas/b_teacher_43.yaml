@@ -1,0 +1,101 @@
+# Persona B: 43-year-old Madhya Pradesh state-government teacher.
+# Joined as a Shiksha Karmi BEFORE 2005 (confirmed by Pranay, Q14), so the
+# November 2026 MP High Court order may move him from state NPS to the old
+# pension scheme (OPS). OPS is modelled as the likely case, NPS as the
+# comparison (two pension scenarios, decision D19).
+# Cautious: moves money only in a few chunks, never all at once (Q11).
+
+sheet_total: 1470000
+
+persona:
+  id: b
+  name: "B Government teacher, 43"
+  short: "43, MP state teacher, ₹8.5 lakh salary, cautious, OPS likely"
+  age: 43
+  city: Bhopal
+  occupation: "Government school teacher, Madhya Pradesh (joined as Shiksha Karmi before 2005)"
+  employment: government
+  regime: new
+  compare_regimes: true
+  income:
+    salary: 850000               # ₹8-9 lakh (Pranay); under the ₹12 lakh rebate limit
+  old_regime_deductions:
+    sec_80C: 85000               # GPF/NPS employee share + LIC premium (assumption)
+  expenses_annual: 540000
+  monthly_saving: 8000           # (assumption) small, cautious
+  saving_growth: 0.05
+  retirement_age: 62             # MP teachers retire at 62 (High Court rulings citing FR 56)
+  life_expectancy: 90
+  retirement_spending_today: 380000   # 70% of today's spending
+  risk:
+    ruin_limit: 0.05             # cautious persona: tighter limit (Reasoning doc)
+    liquidity_months: 6
+    life_cover_need: 2500000     # (assumption) spouse and two children
+    existing_term_cover: 0
+    comfort: low
+  chunked: 6                     # moves money in at most 6 tranches
+  pension_case: ops
+  pension_scenarios:
+    ops:
+      kind: ops
+      label: "Old pension scheme (likely, after the Nov 2026 MP High Court order)"
+      pension_real_annual: 460000   # (assumption) 50% of last 10 months' basic + dearness relief ~= 45% of final gross; final gross ~₹10.3L in today's rupees
+      gpf_balance: 300000           # (assumption) employee contributions go to GPF under OPS
+      gpf_monthly: 5000
+      gpf_rate: 0.071
+      note: "Full pension needs 33 years' qualifying service; joining ~2004 and retiring at 62 gives ~41."
+    nps:
+      kind: nps
+      label: "State NPS (comparison: if the order is appealed or not applied to him)"
+      nps_balance: 1600000          # (assumption) corpus built since joining NPS
+      nps_monthly: 15600            # (assumption) employee 10% + state 14% of basic + DA
+      nps_contribution_growth: 0.06
+      nps_return: 0.085             # (approximate) government default scheme mix
+      annuity_rate: 0.065           # (approximate) annuity rate at 62, not inflation-linked
+  current_saving_allocation:
+    ci_fd: 1.0                   # new savings go into FDs today
+  proposed_saving_allocation:
+    icici_baf_regular: 1.0       # the advisor proposes a REGULAR balanced advantage fund
+  advisor_note: "A bank relationship manager proposes moving FDs into a regular-plan balanced advantage fund and surrendering the LIC policy."
+
+holdings:
+  - id: ci_fd
+    name: "Bank fixed deposits"
+    product_type: fd
+    value: 600000
+    params: {rate: 0.07, months_to_maturity: 10, premature_penalty: 0.01}
+    proposal:
+      action: switch
+      targets: [{fund_key: icici_baf_regular, share: 1.0}]
+
+  - id: ci_nsc
+    name: "Post-office NSC"
+    product_type: nsc
+    value: 200000
+    locked: true
+    params: {rate: 0.077, maturity_date: 2029-03-01, interest_taxable: true}
+
+  - id: ci_lic
+    name: "LIC endowment policy (20-year, 14 premiums paid)"
+    product_type: endowment
+    value: 450000                # surrender value (assumption)
+    params:
+      issue_date: 2013-03-10
+      term_years: 20
+      premiums_paid: 14
+      annual_premium: 25000
+      sum_assured: 500000
+      vested_bonus: 252000
+      bonus_per_1000: 36
+      final_additional_bonus: 25000
+      agent_commission_renewal: 0.05
+    proposal:
+      action: surrender_and_invest
+      targets: [{fund_key: icici_baf_regular, share: 1.0}]
+      term_cover: {sum_assured: 2500000, annual_premium: 9000, to_age: 62, premium_status: approximate}
+
+  - id: ci_savings
+    name: "Savings account"
+    product_type: cash
+    value: 220000
+    params: {rate: 0.025}

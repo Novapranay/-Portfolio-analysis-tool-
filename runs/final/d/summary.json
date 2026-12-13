@@ -1,0 +1,55 @@
+{
+  "case_id": "d",
+  "persona": "d",
+  "regime": "new",
+  "pension_case": null,
+  "pick": "same_fund_direct",
+  "why": [
+    "No strategy passes every gate. Among those that keep liquidity and life cover, same_fund_direct has the lowest chance of running out (32.0%). The real fix is spending or income, not a product switch (the sustainable spending level is reported below)."
+  ],
+  "audit_passed": true,
+  "failures": 0,
+  "warnings": 1,
+  "flips": [],
+  "thresholds": {},
+  "objective": {
+    "stay": 4469261.268063368,
+    "advisor_full_switch": 883469.6280635636,
+    "selective_switch": 4454238.862783619,
+    "tax_smart": 4713720.342434243,
+    "same_fund_direct": 4965667.717699929
+  },
+  "ruin": {
+    "stay": 0.803,
+    "advisor_full_switch": 0.46085,
+    "selective_switch": 0.33785,
+    "tax_smart": 0.3325,
+    "same_fund_direct": 0.3203
+  },
+  "regime_cmp": {
+    "tax_new": 412152.0,
+    "tax_old": 627952.0,
+    "better": "new",
+    "lost_80c_on_surrender": 0.0,
+    "notes": [
+      "The new regime costs ₹2,15,800 less tax a year for this person today."
+    ]
+  },
+  "commission": {
+    "now_per_year": 33000.0,
+    "after_per_year": 140713.8408951623,
+    "term_first_year": 0.0,
+    "lifetime": {
+      "stay": 606140.3813424631,
+      "advisor_full_switch": 3282812.427773896,
+      "selective_switch": 880145.5450494298,
+      "tax_smart": 882969.0211140809,
+      "same_fund_direct": 33687.32330617112
+    },
+    "notes": [
+      "Advisor/distributor earns about ₹33,000 a year from what you hold today; after the advisor's proposal about ₹1,40,714 a year.",
+      "CONFLICT FLAG: the proposal increases what the advisor earns from you.",
+      "Lifetime commission (median path, today's rupees): stay ₹6.1 L, advisor_full_switch ₹32.8 L, selective_switch ₹8.8 L, tax_smart ₹8.8 L, same_fund_direct ₹0.3 L."
+    ]
+  }
+}

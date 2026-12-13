@@ -1,0 +1,138 @@
+{
+  "m_slab": 0.0,
+  "models": {
+    "ci_fd": {
+      "kind": "fd",
+      "value_today": 600000.0,
+      "describe": {
+        "rate": "7.00%",
+        "post-tax rate": "7.00%",
+        "months to maturity": 10,
+        "penalty": "1.0%"
+      },
+      "mc_spec": {
+        "id": "ci_fd",
+        "kind": "fd",
+        "value": 600000.0,
+        "cost": 600000.0,
+        "driver": "fixed",
+        "rate": 0.07,
+        "ter": 0.0,
+        "tax_kind": "interest",
+        "liquid_from": null,
+        "matures_in_months": 10,
+        "renew": true
+      }
+    },
+    "ci_nsc": {
+      "kind": "nsc",
+      "value_today": 200000.0,
+      "describe": {
+        "rate": "7.70%",
+        "taxed": "interest at slab",
+        "unlocks": "2029-03-01"
+      },
+      "mc_spec": {
+        "id": "ci_nsc",
+        "kind": "nsc",
+        "value": 200000.0,
+        "cost": 200000.0,
+        "driver": "fixed",
+        "rate": 0.077,
+        "ter": 0.0,
+        "tax_kind": "interest",
+        "liquid_from": 27,
+        "monthly_contribution": 0,
+        "annual_contribution": 0,
+        "contribution_growth": 0
+      }
+    },
+    "ci_lic": {
+      "kind": "endowment",
+      "value_today": 450000.0,
+      "describe": {
+        "issue": "2013-03-10",
+        "term": 20,
+        "premiums paid": 14,
+        "premiums left": 6,
+        "premium": "₹25,000",
+        "maturity": "2033-03-10 (₹8,85,000)",
+        "implied return (IRR) from today": "7.16%",
+        "death cover": "₹7,52,000"
+      },
+      "mc_spec": {
+        "id": "ci_lic",
+        "kind": "endowment",
+        "value": 450000.0,
+        "cost": 450000.0,
+        "driver": "contract",
+        "rate": 0.07155556015186526,
+        "ter": 0.0,
+        "tax_kind": "exempt",
+        "liquid_from": "never",
+        "premiums": [
+          [
+            3,
+            25000.0
+          ],
+          [
+            15,
+            25000.0
+          ],
+          [
+            27,
+            25000.0
+          ],
+          [
+            39,
+            25000.0
+          ],
+          [
+            51,
+            25000.0
+          ],
+          [
+            63,
+            25000.0
+          ]
+        ],
+        "maturity": [
+          75,
+          885000.0
+        ],
+        "death_cover": 752000.0
+      }
+    },
+    "ci_savings": {
+      "kind": "cash",
+      "value_today": 220000.0,
+      "describe": {
+        "rate": "2.50%"
+      },
+      "mc_spec": {
+        "id": "ci_savings",
+        "kind": "cash",
+        "value": 220000.0,
+        "cost": 220000.0,
+        "driver": "fixed",
+        "rate": 0.025,
+        "ter": 0.0,
+        "tax_kind": "interest",
+        "liquid_from": null
+      }
+    }
+  },
+  "endowments": {
+    "ci_lic": {
+      "irr": 0.07155556015186526,
+      "maturity_value": 885000.0,
+      "maturity_date": "2033-03-10",
+      "fair_value_keep": 470474.22880697646,
+      "pv_paid_up": 406393.6556472907,
+      "pv_bonus_forfeited": 89784.64485230841,
+      "death_cover": 752000.0,
+      "premiums_left": 6,
+      "exempt": true
+    }
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "case": "p0_old",
+  "created": "2026-12-14T03:10:46",
+  "git_commit": null,
+  "python": "3.14.3",
+  "rulebook": "tax_FY2026-27.yaml",
+  "rulebook_version": "2026-12-13.1",
+  "rulebook_sha": "2bdbeb20ab6261c8",
+  "paths": 20000,
+  "seed": 42,
+  "quick": false,
+  "data": {
+    "icici_largecap_regular": {
+      "download_date": "2026-12-13",
+      "sha256": "49af945c5ce22214"
+    },
+    "icici_largecap_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "90cfd23388701d9b"
+    },
+    "uti_nifty50_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "74a1bcb50b469b85"
+    },
+    "uti_nifty50_regular": {
+      "download_date": "2026-12-13",
+      "sha256": "07b8eaa2678e19f4"
+    },
+    "hdfc_nifty50_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "e9fa72e46582c946"
+    },
+    "icici_baf_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "60704e8af7800c56"
+    },
+    "icici_baf_regular": {
+      "download_date": "2026-12-13",
+      "sha256": "1ac1c9e46457d017"
+    },
+    "hdfc_baf_regular": {
+      "download_date": "2026-12-13",
+      "sha256": "19e156409aa50f02"
+    },
+    "icici_corpbond_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "f55f9aa9fac59390"
+    },
+    "hdfc_corpbond_regular": {
+      "download_date": "2026-12-13",
+      "sha256": "70b00c5d202fa7d8"
+    },
+    "bharat_bond_2030_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "dfc63684df473605"
+    },
+    "hdfc_liquid_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "13cf7f4dbf3066c8"
+    },
+    "hdfc_liquid_regular": {
+      "download_date": "2026-12-13",
+      "sha256": "7a58b7a246a12ec5"
+    },
+    "sbi_gold_fof_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "591c90dd7d416d9e"
+    },
+    "sbi_gold_etf": {
+      "download_date": "2026-12-13",
+      "sha256": "13c47760a6e39a92"
+    },
+    "nippon_goldbees_etf": {
+      "download_date": "2026-12-13",
+      "sha256": "d60b29e813bae5df"
+    },
+    "kotak_arbitrage_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "86a4fc469ef87303"
+    },
+    "ppfas_flexi_regular": {
+      "download_date": "2026-12-13",
+      "sha256": "1c343872229338d3"
+    },
+    "ppfas_flexi_direct": {
+      "download_date": "2026-12-13",
+      "sha256": "94180af5652df5f5"
+    },
+    "cpi": {
+      "download_date": "2026-12-13",
+      "sha256": null
+    }
+  },
+  "settings": {
+    "as_of": "2026-12-13",
+    "rulebook": "tax_FY2026-27.yaml",
+    "comparison_rulebook": "tax_FY2025-26.yaml",
+    "monte_carlo": {
+      "paths": 20000,
+      "seed": 42,
+      "check_seed": 43,
+      "model": "bootstrap",
+      "block_months": 12,
+      "history_start": "2010-07-01",
+      "student_t_df": 5,
+      "sensitivity_paths": 5000,
+      "bisection_paths": 3000,
+      "liquidation_gain_real": "spending"
+    },
+    "cma": {
+      "equity": 0.115,
+      "equity_vol_note": "volatility comes from history, not from this file",
+      "debt": 0.0725,
+      "liquid": 0.0625,
+      "gold": 0.08,
+      "hybrid": 0.095,
+      "arbitrage": 0.065,
+      "inflation": 0.05,
+      "real_estate_real": 0.01,
+      "unlisted_equity": 0.14,
+      "unlisted_extra_vol": 0.3,
+      "active_alpha": 0.0,
+      "inflation_2026_fill": 0.035
+    },
+    "outcome_rule": {
+      "objective_age": 80,
+      "objective_percentile": 10,
+      "materiality": 0.03,
+      "tie_band": 0.02,
+      "default_ruin_limit": 0.1,
+      "default_liquidity_months": 6
+    },
+    "sensitivity": {
+      "equity_shift": [
+        -0.02,
+        0.02
+      ],
+      "inflation_shift": [
+        -0.01,
+        0.01
+      ],
+      "alpha": [
+        -0.01,
+        0.01
+      ],
+      "retirement_age_shift": [
+        -3,
+        3
+      ],
+      "ltcg_rate_shock": 0.15,
+      "slab_rate_shock": 0.05
+    },
+    "data": {
+      "cache_dir": "data/cache",
+      "mfapi_max_age_days": 7,
+      "max_gap_bdays": 5,
+      "jump_flag": 0.15,
+      "worldbank_cpi_url": "https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL.ZG?format=json&per_page=60"
+    },
+    "backtest": {
+      "windows_years": [
+        1,
+        3,
+        5,
+        10
+      ]
+    },
+    "risk_free_rate": 0.065
+  }
+}

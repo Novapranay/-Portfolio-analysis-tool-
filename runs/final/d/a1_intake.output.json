@@ -1,0 +1,915 @@
+{
+  "as_of": "2026-12-13",
+  "persona": {
+    "id": "d",
+    "name": "D Retired entrepreneur, 60",
+    "short": "60, retired, family-business pay, FD-heavy, withdrawals start now",
+    "age": 60.0,
+    "city": "Surat",
+    "occupation": "Retired textile and manufacturing entrepreneur",
+    "employment": "retired",
+    "regime": "new",
+    "compare_regimes": true,
+    "resident": true,
+    "income": {
+      "salary": 1200000.0
+    },
+    "old_regime_deductions": {
+      "sec_80D": 50000.0,
+      "sec_80TTB": 50000.0
+    },
+    "deduction_detail_80C": {},
+    "expenses_annual": 1800000.0,
+    "monthly_saving": 0.0,
+    "saving_growth": 0.05,
+    "saving_start_age": null,
+    "saving_schedule": [],
+    "retirement_age": 60.0,
+    "life_expectancy": 90.0,
+    "retirement_spending_today": 1800000.0,
+    "income_streams": [
+      {
+        "name": "Family business pay",
+        "start_age": 60.0,
+        "end_age": 72.0,
+        "annual_today": 1200000.0,
+        "indexed": true,
+        "taxable_as": "salary"
+      }
+    ],
+    "risk": {
+      "ruin_limit": 0.05,
+      "liquidity_months": 12.0,
+      "life_cover_need": 0.0,
+      "existing_term_cover": 0.0,
+      "comfort": "low"
+    },
+    "ltcg_exemption_used_this_fy": 0.0,
+    "current_saving_allocation": {},
+    "proposed_saving_allocation": {},
+    "direct_saving_allocation": {},
+    "chunked": 0,
+    "pension_scenarios": {},
+    "pension_case": null,
+    "advisor_note": "A distributor proposes moving FDs, the policy and the equity funds into a REGULAR balanced advantage fund, and gold into an ETF.",
+    "notes": [],
+    "assumptions": []
+  },
+  "holdings": [
+    {
+      "id": "ci_fd",
+      "name": "Senior-citizen bank FDs",
+      "product_type": "fd",
+      "fund_key": null,
+      "value": 18000000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": false,
+      "params": {
+        "rate": 0.075,
+        "months_to_maturity": 6,
+        "premature_penalty": 0.01
+      },
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "icici_baf_regular",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_lic",
+      "name": "LIC endowment maturing Dec 2027",
+      "product_type": "endowment",
+      "fund_key": null,
+      "value": 1950000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": false,
+      "params": {
+        "issue_date": "2007-12-20",
+        "term_years": 20,
+        "premiums_paid": 19,
+        "annual_premium": 100000,
+        "sum_assured": 1200000,
+        "vested_bonus": 1026000,
+        "bonus_per_1000": 45,
+        "final_additional_bonus": 150000,
+        "agent_commission_renewal": 0.05
+      },
+      "proposal": {
+        "action": "surrender_and_invest",
+        "targets": [
+          {
+            "fund_key": "icici_baf_regular",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_equity_regular",
+      "name": "Large-cap fund, regular plan (SIPs 2012-2019)",
+      "product_type": "mutual_fund",
+      "fund_key": "icici_largecap_regular",
+      "value": 4000000.0,
+      "cost_basis": 1500000.0,
+      "buy_date": null,
+      "sip": {
+        "start": "2012-04-05",
+        "end": "2019-03-05",
+        "day": null,
+        "lump_sums": []
+      },
+      "lots": [
+        {
+          "lot_id": "ci_equity_regular-L001",
+          "buy_date": "2012-04-05",
+          "units": 631.5566060447885,
+          "cost": 17857.14285714286,
+          "value": 63155.66060447885,
+          "fmv_31jan2018": 29465.18985518852
+        },
+        {
+          "lot_id": "ci_equity_regular-L002",
+          "buy_date": "2012-05-05",
+          "units": 627.1112902466564,
+          "cost": 17857.14285714286,
+          "value": 62711.12902466564,
+          "fmv_31jan2018": 29257.79423505793
+        },
+        {
+          "lot_id": "ci_equity_regular-L003",
+          "buy_date": "2012-06-05",
+          "units": 622.550665609207,
+          "cost": 17857.14285714286,
+          "value": 62255.0665609207,
+          "fmv_31jan2018": 29045.018896292542
+        },
+        {
+          "lot_id": "ci_equity_regular-L004",
+          "buy_date": "2012-07-05",
+          "units": 618.168739614795,
+          "cost": 17857.14285714286,
+          "value": 61816.8739614795,
+          "fmv_31jan2018": 28840.580719063535
+        },
+        {
+          "lot_id": "ci_equity_regular-L005",
+          "buy_date": "2012-08-05",
+          "units": 613.67314907475,
+          "cost": 17857.14285714286,
+          "value": 61367.314907474996,
+          "fmv_31jan2018": 28630.839537503914
+        },
+        {
+          "lot_id": "ci_equity_regular-L006",
+          "buy_date": "2012-09-05",
+          "units": 609.2102524142375,
+          "cost": 17857.14285714286,
+          "value": 60921.025241423755,
+          "fmv_31jan2018": 28422.623684566162
+        },
+        {
+          "lot_id": "ci_equity_regular-L007",
+          "buy_date": "2012-10-05",
+          "units": 604.9222251281308,
+          "cost": 17857.14285714286,
+          "value": 60492.222512813074,
+          "fmv_31jan2018": 28222.56633914366
+        },
+        {
+          "lot_id": "ci_equity_regular-L008",
+          "buy_date": "2012-11-05",
+          "units": 600.5229689728557,
+          "cost": 17857.14285714286,
+          "value": 60052.29689728557,
+          "fmv_31jan2018": 28017.3196255536
+        },
+        {
+          "lot_id": "ci_equity_regular-L009",
+          "buy_date": "2012-12-05",
+          "units": 596.2960885704252,
+          "cost": 17857.14285714286,
+          "value": 59629.60885704252,
+          "fmv_31jan2018": 27820.11507989494
+        },
+        {
+          "lot_id": "ci_equity_regular-L010",
+          "buy_date": "2013-01-05",
+          "units": 591.9595654125031,
+          "cost": 17857.14285714286,
+          "value": 59195.956541250314,
+          "fmv_31jan2018": 27617.795165992346
+        },
+        {
+          "lot_id": "ci_equity_regular-L011",
+          "buy_date": "2013-02-05",
+          "units": 587.6545793272865,
+          "cost": 17857.14285714286,
+          "value": 58765.45793272865,
+          "fmv_31jan2018": 27416.94661004223
+        },
+        {
+          "lot_id": "ci_equity_regular-L012",
+          "buy_date": "2013-03-05",
+          "units": 583.793120778646,
+          "cost": 17857.14285714286,
+          "value": 58379.3120778646,
+          "fmv_31jan2018": 27236.790772600845
+        },
+        {
+          "lot_id": "ci_equity_regular-L013",
+          "buy_date": "2013-04-05",
+          "units": 579.5475246122153,
+          "cost": 17857.14285714286,
+          "value": 57954.75246122153,
+          "fmv_31jan2018": 27038.713045450182
+        },
+        {
+          "lot_id": "ci_equity_regular-L014",
+          "buy_date": "2013-05-05",
+          "units": 575.468283349803,
+          "cost": 17857.14285714286,
+          "value": 57546.828334980295,
+          "fmv_31jan2018": 26848.39658432591
+        },
+        {
+          "lot_id": "ci_equity_regular-L015",
+          "buy_date": "2013-06-05",
+          "units": 571.2832290030958,
+          "cost": 17857.14285714286,
+          "value": 57128.32290030958,
+          "fmv_31jan2018": 26653.143427760464
+        },
+        {
+          "lot_id": "ci_equity_regular-L016",
+          "buy_date": "2013-07-05",
+          "units": 567.2621573544284,
+          "cost": 17857.14285714286,
+          "value": 56726.215735442835,
+          "fmv_31jan2018": 26465.540862265487
+        },
+        {
+          "lot_id": "ci_equity_regular-L017",
+          "buy_date": "2013-08-05",
+          "units": 563.1367815065373,
+          "cost": 17857.14285714286,
+          "value": 56313.67815065374,
+          "fmv_31jan2018": 26273.071998162595
+        },
+        {
+          "lot_id": "ci_equity_regular-L018",
+          "buy_date": "2013-09-05",
+          "units": 559.0414071767552,
+          "cost": 17857.14285714286,
+          "value": 55904.140717675524,
+          "fmv_31jan2018": 26082.00285091574
+        },
+        {
+          "lot_id": "ci_equity_regular-L019",
+          "buy_date": "2013-10-05",
+          "units": 555.1065016190472,
+          "cost": 17857.14285714286,
+          "value": 55510.65016190472,
+          "fmv_31jan2018": 25898.420352988578
+        },
+        {
+          "lot_id": "ci_equity_regular-L020",
+          "buy_date": "2013-11-05",
+          "units": 551.0695269591006,
+          "cost": 17857.14285714286,
+          "value": 55106.95269591006,
+          "fmv_31jan2018": 25710.075834607473
+        },
+        {
+          "lot_id": "ci_equity_regular-L021",
+          "buy_date": "2013-12-05",
+          "units": 547.1907328009619,
+          "cost": 17857.14285714286,
+          "value": 54719.073280096185,
+          "fmv_31jan2018": 25529.111206599686
+        },
+        {
+          "lot_id": "ci_equity_regular-L022",
+          "buy_date": "2014-01-05",
+          "units": 543.2113250368079,
+          "cost": 17857.14285714286,
+          "value": 54321.1325036808,
+          "fmv_31jan2018": 25343.452464121598
+        },
+        {
+          "lot_id": "ci_equity_regular-L023",
+          "buy_date": "2014-02-05",
+          "units": 539.2608572477016,
+          "cost": 17857.14285714286,
+          "value": 53926.08572477015,
+          "fmv_31jan2018": 25159.143912348532
+        },
+        {
+          "lot_id": "ci_equity_regular-L024",
+          "buy_date": "2014-03-05",
+          "units": 535.7173922251876,
+          "cost": 17857.14285714286,
+          "value": 53571.73922251876,
+          "fmv_31jan2018": 24993.824020775442
+        },
+        {
+          "lot_id": "ci_equity_regular-L025",
+          "buy_date": "2014-04-05",
+          "units": 531.8214235579175,
+          "cost": 17857.14285714286,
+          "value": 53182.142355791744,
+          "fmv_31jan2018": 24812.058118317538
+        },
+        {
+          "lot_id": "ci_equity_regular-L026",
+          "buy_date": "2014-05-05",
+          "units": 528.0781103642945,
+          "cost": 17857.14285714286,
+          "value": 52807.811036429455,
+          "fmv_31jan2018": 24637.414336775484
+        },
+        {
+          "lot_id": "ci_equity_regular-L027",
+          "buy_date": "2014-06-05",
+          "units": 524.2376978600357,
+          "cost": 17857.14285714286,
+          "value": 52423.76978600358,
+          "fmv_31jan2018": 24458.240399748844
+        },
+        {
+          "lot_id": "ci_equity_regular-L028",
+          "buy_date": "2014-07-05",
+          "units": 520.5477639760915,
+          "cost": 17857.14285714286,
+          "value": 52054.776397609145,
+          "fmv_31jan2018": 24286.087022833955
+        },
+        {
+          "lot_id": "ci_equity_regular-L029",
+          "buy_date": "2014-08-05",
+          "units": 516.7621154089529,
+          "cost": 17857.14285714286,
+          "value": 51676.21154089529,
+          "fmv_31jan2018": 24109.46809004451
+        },
+        {
+          "lot_id": "ci_equity_regular-L030",
+          "buy_date": "2014-09-05",
+          "units": 513.0039977161466,
+          "cost": 17857.14285714286,
+          "value": 51300.39977161466,
+          "fmv_31jan2018": 23934.133606552736
+        },
+        {
+          "lot_id": "ci_equity_regular-L031",
+          "buy_date": "2014-10-05",
+          "units": 509.39313409168994,
+          "cost": 17857.14285714286,
+          "value": 50939.31340916899,
+          "fmv_31jan2018": 23765.669242127628
+        },
+        {
+          "lot_id": "ci_equity_regular-L032",
+          "buy_date": "2014-11-05",
+          "units": 505.68860681938963,
+          "cost": 17857.14285714286,
+          "value": 50568.86068193896,
+          "fmv_31jan2018": 23592.83501261074
+        },
+        {
+          "lot_id": "ci_equity_regular-L033",
+          "buy_date": "2014-12-05",
+          "units": 502.12923378565995,
+          "cost": 17857.14285714286,
+          "value": 50212.923378565996,
+          "fmv_31jan2018": 23426.772934880144
+        },
+        {
+          "lot_id": "ci_equity_regular-L034",
+          "buy_date": "2015-01-05",
+          "units": 498.47753273928623,
+          "cost": 17857.14285714286,
+          "value": 49847.753273928625,
+          "fmv_31jan2018": 23256.403305941192
+        },
+        {
+          "lot_id": "ci_equity_regular-L035",
+          "buy_date": "2015-02-05",
+          "units": 494.85238844291797,
+          "cost": 17857.14285714286,
+          "value": 49485.238844291795,
+          "fmv_31jan2018": 23087.272678658406
+        },
+        {
+          "lot_id": "ci_equity_regular-L036",
+          "buy_date": "2015-03-05",
+          "units": 491.6007299808065,
+          "cost": 17857.14285714286,
+          "value": 49160.07299808065,
+          "fmv_31jan2018": 22935.566983534147
+        },
+        {
+          "lot_id": "ci_equity_regular-L037",
+          "buy_date": "2015-04-05",
+          "units": 488.02559676951205,
+          "cost": 17857.14285714286,
+          "value": 48802.559676951205,
+          "fmv_31jan2018": 22768.76961680545
+        },
+        {
+          "lot_id": "ci_equity_regular-L038",
+          "buy_date": "2015-05-05",
+          "units": 484.5905477581516,
+          "cost": 17857.14285714286,
+          "value": 48459.05477581516,
+          "fmv_31jan2018": 22608.507859881578
+        },
+        {
+          "lot_id": "ci_equity_regular-L039",
+          "buy_date": "2015-06-05",
+          "units": 481.06639562510395,
+          "cost": 17857.14285714286,
+          "value": 48106.6395625104,
+          "fmv_31jan2018": 22444.089008610077
+        },
+        {
+          "lot_id": "ci_equity_regular-L040",
+          "buy_date": "2015-07-05",
+          "units": 477.68033010389075,
+          "cost": 17857.14285714286,
+          "value": 47768.033010389074,
+          "fmv_31jan2018": 22286.112569935027
+        },
+        {
+          "lot_id": "ci_equity_regular-L041",
+          "buy_date": "2015-08-05",
+          "units": 474.20643206349666,
+          "cost": 17857.14285714286,
+          "value": 47420.64320634967,
+          "fmv_31jan2018": 22124.038316704085
+        },
+        {
+          "lot_id": "ci_equity_regular-L042",
+          "buy_date": "2015-09-05",
+          "units": 470.757797712718,
+          "cost": 17857.14285714286,
+          "value": 47075.7797712718,
+          "fmv_31jan2018": 21963.142737567963
+        },
+        {
+          "lot_id": "ci_equity_regular-L043",
+          "buy_date": "2015-10-05",
+          "units": 467.4442909656794,
+          "cost": 17857.14285714286,
+          "value": 46744.42909656794,
+          "fmv_31jan2018": 21808.55151889735
+        },
+        {
+          "lot_id": "ci_equity_regular-L044",
+          "buy_date": "2015-11-05",
+          "units": 464.04483383076695,
+          "cost": 17857.14285714286,
+          "value": 46404.483383076695,
+          "fmv_31jan2018": 21649.950296257826
+        },
+        {
+          "lot_id": "ci_equity_regular-L045",
+          "buy_date": "2015-12-05",
+          "units": 460.77857739211106,
+          "cost": 17857.14285714286,
+          "value": 46077.857739211104,
+          "fmv_31jan2018": 21497.56353447023
+        },
+        {
+          "lot_id": "ci_equity_regular-L046",
+          "buy_date": "2016-01-05",
+          "units": 457.4275962103868,
+          "cost": 17857.14285714286,
+          "value": 45742.759621038684,
+          "fmv_31jan2018": 21341.22395100989
+        },
+        {
+          "lot_id": "ci_equity_regular-L047",
+          "buy_date": "2016-02-05",
+          "units": 454.1009848136986,
+          "cost": 17857.14285714286,
+          "value": 45410.09848136986,
+          "fmv_31jan2018": 21186.02133664455
+        },
+        {
+          "lot_id": "ci_equity_regular-L048",
+          "buy_date": "2016-03-05",
+          "units": 451.0108986300105,
+          "cost": 17857.14285714286,
+          "value": 45101.08986300105,
+          "fmv_31jan2018": 21041.85377478263
+        },
+        {
+          "lot_id": "ci_equity_regular-L049",
+          "buy_date": "2016-04-05",
+          "units": 447.73095223446524,
+          "cost": 17857.14285714286,
+          "value": 44773.09522344652,
+          "fmv_31jan2018": 20888.828309868524
+        },
+        {
+          "lot_id": "ci_equity_regular-L050",
+          "buy_date": "2016-05-05",
+          "units": 444.5795237540553,
+          "cost": 17857.14285714286,
+          "value": 44457.952375405526,
+          "fmv_31jan2018": 20741.798831272994
+        },
+        {
+          "lot_id": "ci_equity_regular-L051",
+          "buy_date": "2016-06-05",
+          "units": 441.346349099297,
+          "cost": 17857.14285714286,
+          "value": 44134.6349099297,
+          "fmv_31jan2018": 20590.955495734073
+        },
+        {
+          "lot_id": "ci_equity_regular-L052",
+          "buy_date": "2016-07-05",
+          "units": 438.23985970575575,
+          "cost": 17857.14285714286,
+          "value": 43823.98597057557,
+          "fmv_31jan2018": 20446.02264428777
+        },
+        {
+          "lot_id": "ci_equity_regular-L053",
+          "buy_date": "2016-08-05",
+          "units": 435.0527898309647,
+          "cost": 17857.14285714286,
+          "value": 43505.27898309647,
+          "fmv_31jan2018": 20297.330321155277
+        },
+        {
+          "lot_id": "ci_equity_regular-L054",
+          "buy_date": "2016-09-05",
+          "units": 431.8888977072656,
+          "cost": 17857.14285714286,
+          "value": 43188.88977072656,
+          "fmv_31jan2018": 20149.71935293192
+        },
+        {
+          "lot_id": "ci_equity_regular-L055",
+          "buy_date": "2016-10-05",
+          "units": 428.84897615211077,
+          "cost": 17857.14285714286,
+          "value": 42884.89761521108,
+          "fmv_31jan2018": 20007.892215173877
+        },
+        {
+          "lot_id": "ci_equity_regular-L056",
+          "buy_date": "2016-11-05",
+          "units": 425.73020084571334,
+          "cost": 17857.14285714286,
+          "value": 42573.02008457133,
+          "fmv_31jan2018": 19862.386166089567
+        },
+        {
+          "lot_id": "ci_equity_regular-L057",
+          "buy_date": "2016-12-05",
+          "units": 422.73362829869575,
+          "cost": 17857.14285714286,
+          "value": 42273.36282986958,
+          "fmv_31jan2018": 19722.581470568013
+        },
+        {
+          "lot_id": "ci_equity_regular-L058",
+          "buy_date": "2017-01-05",
+          "units": 419.6593264478407,
+          "cost": 17857.14285714286,
+          "value": 41965.93264478407,
+          "fmv_31jan2018": 19579.150324665028
+        },
+        {
+          "lot_id": "ci_equity_regular-L059",
+          "buy_date": "2017-02-05",
+          "units": 416.60738225021566,
+          "cost": 17857.14285714286,
+          "value": 41660.73822502157,
+          "fmv_31jan2018": 19436.762272113985
+        },
+        {
+          "lot_id": "ci_equity_regular-L060",
+          "buy_date": "2017-03-05",
+          "units": 413.86986910183106,
+          "cost": 17857.14285714286,
+          "value": 41386.98691018311,
+          "fmv_31jan2018": 19309.043958543676
+        },
+        {
+          "lot_id": "ci_equity_regular-L061",
+          "buy_date": "2017-04-05",
+          "units": 410.86002834297403,
+          "cost": 17857.14285714286,
+          "value": 41086.002834297404,
+          "fmv_31jan2018": 19168.62023635508
+        },
+        {
+          "lot_id": "ci_equity_regular-L062",
+          "buy_date": "2017-05-05",
+          "units": 407.9681219685762,
+          "cost": 17857.14285714286,
+          "value": 40796.81219685762,
+          "fmv_31jan2018": 19033.698727262323
+        },
+        {
+          "lot_id": "ci_equity_regular-L063",
+          "buy_date": "2017-06-05",
+          "units": 405.001201268405,
+          "cost": 17857.14285714286,
+          "value": 40500.1201268405,
+          "fmv_31jan2018": 18895.277434730342
+        },
+        {
+          "lot_id": "ci_equity_regular-L064",
+          "buy_date": "2017-07-05",
+          "units": 402.15053321897096,
+          "cost": 17857.14285714286,
+          "value": 40215.053321897096,
+          "fmv_31jan2018": 18762.279894230007
+        },
+        {
+          "lot_id": "ci_equity_regular-L065",
+          "buy_date": "2017-08-05",
+          "units": 399.2259205413065,
+          "cost": 17857.14285714286,
+          "value": 39922.59205413065,
+          "fmv_31jan2018": 18625.832476887714
+        },
+        {
+          "lot_id": "ci_equity_regular-L066",
+          "buy_date": "2017-09-05",
+          "units": 396.322576912438,
+          "cost": 17857.14285714286,
+          "value": 39632.2576912438,
+          "fmv_31jan2018": 18490.377364201595
+        },
+        {
+          "lot_id": "ci_equity_regular-L067",
+          "buy_date": "2017-10-05",
+          "units": 393.53299479827297,
+          "cost": 17857.14285714286,
+          "value": 39353.2994798273,
+          "fmv_31jan2018": 18360.229779925226
+        },
+        {
+          "lot_id": "ci_equity_regular-L068",
+          "buy_date": "2017-11-05",
+          "units": 390.67105258858913,
+          "cost": 17857.14285714286,
+          "value": 39067.105258858915,
+          "fmv_31jan2018": 18226.70624497081
+        },
+        {
+          "lot_id": "ci_equity_regular-L069",
+          "buy_date": "2017-12-05",
+          "units": 387.92124966463433,
+          "cost": 17857.14285714286,
+          "value": 38792.12496646343,
+          "fmv_31jan2018": 18098.414553548086
+        },
+        {
+          "lot_id": "ci_equity_regular-L070",
+          "buy_date": "2018-01-05",
+          "units": 385.1001184936186,
+          "cost": 17857.14285714286,
+          "value": 38510.01184936186,
+          "fmv_31jan2018": 17966.79505220053
+        },
+        {
+          "lot_id": "ci_equity_regular-L071",
+          "buy_date": "2018-02-05",
+          "units": 382.2995038091087,
+          "cost": 17857.14285714286,
+          "value": 38229.95038091087,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L072",
+          "buy_date": "2018-03-05",
+          "units": 379.78742658031456,
+          "cost": 17857.14285714286,
+          "value": 37978.74265803146,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L073",
+          "buy_date": "2018-04-05",
+          "units": 377.0254480900622,
+          "cost": 17857.14285714286,
+          "value": 37702.54480900622,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L074",
+          "buy_date": "2018-05-05",
+          "units": 374.3716920139619,
+          "cost": 17857.14285714286,
+          "value": 37437.16920139619,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L075",
+          "buy_date": "2018-06-05",
+          "units": 371.64909908872374,
+          "cost": 17857.14285714286,
+          "value": 37164.909908872374,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L076",
+          "buy_date": "2018-07-05",
+          "units": 369.0331853357395,
+          "cost": 17857.14285714286,
+          "value": 36903.318533573954,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L077",
+          "buy_date": "2018-08-05",
+          "units": 366.3494163408986,
+          "cost": 17857.14285714286,
+          "value": 36634.94163408986,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L078",
+          "buy_date": "2018-09-05",
+          "units": 363.6851648753854,
+          "cost": 17857.14285714286,
+          "value": 36368.51648753854,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L079",
+          "buy_date": "2018-10-05",
+          "units": 361.1253065927026,
+          "cost": 17857.14285714286,
+          "value": 36112.53065927026,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L080",
+          "buy_date": "2018-11-05",
+          "units": 358.49904711361495,
+          "cost": 17857.14285714286,
+          "value": 35849.904711361494,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L081",
+          "buy_date": "2018-12-05",
+          "units": 355.9756921799537,
+          "cost": 17857.14285714286,
+          "value": 35597.56921799537,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L082",
+          "buy_date": "2019-01-05",
+          "units": 353.3868829249801,
+          "cost": 17857.14285714286,
+          "value": 35338.68829249801,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L083",
+          "buy_date": "2019-02-05",
+          "units": 350.81690061101915,
+          "cost": 17857.14285714286,
+          "value": 35081.690061101915,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_equity_regular-L084",
+          "buy_date": "2019-03-05",
+          "units": 348.51169451286756,
+          "cost": 17857.14285714286,
+          "value": 34851.169451290014,
+          "fmv_31jan2018": null
+        }
+      ],
+      "locked": false,
+      "params": {},
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "icici_baf_regular",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_gold_physical",
+      "name": "Gold coins",
+      "product_type": "gold_physical",
+      "fund_key": null,
+      "value": 1000000.0,
+      "cost_basis": 300000.0,
+      "buy_date": "2015-05-01",
+      "sip": null,
+      "lots": [
+        {
+          "lot_id": "ci_gold_physical-L001",
+          "buy_date": "2015-05-01",
+          "units": 10000.0,
+          "cost": 300000.0,
+          "value": 1000000.0,
+          "fmv_31jan2018": 399084.36021622847
+        }
+      ],
+      "locked": false,
+      "params": {
+        "buyback_deduction": 0.03,
+        "storage_cost_annual": 5000
+      },
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "nippon_goldbees_etf",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_scss",
+      "name": "Senior Citizens' Savings Scheme",
+      "product_type": "scss",
+      "fund_key": null,
+      "value": 3000000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": true,
+      "params": {
+        "rate": 0.082,
+        "maturity_date": "2031-06-01",
+        "interest_taxable": true
+      },
+      "proposal": {
+        "action": "retain",
+        "targets": [],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_house",
+      "name": "Own house",
+      "product_type": "real_estate",
+      "fund_key": null,
+      "value": 30000000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": true,
+      "params": {
+        "illiquid": true
+      },
+      "proposal": {
+        "action": "retain",
+        "targets": [],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    }
+  ],
+  "total_value": 57950000.0,
+  "switchable_value": 24950000.0,
+  "defaults_applied": [],
+  "sheet_total": 57950000.0,
+  "source_file": "personas\\d_retired_60.yaml"
+}

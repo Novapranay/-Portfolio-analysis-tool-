@@ -1,0 +1,476 @@
+{
+  "p0": {
+    "case_id": "p0",
+    "persona": "p0",
+    "regime": "new",
+    "pension_case": null,
+    "pick": "tax_smart",
+    "why": [
+      "Within 2% of the best: tax_smart, selective_switch; tie broken by shorter break-even, then less tax today.",
+      "tax_smart beats stay by 36.2% on P10 wealth at 80 (≥ 3%)."
+    ],
+    "audit_passed": true,
+    "failures": 0,
+    "warnings": 1,
+    "flips": [
+      "alpha +1%"
+    ],
+    "thresholds": {
+      "alpha": 0.013203125000000001,
+      "equity_shift": null,
+      "alpha_keep_manager": 0.0066503906250000005
+    },
+    "objective": {
+      "stay": 13415475.847689807,
+      "advisor_full_switch": 17881887.06968274,
+      "new_money_only": 16854689.27518103,
+      "selective_switch": 18170146.18105362,
+      "tax_smart": 18273519.814963397,
+      "same_fund_direct": 15798944.418119887
+    },
+    "ruin": {
+      "stay": 0.012,
+      "advisor_full_switch": 0.0039,
+      "new_money_only": 0.00475,
+      "selective_switch": 0.00335,
+      "tax_smart": 0.00335,
+      "same_fund_direct": 0.00585
+    },
+    "regime_cmp": {
+      "tax_new": 497640.0,
+      "tax_old": 692640.0,
+      "better": "new",
+      "lost_80c_on_surrender": 0.0,
+      "notes": [
+        "The new regime costs ₹1,95,000 less tax a year for this person today.",
+        "Old regime: 80C without the policy premium is ₹1,94,000 (cap ₹1,50,000), so surrendering the policy loses ₹0 of deduction - nothing."
+      ]
+    },
+    "commission": {
+      "now_per_year": 17250.0,
+      "after_per_year": 0.0,
+      "term_first_year": 4200.0,
+      "lifetime": {
+        "stay": 4404762.034819894,
+        "advisor_full_switch": 0.0,
+        "new_money_only": 1154066.2925802856,
+        "selective_switch": 0.0,
+        "tax_smart": 17244.088670993675,
+        "same_fund_direct": 27566.320790541366
+      },
+      "notes": [
+        "Advisor/distributor earns about ₹17,250 a year from what you hold today; after the advisor's proposal about ₹0 a year, plus ~₹4,200 first-year term-insurance commission.",
+        "Lifetime commission (median path, today's rupees): stay ₹44.0 L, advisor_full_switch ₹0.0 L, new_money_only ₹11.5 L, selective_switch ₹0.0 L, tax_smart ₹0.2 L, same_fund_direct ₹0.3 L."
+      ]
+    }
+  },
+  "p0_old": {
+    "case_id": "p0_old",
+    "persona": "p0",
+    "regime": "old",
+    "pension_case": null,
+    "pick": "tax_smart",
+    "why": [
+      "Within 2% of the best: tax_smart, selective_switch, advisor_full_switch; tie broken by shorter break-even, then less tax today.",
+      "tax_smart beats stay by 33.5% on P10 wealth at 80 (≥ 3%)."
+    ],
+    "audit_passed": true,
+    "failures": 0,
+    "warnings": 1,
+    "flips": [
+      "alpha +1%"
+    ],
+    "thresholds": {
+      "alpha": 0.011953125000000004,
+      "equity_shift": null,
+      "alpha_keep_manager": 0.006474609374999999
+    },
+    "objective": {
+      "stay": 13415475.847689807,
+      "advisor_full_switch": 17713257.33739393,
+      "new_money_only": 16854689.27518103,
+      "selective_switch": 17797229.498429287,
+      "tax_smart": 17909190.519469544,
+      "same_fund_direct": 15460780.03590209
+    },
+    "ruin": {
+      "stay": 0.012,
+      "advisor_full_switch": 0.0039,
+      "new_money_only": 0.00475,
+      "selective_switch": 0.0043,
+      "tax_smart": 0.0042,
+      "same_fund_direct": 0.00725
+    },
+    "regime_cmp": {
+      "tax_new": 497640.0,
+      "tax_old": 692640.0,
+      "better": "new",
+      "lost_80c_on_surrender": 0.0,
+      "notes": [
+        "The new regime costs ₹1,95,000 less tax a year for this person today.",
+        "Old regime: 80C without the policy premium is ₹1,94,000 (cap ₹1,50,000), so surrendering the policy loses ₹0 of deduction - nothing."
+      ]
+    },
+    "commission": {
+      "now_per_year": 17250.0,
+      "after_per_year": 0.0,
+      "term_first_year": 4200.0,
+      "lifetime": {
+        "stay": 4404762.034819894,
+        "advisor_full_switch": 0.0,
+        "new_money_only": 1154066.2925802856,
+        "selective_switch": 0.0,
+        "tax_smart": 17244.088670993675,
+        "same_fund_direct": 27566.320790541366
+      },
+      "notes": [
+        "Advisor/distributor earns about ₹17,250 a year from what you hold today; after the advisor's proposal about ₹0 a year, plus ~₹4,200 first-year term-insurance commission.",
+        "Lifetime commission (median path, today's rupees): stay ₹44.0 L, advisor_full_switch ₹0.0 L, new_money_only ₹11.5 L, selective_switch ₹0.0 L, tax_smart ₹0.2 L, same_fund_direct ₹0.3 L."
+      ]
+    }
+  },
+  "a": {
+    "case_id": "a",
+    "persona": "a",
+    "regime": "new",
+    "pension_case": null,
+    "pick": "tax_smart",
+    "why": [
+      "Within 2% of the best: tax_smart, advisor_full_switch, selective_switch; tie broken by shorter break-even, then less tax today.",
+      "tax_smart beats stay by 148.0% on P10 wealth at 80 (≥ 3%)."
+    ],
+    "audit_passed": true,
+    "failures": 0,
+    "warnings": 1,
+    "flips": [
+      "alpha +1%"
+    ],
+    "thresholds": {
+      "alpha": 0.011328125000000003,
+      "equity_shift": -0.029589843749999997,
+      "alpha_keep_manager": 0.004541015625
+    },
+    "objective": {
+      "stay": 7596701.813513789,
+      "advisor_full_switch": 18755808.875189137,
+      "new_money_only": 18215438.226210065,
+      "selective_switch": 18755808.875189137,
+      "tax_smart": 18838286.3099597,
+      "same_fund_direct": 13749964.215160908
+    },
+    "ruin": {
+      "stay": 0.066,
+      "advisor_full_switch": 0.01855,
+      "new_money_only": 0.0193,
+      "selective_switch": 0.01855,
+      "tax_smart": 0.01855,
+      "same_fund_direct": 0.0318
+    },
+    "regime_cmp": {},
+    "commission": {
+      "now_per_year": 1050.0,
+      "after_per_year": 0.0,
+      "term_first_year": 0.0,
+      "lifetime": {
+        "stay": 12894591.236138767,
+        "advisor_full_switch": 0.0,
+        "new_money_only": 538811.5482062751,
+        "selective_switch": 0.0,
+        "tax_smart": 768.0203736629101,
+        "same_fund_direct": 768.0203736629103
+      },
+      "notes": [
+        "Advisor/distributor earns about ₹1,050 a year from what you hold today; after the advisor's proposal about ₹0 a year.",
+        "Lifetime commission (median path, today's rupees): stay ₹1.29 Cr, advisor_full_switch ₹0.0 L, new_money_only ₹5.4 L, selective_switch ₹0.0 L, tax_smart ₹0.0 L, same_fund_direct ₹0.0 L."
+      ]
+    }
+  },
+  "b_ops": {
+    "case_id": "b_ops",
+    "persona": "b",
+    "regime": "new",
+    "pension_case": "ops",
+    "pick": "stay",
+    "why": [
+      "Failed a gate: advisor_full_switch (liquidity), chunked (liquidity)."
+    ],
+    "audit_passed": true,
+    "failures": 0,
+    "warnings": 1,
+    "flips": [],
+    "thresholds": {
+      "equity_shift": null
+    },
+    "objective": {
+      "stay": 9322239.648375534,
+      "advisor_full_switch": 7031732.473724296,
+      "new_money_only": 7980455.383256033,
+      "selective_switch": 7603720.946542995,
+      "tax_smart": 7804790.193745104,
+      "chunked": 7025752.683383066
+    },
+    "ruin": {
+      "stay": 0.0,
+      "advisor_full_switch": 0.0,
+      "new_money_only": 0.0,
+      "selective_switch": 0.0,
+      "tax_smart": 0.0,
+      "chunked": 0.0
+    },
+    "regime_cmp": {
+      "tax_new": 0.0,
+      "tax_old": 70803.2,
+      "better": "new",
+      "lost_80c_on_surrender": 0.0,
+      "notes": [
+        "The new regime costs ₹70,803 less tax a year for this person today."
+      ]
+    },
+    "commission": {
+      "now_per_year": 1250.0,
+      "after_per_year": 6263.6868,
+      "term_first_year": 2700.0,
+      "lifetime": {
+        "stay": 6592.684577693644,
+        "advisor_full_switch": 1429877.166939931,
+        "new_money_only": 768795.3782271973,
+        "selective_switch": 6592.684577693644,
+        "tax_smart": 6592.684577693644,
+        "chunked": 1425240.6211022814
+      },
+      "notes": [
+        "Advisor/distributor earns about ₹1,250 a year from what you hold today; after the advisor's proposal about ₹6,264 a year, plus ~₹2,700 first-year term-insurance commission.",
+        "CONFLICT FLAG: the proposal increases what the advisor earns from you.",
+        "Lifetime commission (median path, today's rupees): stay ₹0.1 L, advisor_full_switch ₹14.3 L, new_money_only ₹7.7 L, selective_switch ₹0.1 L, tax_smart ₹0.1 L, chunked ₹14.3 L."
+      ]
+    }
+  },
+  "b_nps": {
+    "case_id": "b_nps",
+    "persona": "b",
+    "regime": "new",
+    "pension_case": "nps",
+    "pick": "stay",
+    "why": [
+      "Failed a gate: advisor_full_switch (liquidity), chunked (liquidity)."
+    ],
+    "audit_passed": true,
+    "failures": 0,
+    "warnings": 1,
+    "flips": [],
+    "thresholds": {
+      "equity_shift": null
+    },
+    "objective": {
+      "stay": 5823577.059320786,
+      "advisor_full_switch": 4207428.373733561,
+      "new_money_only": 4981804.099313694,
+      "selective_switch": 4784619.654871196,
+      "tax_smart": 4883561.9114880245,
+      "chunked": 4205206.775128389
+    },
+    "ruin": {
+      "stay": 0.00105,
+      "advisor_full_switch": 0.0282,
+      "new_money_only": 0.00835,
+      "selective_switch": 0.01535,
+      "tax_smart": 0.0153,
+      "chunked": 0.02805
+    },
+    "regime_cmp": {
+      "tax_new": 0.0,
+      "tax_old": 70803.2,
+      "better": "new",
+      "lost_80c_on_surrender": 0.0,
+      "notes": [
+        "The new regime costs ₹70,803 less tax a year for this person today."
+      ]
+    },
+    "commission": {
+      "now_per_year": 1250.0,
+      "after_per_year": 6263.6868,
+      "term_first_year": 2700.0,
+      "lifetime": {
+        "stay": 6592.684577693644,
+        "advisor_full_switch": 1070494.820050836,
+        "new_money_only": 567558.3583073698,
+        "selective_switch": 6592.684577693644,
+        "tax_smart": 6592.684577693644,
+        "chunked": 1067088.31944961
+      },
+      "notes": [
+        "Advisor/distributor earns about ₹1,250 a year from what you hold today; after the advisor's proposal about ₹6,264 a year, plus ~₹2,700 first-year term-insurance commission.",
+        "CONFLICT FLAG: the proposal increases what the advisor earns from you.",
+        "Lifetime commission (median path, today's rupees): stay ₹0.1 L, advisor_full_switch ₹10.7 L, new_money_only ₹5.7 L, selective_switch ₹0.1 L, tax_smart ₹0.1 L, chunked ₹10.7 L."
+      ]
+    }
+  },
+  "c": {
+    "case_id": "c",
+    "persona": "c",
+    "regime": "new",
+    "pension_case": null,
+    "pick": "tax_smart",
+    "why": [
+      "Within 2% of the best: tax_smart, selective_switch, advisor_full_switch; tie broken by shorter break-even, then less tax today.",
+      "tax_smart beats stay by 27.8% on P10 wealth at 80 (≥ 3%)."
+    ],
+    "audit_passed": true,
+    "failures": 0,
+    "warnings": 1,
+    "flips": [
+      "inflation +1%",
+      "alpha +1%",
+      "retire 3y earlier",
+      "LTCG 15%"
+    ],
+    "thresholds": {
+      "alpha": 0.007265625000000001,
+      "equity_shift": null,
+      "alpha_keep_manager": 0.001201171875
+    },
+    "objective": {
+      "stay": 75098693.17073882,
+      "advisor_full_switch": 97336215.01527472,
+      "new_money_only": 91599435.83137262,
+      "selective_switch": 95447077.9369397,
+      "tax_smart": 96008267.82944863,
+      "same_fund_direct": 91131259.51603554
+    },
+    "ruin": {
+      "stay": 5e-05,
+      "advisor_full_switch": 5e-05,
+      "new_money_only": 5e-05,
+      "selective_switch": 5e-05,
+      "tax_smart": 5e-05,
+      "same_fund_direct": 5e-05
+    },
+    "regime_cmp": {},
+    "commission": {
+      "now_per_year": 27999.999999999996,
+      "after_per_year": 0.0,
+      "term_first_year": 0.0,
+      "lifetime": {
+        "stay": 36340731.131680086,
+        "advisor_full_switch": 0.0,
+        "new_money_only": 6023789.071810335,
+        "selective_switch": 0.0,
+        "tax_smart": 39325.69084237085,
+        "same_fund_direct": 39325.69084237085
+      },
+      "notes": [
+        "Advisor/distributor earns about ₹28,000 a year from what you hold today; after the advisor's proposal about ₹0 a year.",
+        "Lifetime commission (median path, today's rupees): stay ₹3.63 Cr, advisor_full_switch ₹0.0 L, new_money_only ₹60.2 L, selective_switch ₹0.0 L, tax_smart ₹0.4 L, same_fund_direct ₹0.4 L."
+      ]
+    }
+  },
+  "d": {
+    "case_id": "d",
+    "persona": "d",
+    "regime": "new",
+    "pension_case": null,
+    "pick": "same_fund_direct",
+    "why": [
+      "No strategy passes every gate. Among those that keep liquidity and life cover, same_fund_direct has the lowest chance of running out (32.0%). The real fix is spending or income, not a product switch (the sustainable spending level is reported below)."
+    ],
+    "audit_passed": true,
+    "failures": 0,
+    "warnings": 1,
+    "flips": [],
+    "thresholds": {},
+    "objective": {
+      "stay": 4469261.268063368,
+      "advisor_full_switch": 883469.6280635636,
+      "selective_switch": 4454238.862783619,
+      "tax_smart": 4713720.342434243,
+      "same_fund_direct": 4965667.717699929
+    },
+    "ruin": {
+      "stay": 0.803,
+      "advisor_full_switch": 0.46085,
+      "selective_switch": 0.33785,
+      "tax_smart": 0.3325,
+      "same_fund_direct": 0.3203
+    },
+    "regime_cmp": {
+      "tax_new": 412152.0,
+      "tax_old": 627952.0,
+      "better": "new",
+      "lost_80c_on_surrender": 0.0,
+      "notes": [
+        "The new regime costs ₹2,15,800 less tax a year for this person today."
+      ]
+    },
+    "commission": {
+      "now_per_year": 33000.0,
+      "after_per_year": 140713.8408951623,
+      "term_first_year": 0.0,
+      "lifetime": {
+        "stay": 606140.3813424631,
+        "advisor_full_switch": 3282812.427773896,
+        "selective_switch": 880145.5450494298,
+        "tax_smart": 882969.0211140809,
+        "same_fund_direct": 33687.32330617112
+      },
+      "notes": [
+        "Advisor/distributor earns about ₹33,000 a year from what you hold today; after the advisor's proposal about ₹1,40,714 a year.",
+        "CONFLICT FLAG: the proposal increases what the advisor earns from you.",
+        "Lifetime commission (median path, today's rupees): stay ₹6.1 L, advisor_full_switch ₹32.8 L, selective_switch ₹8.8 L, tax_smart ₹8.8 L, same_fund_direct ₹0.3 L."
+      ]
+    }
+  },
+  "e": {
+    "case_id": "e",
+    "persona": "e",
+    "regime": "new",
+    "pension_case": null,
+    "pick": "tax_smart",
+    "why": [
+      "Within 2% of the best: tax_smart, selective_switch, advisor_full_switch; tie broken by shorter break-even, then less tax today.",
+      "tax_smart beats stay by 38.4% on P10 wealth at 80 (≥ 3%)."
+    ],
+    "audit_passed": true,
+    "failures": 0,
+    "warnings": 1,
+    "flips": [],
+    "thresholds": {
+      "alpha": 0.021796875000000007,
+      "equity_shift": null,
+      "alpha_keep_manager": 0.010341796875
+    },
+    "objective": {
+      "stay": 136533733.93970037,
+      "advisor_full_switch": 188754574.7364797,
+      "new_money_only": 173058733.36132443,
+      "selective_switch": 188737560.46437442,
+      "tax_smart": 188942149.00044456,
+      "same_fund_direct": 162043722.38025817
+    },
+    "ruin": {
+      "stay": 0.01735,
+      "advisor_full_switch": 0.00405,
+      "new_money_only": 0.0054,
+      "selective_switch": 0.004,
+      "tax_smart": 0.004,
+      "same_fund_direct": 0.0081
+    },
+    "regime_cmp": {},
+    "commission": {
+      "now_per_year": 110000.00000000001,
+      "after_per_year": 0.0,
+      "term_first_year": 0.0,
+      "lifetime": {
+        "stay": 47673556.48606736,
+        "advisor_full_switch": 0.0,
+        "new_money_only": 15750142.717496496,
+        "selective_switch": 262762.5334547453,
+        "tax_smart": 296657.0344656847,
+        "same_fund_direct": 1112828.763578384
+      },
+      "notes": [
+        "Advisor/distributor earns about ₹1,10,000 a year from what you hold today; after the advisor's proposal about ₹0 a year.",
+        "Lifetime commission (median path, today's rupees): stay ₹4.77 Cr, advisor_full_switch ₹0.0 L, new_money_only ₹1.58 Cr, selective_switch ₹2.6 L, tax_smart ₹3.0 L, same_fund_direct ₹11.1 L."
+      ]
+    }
+  }
+}

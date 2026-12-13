@@ -1,0 +1,934 @@
+{
+  "as_of": "2026-12-13",
+  "persona": {
+    "id": "c",
+    "name": "C Real-estate entrepreneur, 36",
+    "short": "36, self-employed, ₹80 lakh income, big business buffer",
+    "age": 36.0,
+    "city": "Hyderabad",
+    "occupation": "Owner of 6-7 real-estate businesses",
+    "employment": "self_employed",
+    "regime": "new",
+    "compare_regimes": false,
+    "resident": true,
+    "income": {
+      "business": 8000000.0
+    },
+    "old_regime_deductions": {},
+    "deduction_detail_80C": {},
+    "expenses_annual": 3000000.0,
+    "monthly_saving": 200000.0,
+    "saving_growth": 0.06,
+    "saving_start_age": null,
+    "saving_schedule": [],
+    "retirement_age": 60.0,
+    "life_expectancy": 90.0,
+    "retirement_spending_today": 2100000.0,
+    "income_streams": [],
+    "risk": {
+      "ruin_limit": 0.1,
+      "liquidity_months": 12.0,
+      "life_cover_need": 30000000.0,
+      "existing_term_cover": 30000000.0,
+      "comfort": "high"
+    },
+    "ltcg_exemption_used_this_fy": 0.0,
+    "current_saving_allocation": {
+      "ci_flexi_regular": 0.6,
+      "ci_fd": 0.4
+    },
+    "proposed_saving_allocation": {
+      "uti_nifty50_direct": 0.6,
+      "kotak_arbitrage_direct": 0.2,
+      "hdfc_liquid_direct": 0.2
+    },
+    "direct_saving_allocation": {},
+    "chunked": 0,
+    "pension_scenarios": {},
+    "pension_case": null,
+    "advisor_note": "A fee-only planner proposes direct index funds and moving the FD buffer to arbitrage and liquid funds.",
+    "notes": [
+      "Business income can switch tax regime only a limited number of times; new regime assumed throughout."
+    ],
+    "assumptions": []
+  },
+  "holdings": [
+    {
+      "id": "ci_flexi_regular",
+      "name": "Flexi-cap fund, regular plan",
+      "product_type": "mutual_fund",
+      "fund_key": "ppfas_flexi_regular",
+      "value": 4000000.0,
+      "cost_basis": 2200000.0,
+      "buy_date": null,
+      "sip": {
+        "start": "2019-04-10",
+        "end": "2026-11-10",
+        "day": null,
+        "lump_sums": [
+          {
+            "date": "2019-04-01",
+            "amount": 500000
+          }
+        ]
+      },
+      "lots": [
+        {
+          "lot_id": "ci_flexi_regular-L001",
+          "buy_date": "2019-04-01",
+          "units": 12313.333662370791,
+          "cost": 500000.0,
+          "value": 1231333.366237079,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L002",
+          "buy_date": "2019-04-10",
+          "units": 453.74772674403624,
+          "cost": 18478.260869565216,
+          "value": 45374.772674403626,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L003",
+          "buy_date": "2019-05-10",
+          "units": 449.407391224546,
+          "cost": 18478.260869565216,
+          "value": 44940.7391224546,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L004",
+          "buy_date": "2019-06-10",
+          "units": 444.9659897435397,
+          "cost": 18478.260869565216,
+          "value": 44496.59897435397,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L005",
+          "buy_date": "2019-07-10",
+          "units": 440.7096561545926,
+          "cost": 18478.260869565216,
+          "value": 44070.96561545926,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L006",
+          "buy_date": "2019-08-10",
+          "units": 436.354212613254,
+          "cost": 18478.260869565216,
+          "value": 43635.4212613254,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L007",
+          "buy_date": "2019-09-10",
+          "units": 432.0418130310772,
+          "cost": 18478.260869565216,
+          "value": 43204.18130310772,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L008",
+          "buy_date": "2019-10-10",
+          "units": 427.90910598599805,
+          "cost": 18478.260869565216,
+          "value": 42790.9105985998,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L009",
+          "buy_date": "2019-11-10",
+          "units": 423.6801676681751,
+          "cost": 18478.260869565216,
+          "value": 42368.01676681751,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L010",
+          "buy_date": "2019-12-10",
+          "units": 419.6274441563037,
+          "cost": 18478.260869565216,
+          "value": 41962.74441563037,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L011",
+          "buy_date": "2020-01-10",
+          "units": 415.4803518112747,
+          "cost": 18478.260869565216,
+          "value": 41548.035181127474,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L012",
+          "buy_date": "2020-02-10",
+          "units": 411.37424433307876,
+          "cost": 18478.260869565216,
+          "value": 41137.424433307875,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L013",
+          "buy_date": "2020-03-10",
+          "units": 407.5697920388221,
+          "cost": 18478.260869565216,
+          "value": 40756.979203882205,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L014",
+          "buy_date": "2020-04-10",
+          "units": 403.5418630075653,
+          "cost": 18478.260869565216,
+          "value": 40354.18630075653,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L015",
+          "buy_date": "2020-05-10",
+          "units": 399.68177296550317,
+          "cost": 18478.260869565216,
+          "value": 39968.17729655032,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L016",
+          "buy_date": "2020-06-10",
+          "units": 395.73179961605894,
+          "cost": 18478.260869565216,
+          "value": 39573.17996160589,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L017",
+          "buy_date": "2020-07-10",
+          "units": 391.94641693570816,
+          "cost": 18478.260869565216,
+          "value": 39194.64169357082,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L018",
+          "buy_date": "2020-08-10",
+          "units": 388.07289053039017,
+          "cost": 18478.260869565216,
+          "value": 38807.289053039014,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L019",
+          "buy_date": "2020-09-10",
+          "units": 384.2376453955834,
+          "cost": 18478.260869565216,
+          "value": 38423.76453955834,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L020",
+          "buy_date": "2020-10-10",
+          "units": 380.56221034227127,
+          "cost": 18478.260869565216,
+          "value": 38056.22103422713,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L021",
+          "buy_date": "2020-11-10",
+          "units": 376.801191726125,
+          "cost": 18478.260869565216,
+          "value": 37680.1191726125,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L022",
+          "buy_date": "2020-12-10",
+          "units": 373.1968902611445,
+          "cost": 18478.260869565216,
+          "value": 37319.68902611445,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L023",
+          "buy_date": "2021-01-10",
+          "units": 369.508661599403,
+          "cost": 18478.260869565216,
+          "value": 36950.8661599403,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L024",
+          "buy_date": "2021-02-10",
+          "units": 365.85688294841,
+          "cost": 18478.260869565216,
+          "value": 36585.688294841,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L025",
+          "buy_date": "2021-03-10",
+          "units": 362.58953208557136,
+          "cost": 18478.260869565216,
+          "value": 36258.95320855713,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L026",
+          "buy_date": "2021-04-10",
+          "units": 359.0061337787161,
+          "cost": 18478.260869565216,
+          "value": 35900.61337787161,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L027",
+          "buy_date": "2021-05-10",
+          "units": 355.57205139700187,
+          "cost": 18478.260869565216,
+          "value": 35557.205139700185,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L028",
+          "buy_date": "2021-06-10",
+          "units": 352.05800541886157,
+          "cost": 18478.260869565216,
+          "value": 35205.80054188616,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L029",
+          "buy_date": "2021-07-10",
+          "units": 348.69038553720355,
+          "cost": 18478.260869565216,
+          "value": 34869.038553720355,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L030",
+          "buy_date": "2021-08-10",
+          "units": 345.2443496575581,
+          "cost": 18478.260869565216,
+          "value": 34524.434965755805,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L031",
+          "buy_date": "2021-09-10",
+          "units": 341.83237024685,
+          "cost": 18478.260869565216,
+          "value": 34183.237024685004,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L032",
+          "buy_date": "2021-10-10",
+          "units": 338.562563940733,
+          "cost": 18478.260869565216,
+          "value": 33856.2563940733,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L033",
+          "buy_date": "2021-11-10",
+          "units": 335.2166192538812,
+          "cost": 18478.260869565216,
+          "value": 33521.66192538812,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L034",
+          "buy_date": "2021-12-10",
+          "units": 332.01009608359146,
+          "cost": 18478.260869565216,
+          "value": 33201.00960835915,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L035",
+          "buy_date": "2022-01-10",
+          "units": 328.7289080985947,
+          "cost": 18478.260869565216,
+          "value": 32872.89080985947,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L036",
+          "buy_date": "2022-02-10",
+          "units": 325.4801474244535,
+          "cost": 18478.260869565216,
+          "value": 32548.01474244535,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L037",
+          "buy_date": "2022-03-10",
+          "units": 322.5733882787629,
+          "cost": 18478.260869565216,
+          "value": 32257.33882787629,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L038",
+          "buy_date": "2022-04-10",
+          "units": 319.3854613500785,
+          "cost": 18478.260869565216,
+          "value": 31938.54613500785,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L039",
+          "buy_date": "2022-05-10",
+          "units": 316.33037152681095,
+          "cost": 18478.260869565216,
+          "value": 31633.037152681092,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L040",
+          "buy_date": "2022-06-10",
+          "units": 313.20414305789706,
+          "cost": 18478.260869565216,
+          "value": 31320.414305789705,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L041",
+          "buy_date": "2022-07-10",
+          "units": 310.20818079331355,
+          "cost": 18478.260869565216,
+          "value": 31020.818079331355,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L042",
+          "buy_date": "2022-08-10",
+          "units": 307.1424566853019,
+          "cost": 18478.260869565216,
+          "value": 30714.24566853019,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L043",
+          "buy_date": "2022-09-10",
+          "units": 304.10703050264607,
+          "cost": 18478.260869565216,
+          "value": 30410.70305026461,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L044",
+          "buy_date": "2022-10-10",
+          "units": 301.1980869015646,
+          "cost": 18478.260869565216,
+          "value": 30119.808690156457,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L045",
+          "buy_date": "2022-11-10",
+          "units": 298.2214077116745,
+          "cost": 18478.260869565216,
+          "value": 29822.14077116745,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L046",
+          "buy_date": "2022-12-10",
+          "units": 295.36876318637525,
+          "cost": 18478.260869565216,
+          "value": 29536.876318637525,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L047",
+          "buy_date": "2023-01-10",
+          "units": 292.4496940124472,
+          "cost": 18478.260869565216,
+          "value": 29244.96940124472,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L048",
+          "buy_date": "2023-02-10",
+          "units": 289.5594734031076,
+          "cost": 18478.260869565216,
+          "value": 28955.94734031076,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L049",
+          "buy_date": "2023-03-10",
+          "units": 286.9735103138191,
+          "cost": 18478.260869565216,
+          "value": 28697.351031381906,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L050",
+          "buy_date": "2023-04-10",
+          "units": 284.137409709767,
+          "cost": 18478.260869565216,
+          "value": 28413.740970976698,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L051",
+          "buy_date": "2023-05-10",
+          "units": 281.419486028631,
+          "cost": 18478.260869565216,
+          "value": 28141.9486028631,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L052",
+          "buy_date": "2023-06-10",
+          "units": 278.6382747124889,
+          "cost": 18478.260869565216,
+          "value": 27863.82747124889,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L053",
+          "buy_date": "2023-07-10",
+          "units": 275.97295314823054,
+          "cost": 18478.260869565216,
+          "value": 27597.29531482305,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L054",
+          "buy_date": "2023-08-10",
+          "units": 273.24556880439394,
+          "cost": 18478.260869565216,
+          "value": 27324.556880439395,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L055",
+          "buy_date": "2023-09-10",
+          "units": 270.545138643111,
+          "cost": 18478.260869565216,
+          "value": 27054.5138643111,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L056",
+          "buy_date": "2023-10-10",
+          "units": 267.9572321795255,
+          "cost": 18478.260869565216,
+          "value": 26795.72321795255,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L057",
+          "buy_date": "2023-11-10",
+          "units": 265.3090655692575,
+          "cost": 18478.260869565216,
+          "value": 26530.906556925747,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L058",
+          "buy_date": "2023-12-10",
+          "units": 262.7712448969732,
+          "cost": 18478.260869565216,
+          "value": 26277.124489697322,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L059",
+          "buy_date": "2024-01-10",
+          "units": 260.1743303400691,
+          "cost": 18478.260869565216,
+          "value": 26017.43303400691,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L060",
+          "buy_date": "2024-02-10",
+          "units": 257.6030805594556,
+          "cost": 18478.260869565216,
+          "value": 25760.30805594556,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L061",
+          "buy_date": "2024-03-10",
+          "units": 255.22072764275592,
+          "cost": 18478.260869565216,
+          "value": 25522.072764275592,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L062",
+          "buy_date": "2024-04-10",
+          "units": 252.69843330610206,
+          "cost": 18478.260869565216,
+          "value": 25269.843330610205,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L063",
+          "buy_date": "2024-05-10",
+          "units": 250.28123996021293,
+          "cost": 18478.260869565216,
+          "value": 25028.12399602129,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L064",
+          "buy_date": "2024-06-10",
+          "units": 247.80776157171,
+          "cost": 18478.260869565216,
+          "value": 24780.776157171,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L065",
+          "buy_date": "2024-07-10",
+          "units": 245.43735007174936,
+          "cost": 18478.260869565216,
+          "value": 24543.735007174935,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L066",
+          "buy_date": "2024-08-10",
+          "units": 243.01174285791893,
+          "cost": 18478.260869565216,
+          "value": 24301.174285791894,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L067",
+          "buy_date": "2024-09-10",
+          "units": 240.6101074248875,
+          "cost": 18478.260869565216,
+          "value": 24061.01074248875,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L068",
+          "buy_date": "2024-10-10",
+          "units": 238.30854527029908,
+          "cost": 18478.260869565216,
+          "value": 23830.854527029907,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L069",
+          "buy_date": "2024-11-10",
+          "units": 235.95339057865954,
+          "cost": 18478.260869565216,
+          "value": 23595.339057865953,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L070",
+          "buy_date": "2024-12-10",
+          "units": 233.6963723685156,
+          "cost": 18478.260869565216,
+          "value": 23369.63723685156,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L071",
+          "buy_date": "2025-01-10",
+          "units": 231.3867988398846,
+          "cost": 18478.260869565216,
+          "value": 23138.679883988458,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L072",
+          "buy_date": "2025-02-10",
+          "units": 229.10005035483505,
+          "cost": 18478.260869565216,
+          "value": 22910.005035483504,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L073",
+          "buy_date": "2025-03-10",
+          "units": 227.0540310448504,
+          "cost": 18478.260869565216,
+          "value": 22705.40310448504,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L074",
+          "buy_date": "2025-04-10",
+          "units": 224.81010241919233,
+          "cost": 18478.260869565216,
+          "value": 22481.010241919234,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L075",
+          "buy_date": "2025-05-10",
+          "units": 222.65967561778012,
+          "cost": 18478.260869565216,
+          "value": 22265.967561778012,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L076",
+          "buy_date": "2025-06-10",
+          "units": 220.45917550950512,
+          "cost": 18478.260869565216,
+          "value": 22045.91755095051,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L077",
+          "buy_date": "2025-07-10",
+          "units": 218.35036761105536,
+          "cost": 18478.260869565216,
+          "value": 21835.036761105537,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L078",
+          "buy_date": "2025-08-10",
+          "units": 216.1924555138743,
+          "cost": 18478.260869565216,
+          "value": 21619.24555138743,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L079",
+          "buy_date": "2025-09-10",
+          "units": 214.05586962131616,
+          "cost": 18478.260869565216,
+          "value": 21405.586962131616,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L080",
+          "buy_date": "2025-10-10",
+          "units": 212.00831270959443,
+          "cost": 18478.260869565216,
+          "value": 21200.831270959443,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L081",
+          "buy_date": "2025-11-10",
+          "units": 209.91307784599252,
+          "cost": 18478.260869565216,
+          "value": 20991.307784599252,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L082",
+          "buy_date": "2025-12-10",
+          "units": 207.90514891526658,
+          "cost": 18478.260869565216,
+          "value": 20790.514891526658,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L083",
+          "buy_date": "2026-01-10",
+          "units": 205.85046478160098,
+          "cost": 18478.260869565216,
+          "value": 20585.046478160097,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L084",
+          "buy_date": "2026-02-10",
+          "units": 203.81608667167345,
+          "cost": 18478.260869565216,
+          "value": 20381.608667167344,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L085",
+          "buy_date": "2026-03-10",
+          "units": 201.9958703584519,
+          "cost": 18478.260869565216,
+          "value": 20199.58703584519,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L086",
+          "buy_date": "2026-04-10",
+          "units": 199.99958641812182,
+          "cost": 18478.260869565216,
+          "value": 19999.958641812183,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L087",
+          "buy_date": "2026-05-10",
+          "units": 198.0864852439454,
+          "cost": 18478.260869565216,
+          "value": 19808.64852439454,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L088",
+          "buy_date": "2026-06-10",
+          "units": 196.12883695842746,
+          "cost": 18478.260869565216,
+          "value": 19612.883695842746,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L089",
+          "buy_date": "2026-07-10",
+          "units": 194.2527615374983,
+          "cost": 18478.260869565216,
+          "value": 19425.27615374983,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L090",
+          "buy_date": "2026-08-10",
+          "units": 192.33300116054636,
+          "cost": 18478.260869565216,
+          "value": 19233.300116054637,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L091",
+          "buy_date": "2026-09-10",
+          "units": 190.4322133833955,
+          "cost": 18478.260869565216,
+          "value": 19043.22133833955,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L092",
+          "buy_date": "2026-10-10",
+          "units": 188.6106291614004,
+          "cost": 18478.260869565216,
+          "value": 18861.06291614004,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_flexi_regular-L093",
+          "buy_date": "2026-11-10",
+          "units": 186.7466288266297,
+          "cost": 18478.260869565216,
+          "value": 18674.662882661105,
+          "fmv_31jan2018": null
+        }
+      ],
+      "locked": false,
+      "params": {},
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "uti_nifty50_direct",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_fd",
+      "name": "Bank FDs (business buffer)",
+      "product_type": "fd",
+      "fund_key": null,
+      "value": 6000000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": false,
+      "params": {
+        "rate": 0.0725,
+        "months_to_maturity": 4,
+        "premature_penalty": 0.01
+      },
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "kotak_arbitrage_direct",
+            "share": 0.5
+          },
+          {
+            "fund_key": "hdfc_liquid_direct",
+            "share": 0.5
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_gold_physical",
+      "name": "Gold coins",
+      "product_type": "gold_physical",
+      "fund_key": null,
+      "value": 1500000.0,
+      "cost_basis": 600000.0,
+      "buy_date": "2018-10-10",
+      "sip": null,
+      "lots": [
+        {
+          "lot_id": "ci_gold_physical-L001",
+          "buy_date": "2018-10-10",
+          "units": 15000.000000000007,
+          "cost": 600000.0,
+          "value": 1500000.0,
+          "fmv_31jan2018": null
+        }
+      ],
+      "locked": false,
+      "params": {
+        "buyback_deduction": 0.03,
+        "storage_cost_annual": 6000
+      },
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "nippon_goldbees_etf",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_property",
+      "name": "Business real estate",
+      "product_type": "real_estate",
+      "fund_key": null,
+      "value": 76000000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": true,
+      "params": {
+        "illiquid": true
+      },
+      "proposal": {
+        "action": "retain",
+        "targets": [],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    }
+  ],
+  "total_value": 87500000.0,
+  "switchable_value": 11500000.0,
+  "defaults_applied": [],
+  "sheet_total": 87500000.0,
+  "source_file": "personas\\c_realestate_36.yaml"
+}

@@ -1,0 +1,52 @@
+{
+  "regime_compare": {
+    "tax_new": 497640.0,
+    "tax_old": 692640.0,
+    "better": "new",
+    "lost_80c_on_surrender": 0.0,
+    "table": "|  | New regime | Old regime |\n|---|---|---|\n| Income tax this year (no switch) | ₹4,97,640 | ₹6,92,640 |\n| Tax on the advisor's switch | ₹1,39,334 | ₹1,39,334 |",
+    "notes": [
+      "The new regime costs ₹1,95,000 less tax a year for this person today.",
+      "Old regime: 80C without the policy premium is ₹1,94,000 (cap ₹1,50,000), so surrendering the policy loses ₹0 of deduction - nothing."
+    ]
+  },
+  "commission_meter": {
+    "now_per_year": 17250.0,
+    "after_per_year": 0.0,
+    "term_first_year": 4200.0,
+    "lifetime": {
+      "stay": 4404762.034819894,
+      "advisor_full_switch": 0.0,
+      "new_money_only": 1154066.2925802856,
+      "selective_switch": 0.0,
+      "tax_smart": 17244.088670993675,
+      "same_fund_direct": 27566.320790541366
+    },
+    "table": "| Item | Basis | Per year |\n|---|---|---|\n| ci_active_largecap | trail 0.70% of ₹15,00,000 | ₹10,500 |\n| ci_endowment | renewal commission on ₹1,35,000 premium | ₹6,750 |\n| -> uti_nifty50_direct | trail 0.00% of ₹14,03,640 | ₹0 |\n| -> icici_baf_direct | trail 0.00% of ₹9,99,950 | ₹0 |\n| -> hdfc_liquid_direct | trail 0.00% of ₹2,96,985 | ₹0 |\n| -> bharat_bond_2030_direct | trail 0.00% of ₹6,92,965 | ₹0 |\n| -> nippon_goldbees_etf | trail 0.00% of ₹4,41,428 | ₹0 |",
+    "notes": [
+      "Advisor/distributor earns about ₹17,250 a year from what you hold today; after the advisor's proposal about ₹0 a year, plus ~₹4,200 first-year term-insurance commission.",
+      "Lifetime commission (median path, today's rupees): stay ₹44.0 L, advisor_full_switch ₹0.0 L, new_money_only ₹11.5 L, selective_switch ₹0.0 L, tax_smart ₹0.2 L, same_fund_direct ₹0.3 L."
+    ]
+  },
+  "calendar_steps": [
+    "2026-12-13: ci_active_largecap - 68 long-term lots (₹4,82,869): long-term and load-free: switch now",
+    "2026-12-13: ci_endowment - surrender policy (₹10,00,000): before the next premium is due",
+    "2027-01-12: ci_active_largecap - 1 young lots (₹4,715): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-02-12: ci_active_largecap - 1 young lots (₹4,662): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-03-12: ci_active_largecap - 1 young lots (₹4,614): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-04-01: ci_active_largecap - 10 high-gain lots (₹1,96,942): uses FY 2027-28 exemption: saves ₹16,250 tax vs ₹823 extra fees while waiting",
+    "2027-04-12: ci_active_largecap - 1 young lots (₹4,562): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-05-12: ci_active_largecap - 1 young lots (₹4,512): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-06-12: ci_active_largecap - 1 young lots (₹4,461): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-07-12: ci_active_largecap - 1 young lots (₹4,412): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-07-13: ci_fd - FD at maturity (₹10,00,000): waiting 7 months avoids the 1.0% penalty",
+    "2027-08-12: ci_active_largecap - 1 young lots (₹4,362): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-09-12: ci_active_largecap - 1 young lots (₹4,313): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-10-12: ci_active_largecap - 1 young lots (₹4,266): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-11-12: ci_active_largecap - 1 young lots (₹4,217): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-04-01: ci_active_largecap - 11 high-gain lots (₹1,88,315): uses FY 2028-29 exemption: saves ₹16,250 tax vs ₹3,429 extra fees while waiting",
+    "2029-04-01: ci_active_largecap - 12 high-gain lots (₹1,88,448): uses FY 2029-30 exemption: saves ₹16,250 tax vs ₹6,067 extra fees while waiting",
+    "2030-04-01: ci_active_largecap - 14 high-gain lots (₹1,92,247): uses FY 2030-31 exemption: saves ₹16,250 tax vs ₹8,879 extra fees while waiting",
+    "2031-04-01: ci_active_largecap - 18 high-gain lots (₹2,02,082): uses FY 2031-32 exemption: saves ₹16,250 tax vs ₹12,161 extra fees while waiting"
+  ]
+}

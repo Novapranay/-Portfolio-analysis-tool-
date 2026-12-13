@@ -1,0 +1,86 @@
+# Persona C: 36-year-old entrepreneur running 6-7 real-estate businesses.
+# Self-employed, high uneven income (surcharge applies), needs a big cash
+# buffer for the business, already heavy in property. Covers the brief's
+# "self-employed investor". Real estate is held as-is; only the liquid
+# portfolio is a switch candidate.
+
+sheet_total: 87500000
+
+persona:
+  id: c
+  name: "C Real-estate entrepreneur, 36"
+  short: "36, self-employed, ₹80 lakh income, big business buffer"
+  age: 36
+  city: Hyderabad
+  occupation: "Owner of 6-7 real-estate businesses"
+  employment: self_employed
+  regime: new
+  compare_regimes: false
+  income:
+    business: 8000000            # (assumption) above ₹50 lakh, so 10% surcharge
+  expenses_annual: 3000000
+  monthly_saving: 200000
+  saving_growth: 0.06
+  retirement_age: 60
+  life_expectancy: 90
+  retirement_spending_today: 2100000
+  risk:
+    ruin_limit: 0.10
+    liquidity_months: 12         # business buffer: a year of spending in cash-like assets
+    life_cover_need: 30000000
+    existing_term_cover: 30000000
+    comfort: high
+  current_saving_allocation:
+    ci_flexi_regular: 0.6
+    ci_fd: 0.4
+  proposed_saving_allocation:
+    uti_nifty50_direct: 0.6
+    kotak_arbitrage_direct: 0.2
+    hdfc_liquid_direct: 0.2
+  advisor_note: "A fee-only planner proposes direct index funds and moving the FD buffer to arbitrage and liquid funds."
+  notes:
+    - "Business income can switch tax regime only a limited number of times; new regime assumed throughout."
+
+holdings:
+  - id: ci_flexi_regular
+    name: "Flexi-cap fund, regular plan"
+    product_type: mutual_fund
+    fund_key: ppfas_flexi_regular
+    value: 4000000
+    cost_basis: 2200000
+    sip:
+      start: 2019-04-10
+      end: 2026-11-10
+      lump_sums: [{date: 2019-04-01, amount: 500000}]
+    proposal:
+      action: switch
+      targets: [{fund_key: uti_nifty50_direct, share: 1.0}]
+
+  - id: ci_fd
+    name: "Bank FDs (business buffer)"
+    product_type: fd
+    value: 6000000
+    params: {rate: 0.0725, months_to_maturity: 4, premature_penalty: 0.01}
+    proposal:
+      action: switch
+      targets:
+        - {fund_key: kotak_arbitrage_direct, share: 0.5}
+        - {fund_key: hdfc_liquid_direct, share: 0.5}
+
+  - id: ci_gold_physical
+    name: "Gold coins"
+    product_type: gold_physical
+    value: 1500000
+    cost_basis: 600000
+    buy_date: 2018-10-10
+    params: {buyback_deduction: 0.03, storage_cost_annual: 6000}
+    proposal:
+      action: switch
+      targets: [{fund_key: nippon_goldbees_etf, share: 1.0}]
+
+  - id: ci_property
+    name: "Business real estate"
+    product_type: real_estate
+    value: 76000000
+    locked: true
+    params: {illiquid: true}

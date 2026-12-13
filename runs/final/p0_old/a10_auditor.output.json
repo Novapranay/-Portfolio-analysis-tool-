@@ -1,0 +1,1925 @@
+{
+  "passed": true,
+  "checks_defined": 208,
+  "checks_run": 208,
+  "failures": [],
+  "warnings": [
+    {
+      "check": "icici_baf_regular: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 1,
+      "passed": false,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_baf_regular.nav"
+    }
+  ],
+  "checks": [
+    {
+      "check": "Total value equals the sheet",
+      "expected": "₹70,00,000",
+      "got": "₹70,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "holdings[].value"
+    },
+    {
+      "check": "ci_active_largecap: lot costs = cost basis",
+      "expected": "₹6,00,000",
+      "got": "₹6,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_active_largecap.lots[].cost"
+    },
+    {
+      "check": "ci_active_largecap: lot values = value",
+      "expected": "₹15,00,000",
+      "got": "₹15,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_active_largecap.lots[].value"
+    },
+    {
+      "check": "ci_active_largecap: every lot dated, none in the future",
+      "expected": "all ≤ 2026-12-13",
+      "got": "2026-11-10",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_active_largecap.lots[].buy_date"
+    },
+    {
+      "check": "ci_active_largecap: value not negative",
+      "expected": ">= 0",
+      "got": "₹15,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_active_largecap.value"
+    },
+    {
+      "check": "ci_endowment: value not negative",
+      "expected": ">= 0",
+      "got": "₹10,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_endowment.value"
+    },
+    {
+      "check": "ci_fd: value not negative",
+      "expected": ">= 0",
+      "got": "₹10,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_fd.value"
+    },
+    {
+      "check": "ci_epf: value not negative",
+      "expected": ">= 0",
+      "got": "₹14,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_epf.value"
+    },
+    {
+      "check": "ci_ppf: value not negative",
+      "expected": ">= 0",
+      "got": "₹6,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_ppf.value"
+    },
+    {
+      "check": "ci_gold_physical: lot costs = cost basis",
+      "expected": "₹1,50,000",
+      "got": "₹1,50,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_gold_physical.lots[].cost"
+    },
+    {
+      "check": "ci_gold_physical: lot values = value",
+      "expected": "₹5,00,000",
+      "got": "₹5,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_gold_physical.lots[].value"
+    },
+    {
+      "check": "ci_gold_physical: every lot dated, none in the future",
+      "expected": "all ≤ 2026-12-13",
+      "got": "2019-10-15",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_gold_physical.lots[].buy_date"
+    },
+    {
+      "check": "ci_gold_physical: value not negative",
+      "expected": ">= 0",
+      "got": "₹5,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_gold_physical.value"
+    },
+    {
+      "check": "ci_plot: value not negative",
+      "expected": ">= 0",
+      "got": "₹10,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "ci_plot.value"
+    },
+    {
+      "check": "Locked assets (EPF, PPF, plot, NSC, SCSS, unlisted) marked not switchable",
+      "expected": "locked",
+      "got": "ci_epf, ci_ppf, ci_plot",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A1",
+      "field": "holdings[].locked"
+    },
+    {
+      "check": "Tax case T01",
+      "expected": "₹1,00,750",
+      "got": "₹1,00,750",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T02",
+      "expected": "₹0",
+      "got": "₹0",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T03",
+      "expected": "₹78,000",
+      "got": "₹78,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T04",
+      "expected": "₹10,400",
+      "got": "₹10,400",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T05",
+      "expected": "₹20,800",
+      "got": "₹20,800",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T06",
+      "expected": "₹0",
+      "got": "₹0",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T07",
+      "expected": "₹9,750",
+      "got": "₹9,750",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T08",
+      "expected": "₹6,70,800",
+      "got": "₹6,70,800",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T09",
+      "expected": "₹52,000",
+      "got": "₹52,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T10",
+      "expected": "₹22,65,120",
+      "got": "₹22,65,120",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T11",
+      "expected": "₹93,34,812",
+      "got": "₹93,34,812",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T12",
+      "expected": "₹62,400",
+      "got": "₹62,400",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T13",
+      "expected": "₹11,75,200",
+      "got": "₹11,75,200",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T14",
+      "expected": "₹39,000",
+      "got": "₹39,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Tax case T15",
+      "expected": "₹0",
+      "got": "₹0",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "tests/tax_cases.csv"
+    },
+    {
+      "check": "Hand case ₹9L LTCG = ₹1,00,750",
+      "expected": "₹1,00,750",
+      "got": "₹1,00,750",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "annual_tax"
+    },
+    {
+      "check": "Surcharge on equity gains at most 15%",
+      "expected": "<= 14.95%",
+      "got": "13.00%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A2",
+      "field": "SURCHARGE.special_rate_cap"
+    },
+    {
+      "check": "icici_largecap_regular: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "ICICI Prudential Large Cap Fund (erstwhi",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_largecap_regular.code"
+    },
+    {
+      "check": "icici_largecap_regular: regular plan",
+      "expected": "Regular",
+      "got": "ICICI Prudential Large Cap Fund (erstwhi",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_largecap_regular.code"
+    },
+    {
+      "check": "icici_largecap_regular: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_largecap_regular.nav"
+    },
+    {
+      "check": "icici_largecap_regular: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_largecap_regular.last"
+    },
+    {
+      "check": "icici_largecap_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "ICICI Prudential Large Cap Fund (erstwhi",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_largecap_direct.code"
+    },
+    {
+      "check": "icici_largecap_direct: direct plan",
+      "expected": "Direct",
+      "got": "ICICI Prudential Large Cap Fund (erstwhi",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_largecap_direct.code"
+    },
+    {
+      "check": "icici_largecap_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_largecap_direct.nav"
+    },
+    {
+      "check": "icici_largecap_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_largecap_direct.last"
+    },
+    {
+      "check": "uti_nifty50_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "UTI Nifty 50 Index Fund - Direct Plan - ",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.uti_nifty50_direct.code"
+    },
+    {
+      "check": "uti_nifty50_direct: direct plan",
+      "expected": "Direct",
+      "got": "UTI Nifty 50 Index Fund - Direct Plan - ",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.uti_nifty50_direct.code"
+    },
+    {
+      "check": "uti_nifty50_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "uti_nifty50_direct.nav"
+    },
+    {
+      "check": "uti_nifty50_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "uti_nifty50_direct.last"
+    },
+    {
+      "check": "uti_nifty50_regular: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "UTI Nifty 50 Index Fund - Regular Plan -",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.uti_nifty50_regular.code"
+    },
+    {
+      "check": "uti_nifty50_regular: regular plan",
+      "expected": "Regular",
+      "got": "UTI Nifty 50 Index Fund - Regular Plan -",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.uti_nifty50_regular.code"
+    },
+    {
+      "check": "uti_nifty50_regular: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "uti_nifty50_regular.nav"
+    },
+    {
+      "check": "uti_nifty50_regular: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "uti_nifty50_regular.last"
+    },
+    {
+      "check": "hdfc_nifty50_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "HDFC Nifty 50 Index Fund - Direct Plan -",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_nifty50_direct.code"
+    },
+    {
+      "check": "hdfc_nifty50_direct: direct plan",
+      "expected": "Direct",
+      "got": "HDFC Nifty 50 Index Fund - Direct Plan -",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_nifty50_direct.code"
+    },
+    {
+      "check": "hdfc_nifty50_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_nifty50_direct.nav"
+    },
+    {
+      "check": "hdfc_nifty50_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_nifty50_direct.last"
+    },
+    {
+      "check": "icici_baf_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "ICICI Prudential Balanced Advantage Fund",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_baf_direct.code"
+    },
+    {
+      "check": "icici_baf_direct: direct plan",
+      "expected": "Direct",
+      "got": "ICICI Prudential Balanced Advantage Fund",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_baf_direct.code"
+    },
+    {
+      "check": "icici_baf_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_baf_direct.nav"
+    },
+    {
+      "check": "icici_baf_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_baf_direct.last"
+    },
+    {
+      "check": "icici_baf_regular: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "ICICI Prudential Balanced Advantage Fund",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_baf_regular.code"
+    },
+    {
+      "check": "icici_baf_regular: regular plan",
+      "expected": "Regular",
+      "got": "ICICI Prudential Balanced Advantage Fund",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_baf_regular.code"
+    },
+    {
+      "check": "icici_baf_regular: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 1,
+      "passed": false,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_baf_regular.nav"
+    },
+    {
+      "check": "icici_baf_regular: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "2 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_baf_regular.last"
+    },
+    {
+      "check": "hdfc_baf_regular: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "HDFC Balanced Advantage Fund - Regular P",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_baf_regular.code"
+    },
+    {
+      "check": "hdfc_baf_regular: regular plan",
+      "expected": "Regular",
+      "got": "HDFC Balanced Advantage Fund - Regular P",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_baf_regular.code"
+    },
+    {
+      "check": "hdfc_baf_regular: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_baf_regular.nav"
+    },
+    {
+      "check": "hdfc_baf_regular: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_baf_regular.last"
+    },
+    {
+      "check": "icici_corpbond_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "ICICI Prudential Corporate Bond Fund - D",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_corpbond_direct.code"
+    },
+    {
+      "check": "icici_corpbond_direct: direct plan",
+      "expected": "Direct",
+      "got": "ICICI Prudential Corporate Bond Fund - D",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.icici_corpbond_direct.code"
+    },
+    {
+      "check": "icici_corpbond_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_corpbond_direct.nav"
+    },
+    {
+      "check": "icici_corpbond_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "icici_corpbond_direct.last"
+    },
+    {
+      "check": "hdfc_corpbond_regular: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "HDFC Corporate Bond Fund - Regular Plan ",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_corpbond_regular.code"
+    },
+    {
+      "check": "hdfc_corpbond_regular: regular plan",
+      "expected": "Regular",
+      "got": "HDFC Corporate Bond Fund - Regular Plan ",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_corpbond_regular.code"
+    },
+    {
+      "check": "hdfc_corpbond_regular: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_corpbond_regular.nav"
+    },
+    {
+      "check": "hdfc_corpbond_regular: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "2 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_corpbond_regular.last"
+    },
+    {
+      "check": "bharat_bond_2030_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "Bharat Bond FOF - April 2030 - Direct Pl",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.bharat_bond_2030_direct.code"
+    },
+    {
+      "check": "bharat_bond_2030_direct: direct plan",
+      "expected": "Direct",
+      "got": "Bharat Bond FOF - April 2030 - Direct Pl",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.bharat_bond_2030_direct.code"
+    },
+    {
+      "check": "bharat_bond_2030_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "bharat_bond_2030_direct.nav"
+    },
+    {
+      "check": "bharat_bond_2030_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "2 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "bharat_bond_2030_direct.last"
+    },
+    {
+      "check": "hdfc_liquid_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "HDFC Liquid Fund - Direct Plan - Growth ",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_liquid_direct.code"
+    },
+    {
+      "check": "hdfc_liquid_direct: direct plan",
+      "expected": "Direct",
+      "got": "HDFC Liquid Fund - Direct Plan - Growth ",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_liquid_direct.code"
+    },
+    {
+      "check": "hdfc_liquid_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_liquid_direct.nav"
+    },
+    {
+      "check": "hdfc_liquid_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_liquid_direct.last"
+    },
+    {
+      "check": "hdfc_liquid_regular: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "HDFC Liquid Fund - Regular Plan - Growth",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_liquid_regular.code"
+    },
+    {
+      "check": "hdfc_liquid_regular: regular plan",
+      "expected": "Regular",
+      "got": "HDFC Liquid Fund - Regular Plan - Growth",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.hdfc_liquid_regular.code"
+    },
+    {
+      "check": "hdfc_liquid_regular: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_liquid_regular.nav"
+    },
+    {
+      "check": "hdfc_liquid_regular: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "2 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "hdfc_liquid_regular.last"
+    },
+    {
+      "check": "sbi_gold_fof_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "SBI GOLD FUND - Direct Plan - Growth",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.sbi_gold_fof_direct.code"
+    },
+    {
+      "check": "sbi_gold_fof_direct: direct plan",
+      "expected": "Direct",
+      "got": "SBI GOLD FUND - Direct Plan - Growth",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.sbi_gold_fof_direct.code"
+    },
+    {
+      "check": "sbi_gold_fof_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "sbi_gold_fof_direct.nav"
+    },
+    {
+      "check": "sbi_gold_fof_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "sbi_gold_fof_direct.last"
+    },
+    {
+      "check": "sbi_gold_etf: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "SBI Gold ETF - Regular Plan - Growth",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.sbi_gold_etf.code"
+    },
+    {
+      "check": "sbi_gold_etf: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "sbi_gold_etf.nav"
+    },
+    {
+      "check": "sbi_gold_etf: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "2 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "sbi_gold_etf.last"
+    },
+    {
+      "check": "nippon_goldbees_etf: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "Nippon India ETF Gold BeES - Direct Plan",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.nippon_goldbees_etf.code"
+    },
+    {
+      "check": "nippon_goldbees_etf: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "nippon_goldbees_etf.nav"
+    },
+    {
+      "check": "nippon_goldbees_etf: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "2 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "nippon_goldbees_etf.last"
+    },
+    {
+      "check": "kotak_arbitrage_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "Kotak Arbitrage Fund - Direct Plan - Gro",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.kotak_arbitrage_direct.code"
+    },
+    {
+      "check": "kotak_arbitrage_direct: direct plan",
+      "expected": "Direct",
+      "got": "Kotak Arbitrage Fund - Direct Plan - Gro",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.kotak_arbitrage_direct.code"
+    },
+    {
+      "check": "kotak_arbitrage_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "kotak_arbitrage_direct.nav"
+    },
+    {
+      "check": "kotak_arbitrage_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "2 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "kotak_arbitrage_direct.last"
+    },
+    {
+      "check": "ppfas_flexi_regular: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "Parag Parikh Flexi Cap Fund - Regular Pl",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.ppfas_flexi_regular.code"
+    },
+    {
+      "check": "ppfas_flexi_regular: regular plan",
+      "expected": "Regular",
+      "got": "Parag Parikh Flexi Cap Fund - Regular Pl",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.ppfas_flexi_regular.code"
+    },
+    {
+      "check": "ppfas_flexi_regular: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "ppfas_flexi_regular.nav"
+    },
+    {
+      "check": "ppfas_flexi_regular: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "2 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "ppfas_flexi_regular.last"
+    },
+    {
+      "check": "ppfas_flexi_direct: Growth option (not IDCW)",
+      "expected": "Growth",
+      "got": "Parag Parikh Flexi Cap Fund - Direct Pla",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.ppfas_flexi_direct.code"
+    },
+    {
+      "check": "ppfas_flexi_direct: direct plan",
+      "expected": "Direct",
+      "got": "Parag Parikh Flexi Cap Fund - Direct Pla",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A3",
+      "field": "funds.ppfas_flexi_direct.code"
+    },
+    {
+      "check": "ppfas_flexi_direct: no zero/negative NAV rows",
+      "expected": 0,
+      "got": 0,
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "ppfas_flexi_direct.nav"
+    },
+    {
+      "check": "ppfas_flexi_direct: data reaches the valuation date",
+      "expected": "≤ 10 days old",
+      "got": "3 days",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "ppfas_flexi_direct.last"
+    },
+    {
+      "check": "icici_largecap_direct grows faster than icici_largecap_regular by about the TER gap",
+      "expected": "0.70% ± 0.75%",
+      "got": "0.83%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "funds.icici_largecap_regular.ter"
+    },
+    {
+      "check": "ppfas_flexi_direct grows faster than ppfas_flexi_regular by about the TER gap",
+      "expected": "0.70% ± 0.75%",
+      "got": "0.77%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "funds.ppfas_flexi_regular.ter"
+    },
+    {
+      "check": "icici_baf_direct grows faster than icici_baf_regular by about the TER gap",
+      "expected": "0.60% ± 0.75%",
+      "got": "0.88%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A3",
+      "field": "funds.icici_baf_regular.ter"
+    },
+    {
+      "check": "ci_active_largecap: model value today = sheet value",
+      "expected": "₹15,00,000",
+      "got": "₹15,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_active_largecap.value"
+    },
+    {
+      "check": "ci_endowment: model value today = sheet value",
+      "expected": "₹10,00,000",
+      "got": "₹10,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_endowment.value"
+    },
+    {
+      "check": "ci_endowment: premiums still owed are in the model",
+      "expected": "12 (term - paid)",
+      "got": 12,
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_endowment.params"
+    },
+    {
+      "check": "ci_endowment: implied return reproduces the brief's 5.0%",
+      "expected": "5.00% ± 0.25%",
+      "got": "4.97%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_endowment.params.expected_irr"
+    },
+    {
+      "check": "ci_fd: model value today = sheet value",
+      "expected": "₹10,00,000",
+      "got": "₹10,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_fd.value"
+    },
+    {
+      "check": "FD post-tax return (brief: 7% x 0.688)",
+      "expected": "4.82%",
+      "got": "4.82%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "FD_INTEREST"
+    },
+    {
+      "check": "ci_epf: model value today = sheet value",
+      "expected": "₹14,00,000",
+      "got": "₹14,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_epf.value"
+    },
+    {
+      "check": "ci_ppf: model value today = sheet value",
+      "expected": "₹6,00,000",
+      "got": "₹6,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_ppf.value"
+    },
+    {
+      "check": "ci_gold_physical: model value today = sheet value",
+      "expected": "₹5,00,000",
+      "got": "₹5,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_gold_physical.value"
+    },
+    {
+      "check": "ci_gold_physical: exit value below market value by the buy-back cost",
+      "expected": "₹4,85,000",
+      "got": "₹4,85,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_gold_physical.params.buyback_deduction"
+    },
+    {
+      "check": "ci_plot: model value today = sheet value",
+      "expected": "₹10,00,000",
+      "got": "₹10,00,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A4",
+      "field": "holdings.ci_plot.value"
+    },
+    {
+      "check": "FY 2026-27: exemption used ≤ ₹1.25 lakh",
+      "expected": "≤ ₹1,25,000",
+      "got": "₹1,25,000",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A5",
+      "field": "CG_EQUITY_LT.annual_exemption"
+    },
+    {
+      "check": "Waterfall bars add up from gross to net",
+      "expected": "₹38,34,969",
+      "got": "₹38,34,969",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A5",
+      "field": "waterfall"
+    },
+    {
+      "check": "ci_active_largecap: exit load only on lots under a year old",
+      "expected": "1% x young lots",
+      "got": "₹491",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A5",
+      "field": "funds.icici_largecap_regular.exit_load"
+    },
+    {
+      "check": "After break-even the switch stays ahead (deterministic)",
+      "expected": "stays ahead",
+      "got": "stays ahead",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A5",
+      "field": "break_even"
+    },
+    {
+      "check": "Index fund CAGR within its TER (+0.3% tracking) of the TRI CAGR",
+      "expected": "gap ≈ 0.20%",
+      "got": "0.26%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "nifty50_tri"
+    },
+    {
+      "check": "ci_active_largecap 5y cagr_ci: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "26.5%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_active_largecap.cagr_ci"
+    },
+    {
+      "check": "ci_active_largecap 5y cagr_pi: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "23.4%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_active_largecap.cagr_pi"
+    },
+    {
+      "check": "ci_active_largecap 10y cagr_ci: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "16.7%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_active_largecap.cagr_ci"
+    },
+    {
+      "check": "ci_active_largecap 10y cagr_pi: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "14.8%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_active_largecap.cagr_pi"
+    },
+    {
+      "check": "ci_endowment 5y cagr_ci: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "5.0%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_endowment.cagr_ci"
+    },
+    {
+      "check": "ci_endowment 5y cagr_pi: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "18.5%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_endowment.cagr_pi"
+    },
+    {
+      "check": "ci_endowment 10y cagr_ci: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "5.0%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_endowment.cagr_ci"
+    },
+    {
+      "check": "ci_endowment 10y cagr_pi: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "14.3%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_endowment.cagr_pi"
+    },
+    {
+      "check": "ci_fd 5y cagr_ci: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "4.8%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_fd.cagr_ci"
+    },
+    {
+      "check": "ci_fd 5y cagr_pi: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "9.1%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_fd.cagr_pi"
+    },
+    {
+      "check": "ci_fd 10y cagr_ci: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "4.8%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_fd.cagr_ci"
+    },
+    {
+      "check": "ci_fd 10y cagr_pi: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "8.1%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_fd.cagr_pi"
+    },
+    {
+      "check": "ci_gold_physical 5y cagr_ci: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "26.9%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_gold_physical.cagr_ci"
+    },
+    {
+      "check": "ci_gold_physical 5y cagr_pi: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "26.4%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_gold_physical.cagr_pi"
+    },
+    {
+      "check": "ci_gold_physical 10y cagr_ci: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "18.6%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_gold_physical.cagr_ci"
+    },
+    {
+      "check": "ci_gold_physical 10y cagr_pi: CAGR within ±40% (data sanity)",
+      "expected": "≤ 40%",
+      "got": "18.5%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A6",
+      "field": "ci_gold_physical.cagr_pi"
+    },
+    {
+      "check": "stay: percentiles ordered at 60",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹2.05 Cr ≤ ₹2.56 Cr ≤ ₹3.39 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "stay.wealth"
+    },
+    {
+      "check": "stay: percentiles ordered at 70",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.68 Cr ≤ ₹2.69 Cr ≤ ₹4.92 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "stay.wealth"
+    },
+    {
+      "check": "stay: percentiles ordered at 80",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.34 Cr ≤ ₹2.98 Cr ≤ ₹7.26 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "stay.wealth"
+    },
+    {
+      "check": "stay: percentiles ordered at 90",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹92.4 L ≤ ₹3.44 Cr ≤ ₹11.22 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "stay.wealth"
+    },
+    {
+      "check": "advisor_full_switch: percentiles ordered at 60",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹2.12 Cr ≤ ₹2.77 Cr ≤ ₹3.90 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "advisor_full_switch.wealth"
+    },
+    {
+      "check": "advisor_full_switch: percentiles ordered at 70",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.91 Cr ≤ ₹3.29 Cr ≤ ₹6.39 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "advisor_full_switch.wealth"
+    },
+    {
+      "check": "advisor_full_switch: percentiles ordered at 80",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.77 Cr ≤ ₹4.25 Cr ≤ ₹10.93 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "advisor_full_switch.wealth"
+    },
+    {
+      "check": "advisor_full_switch: percentiles ordered at 90",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.70 Cr ≤ ₹5.89 Cr ≤ ₹19.78 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "advisor_full_switch.wealth"
+    },
+    {
+      "check": "new_money_only: percentiles ordered at 60",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹2.12 Cr ≤ ₹2.67 Cr ≤ ₹3.56 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "new_money_only.wealth"
+    },
+    {
+      "check": "new_money_only: percentiles ordered at 70",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.86 Cr ≤ ₹3.08 Cr ≤ ₹5.66 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "new_money_only.wealth"
+    },
+    {
+      "check": "new_money_only: percentiles ordered at 80",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.69 Cr ≤ ₹3.85 Cr ≤ ₹9.48 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "new_money_only.wealth"
+    },
+    {
+      "check": "new_money_only: percentiles ordered at 90",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.52 Cr ≤ ₹5.16 Cr ≤ ₹16.64 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "new_money_only.wealth"
+    },
+    {
+      "check": "selective_switch: percentiles ordered at 60",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹2.12 Cr ≤ ₹2.76 Cr ≤ ₹3.89 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "selective_switch.wealth"
+    },
+    {
+      "check": "selective_switch: percentiles ordered at 70",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.91 Cr ≤ ₹3.29 Cr ≤ ₹6.40 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "selective_switch.wealth"
+    },
+    {
+      "check": "selective_switch: percentiles ordered at 80",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.78 Cr ≤ ₹4.26 Cr ≤ ₹10.94 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "selective_switch.wealth"
+    },
+    {
+      "check": "selective_switch: percentiles ordered at 90",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.70 Cr ≤ ₹5.90 Cr ≤ ₹19.78 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "selective_switch.wealth"
+    },
+    {
+      "check": "tax_smart: percentiles ordered at 60",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹2.13 Cr ≤ ₹2.79 Cr ≤ ₹3.92 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "tax_smart.wealth"
+    },
+    {
+      "check": "tax_smart: percentiles ordered at 70",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.92 Cr ≤ ₹3.31 Cr ≤ ₹6.42 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "tax_smart.wealth"
+    },
+    {
+      "check": "tax_smart: percentiles ordered at 80",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.79 Cr ≤ ₹4.29 Cr ≤ ₹11.00 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "tax_smart.wealth"
+    },
+    {
+      "check": "tax_smart: percentiles ordered at 90",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.72 Cr ≤ ₹5.95 Cr ≤ ₹19.86 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "tax_smart.wealth"
+    },
+    {
+      "check": "same_fund_direct: percentiles ordered at 60",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹2.09 Cr ≤ ₹2.70 Cr ≤ ₹3.79 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "same_fund_direct.wealth"
+    },
+    {
+      "check": "same_fund_direct: percentiles ordered at 70",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.79 Cr ≤ ₹3.01 Cr ≤ ₹5.84 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "same_fund_direct.wealth"
+    },
+    {
+      "check": "same_fund_direct: percentiles ordered at 80",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.55 Cr ≤ ₹3.60 Cr ≤ ₹9.34 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "same_fund_direct.wealth"
+    },
+    {
+      "check": "same_fund_direct: percentiles ordered at 90",
+      "expected": "P10 ≤ P50 ≤ P90",
+      "got": "₹1.27 Cr ≤ ₹4.59 Cr ≤ ₹15.55 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "same_fund_direct.wealth"
+    },
+    {
+      "check": "Zero volatility: median = deterministic projection",
+      "expected": "₹2.82 Cr",
+      "got": "₹2.82 Cr",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A7",
+      "field": "engine"
+    },
+    {
+      "check": "stay: objective stable across seeds (42 vs 43)",
+      "expected": "within 2.7% (3x MC error)",
+      "got": "1.05%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A7",
+      "field": "monte_carlo.paths"
+    },
+    {
+      "check": "advisor_full_switch: objective stable across seeds (42 vs 43)",
+      "expected": "within 3.3% (3x MC error)",
+      "got": "0.64%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A7",
+      "field": "monte_carlo.paths"
+    },
+    {
+      "check": "new_money_only: objective stable across seeds (42 vs 43)",
+      "expected": "within 2.9% (3x MC error)",
+      "got": "0.10%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A7",
+      "field": "monte_carlo.paths"
+    },
+    {
+      "check": "Best strategy (by the decision rule, ties within the band) agrees under the Student-t model",
+      "expected": "advisor_full_switch / selective_switch / tax_smart (highest objective)",
+      "got": "advisor_full_switch / selective_switch / tax_smart (highest objective)",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A7",
+      "field": "monte_carlo.model"
+    },
+    {
+      "check": "stay: money in = money out at the switch",
+      "expected": "gross = net + costs",
+      "got": "ok",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A8",
+      "field": "stay.switch"
+    },
+    {
+      "check": "advisor_full_switch: money in = money out at the switch",
+      "expected": "gross = net + costs",
+      "got": "₹0",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A8",
+      "field": "advisor_full_switch.switch"
+    },
+    {
+      "check": "new_money_only: money in = money out at the switch",
+      "expected": "gross = net + costs",
+      "got": "ok",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A8",
+      "field": "new_money_only.switch"
+    },
+    {
+      "check": "selective_switch: money in = money out at the switch",
+      "expected": "gross = net + costs",
+      "got": "₹0",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A8",
+      "field": "selective_switch.switch"
+    },
+    {
+      "check": "tax_smart: money in = money out at the switch",
+      "expected": "gross = net + costs",
+      "got": "₹0",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A8",
+      "field": "tax_smart.switch"
+    },
+    {
+      "check": "same_fund_direct: money in = money out at the switch",
+      "expected": "gross = net + costs",
+      "got": "₹0",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A8",
+      "field": "same_fund_direct.switch"
+    },
+    {
+      "check": "Recommended strategy is not dominated",
+      "expected": "no strategy better on every metric",
+      "got": "none",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A9",
+      "field": "recommendation"
+    },
+    {
+      "check": "Advice unchanged with a different seed (43)",
+      "expected": "tax_smart",
+      "got": "tax_smart",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A9",
+      "field": "monte_carlo.seed"
+    },
+    {
+      "check": "icici_largecap_regular: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "1.60%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.icici_largecap_regular.ter"
+    },
+    {
+      "check": "icici_largecap_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.90%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.icici_largecap_direct.ter"
+    },
+    {
+      "check": "uti_nifty50_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.20%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.uti_nifty50_direct.ter"
+    },
+    {
+      "check": "uti_nifty50_regular: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.45%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.uti_nifty50_regular.ter"
+    },
+    {
+      "check": "hdfc_nifty50_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.20%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.hdfc_nifty50_direct.ter"
+    },
+    {
+      "check": "icici_baf_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.85%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.icici_baf_direct.ter"
+    },
+    {
+      "check": "icici_baf_regular: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "1.45%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.icici_baf_regular.ter"
+    },
+    {
+      "check": "hdfc_baf_regular: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "1.40%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.hdfc_baf_regular.ter"
+    },
+    {
+      "check": "icici_corpbond_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.35%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.icici_corpbond_direct.ter"
+    },
+    {
+      "check": "hdfc_corpbond_regular: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.60%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.hdfc_corpbond_regular.ter"
+    },
+    {
+      "check": "bharat_bond_2030_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.06%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.bharat_bond_2030_direct.ter"
+    },
+    {
+      "check": "hdfc_liquid_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.20%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.hdfc_liquid_direct.ter"
+    },
+    {
+      "check": "hdfc_liquid_regular: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.30%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.hdfc_liquid_regular.ter"
+    },
+    {
+      "check": "sbi_gold_fof_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.60%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.sbi_gold_fof_direct.ter"
+    },
+    {
+      "check": "sbi_gold_etf: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.65%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.sbi_gold_etf.ter"
+    },
+    {
+      "check": "nippon_goldbees_etf: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.80%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.nippon_goldbees_etf.ter"
+    },
+    {
+      "check": "kotak_arbitrage_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.43%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.kotak_arbitrage_direct.ter"
+    },
+    {
+      "check": "ppfas_flexi_regular: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "1.33%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.ppfas_flexi_regular.ter"
+    },
+    {
+      "check": "ppfas_flexi_direct: TER within 0%-3%",
+      "expected": "0%-3%",
+      "got": "0.63%",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "funds.ppfas_flexi_direct.ter"
+    },
+    {
+      "check": "advisor_full_switch: gross = net + loads + tax + penalty + buy-back + STT + stamp",
+      "expected": "0",
+      "got": "0.00",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "advisor_full_switch.switch.totals"
+    },
+    {
+      "check": "selective_switch: gross = net + loads + tax + penalty + buy-back + STT + stamp",
+      "expected": "0",
+      "got": "0.00",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "selective_switch.switch.totals"
+    },
+    {
+      "check": "tax_smart: gross = net + loads + tax + penalty + buy-back + STT + stamp",
+      "expected": "0",
+      "got": "0.00",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "tax_smart.switch.totals"
+    },
+    {
+      "check": "same_fund_direct: gross = net + loads + tax + penalty + buy-back + STT + stamp",
+      "expected": "0",
+      "got": "0.00",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "same_fund_direct.switch.totals"
+    },
+    {
+      "check": "Recommended strategy passes every gate",
+      "expected": "pass",
+      "got": "pass",
+      "passed": true,
+      "severity": "fail",
+      "agent": "A10",
+      "field": "recommendation.gates"
+    },
+    {
+      "check": "Monte Carlo history for equity mostly real data",
+      "expected": "< 50% synthetic",
+      "got": "0%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A10",
+      "field": "history.equity"
+    },
+    {
+      "check": "Monte Carlo history for active mostly real data",
+      "expected": "< 50% synthetic",
+      "got": "0%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A10",
+      "field": "history.active"
+    },
+    {
+      "check": "Monte Carlo history for hybrid mostly real data",
+      "expected": "< 50% synthetic",
+      "got": "0%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A10",
+      "field": "history.hybrid"
+    },
+    {
+      "check": "Monte Carlo history for debt mostly real data",
+      "expected": "< 50% synthetic",
+      "got": "0%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A10",
+      "field": "history.debt"
+    },
+    {
+      "check": "Monte Carlo history for liquid mostly real data",
+      "expected": "< 50% synthetic",
+      "got": "0%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A10",
+      "field": "history.liquid"
+    },
+    {
+      "check": "Monte Carlo history for gold mostly real data",
+      "expected": "< 50% synthetic",
+      "got": "0%",
+      "passed": true,
+      "severity": "warn",
+      "agent": "A10",
+      "field": "history.gold"
+    }
+  ],
+  "rules_used": {
+    "CESS": 31923,
+    "CG_BASIC_EXEMPTION_SHORTFALL": 9488,
+    "CG_EQUITY_LT": 39588,
+    "CG_EQUITY_ST": 447,
+    "CG_GOLD_PHYSICAL": 16,
+    "CG_GRANDFATHER": 3040,
+    "INSURANCE_PAYOUT": 1,
+    "NR_REBATE": 26,
+    "NR_SLABS": 26,
+    "NR_STD_DEDUCTION": 26,
+    "OR_DEDUCTION_CAPS": 31897,
+    "OR_REBATE": 31897,
+    "OR_SLABS": 31897,
+    "OR_STD_DEDUCTION": 31897,
+    "SURCHARGE": 31923
+  },
+  "rules_unverified": [
+    "CESS",
+    "CG_BASIC_EXEMPTION_SHORTFALL",
+    "CG_EQUITY_LT",
+    "CG_EQUITY_ST",
+    "CG_GOLD_PHYSICAL",
+    "CG_GRANDFATHER",
+    "INSURANCE_PAYOUT",
+    "NR_REBATE",
+    "NR_SLABS",
+    "NR_STD_DEDUCTION",
+    "OR_DEDUCTION_CAPS",
+    "OR_REBATE",
+    "OR_SLABS",
+    "OR_STD_DEDUCTION",
+    "SURCHARGE"
+  ]
+}

@@ -1,0 +1,78 @@
+# Persona E: 40-year-old VC partner investing PERSONAL money.
+# Reframed (Reasoning doc): a VC fund investing other people's money is not
+# a personal switch decision. High salary, top surcharge band, large
+# unlisted startup stakes, liquid money in regular-plan funds via a
+# private bank. Carry (performance fees) is ignored: too lumpy to model.
+
+sheet_total: 40000000
+
+persona:
+  id: e
+  name: "E VC partner, 40"
+  short: "40, VC partner, ₹1.2 Cr salary, ₹2 Cr in unlisted startups"
+  age: 40
+  city: Bengaluru
+  occupation: "Partner at a venture capital firm, investing personal money"
+  employment: salaried
+  regime: new
+  compare_regimes: false
+  income:
+    salary: 12000000             # (assumption) -> 15% surcharge band
+  expenses_annual: 3600000
+  monthly_saving: 350000
+  saving_growth: 0.06
+  retirement_age: 55             # (assumption) early retirement
+  life_expectancy: 90
+  retirement_spending_today: 2500000
+  risk:
+    ruin_limit: 0.10
+    liquidity_months: 6
+    life_cover_need: 50000000
+    existing_term_cover: 50000000
+    comfort: high
+  current_saving_allocation:
+    ci_active_regular: 0.7
+    ci_liquid_regular: 0.3
+  proposed_saving_allocation:
+    uti_nifty50_direct: 0.4
+    ppfas_flexi_direct: 0.3
+    hdfc_liquid_direct: 0.3
+  advisor_note: "A fee-only planner proposes direct plans for everything, replacing the private bank's regular plans."
+  notes:
+    - "Carried interest is ignored (lumpy, unpredictable)."
+
+holdings:
+  - id: ci_active_regular
+    name: "Active large-cap funds via private bank (regular)"
+    product_type: mutual_fund
+    fund_key: icici_largecap_regular
+    value: 15000000
+    cost_basis: 8000000
+    sip:
+      start: 2016-01-10
+      end: 2026-11-10
+    proposal:
+      action: switch
+      targets:
+        - {fund_key: uti_nifty50_direct, share: 0.6}
+        - {fund_key: ppfas_flexi_direct, share: 0.4}
+
+  - id: ci_liquid_regular
+    name: "Liquid fund, regular plan"
+    product_type: mutual_fund
+    fund_key: hdfc_liquid_regular
+    value: 5000000
+    cost_basis: 4400000
+    buy_date: 2023-06-01
+    proposal:
+      action: switch
+      targets: [{fund_key: hdfc_liquid_direct, share: 1.0}]
+
+  - id: ci_unlisted
+    name: "Unlisted startup stakes"
+    product_type: unlisted_shares
+    value: 20000000
+    cost_basis: 10000000
+    buy_date: 2021-06-01
+    locked: true
+    params: {illiquid: true}

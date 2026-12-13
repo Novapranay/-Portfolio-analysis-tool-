@@ -1,0 +1,315 @@
+# =====================================================================
+# Tax rulebook: FY 2026-27 (Tax Year 2026-27, Income-tax Act, 2025)
+# =====================================================================
+# Why a YAML file and not code (decision D2): tax rates change every
+# Budget. Keeping every number here, next to its source, means a Budget
+# change is a file edit, and a reviewer can check each number against
+# the source without reading Python.
+#
+# Status legend for every rule:
+#   verified       -> checked against the Act text or an official circular
+#   partly_checked -> confirmed by at least one reputable secondary source
+#                     (news, ClearTax, bank blog), Act text not yet read
+#   to_verify      -> from general knowledge; must be checked before trusting
+#
+# Section numbers: most websites still quote the Income-tax Act, 1961.
+# The 2025 Act renumbered everything. We keep the 1961 number (which
+# everyone recognises) and the 2025 number where a source gave it.
+# The CBDT concordance table is the authority for the mapping.
+# =====================================================================
+
+meta:
+  fy: "2026-27"
+  label: "Tax Year 2026-27 (FY 2026-27), Income-tax Act, 2025"
+  act: "Income-tax Act, 2025 (in force from 1 April 2026)"
+  fy_start: 2026-04-01
+  fy_end: 2027-03-31
+  rulebook_version: "2026-12-13.1"
+  assumption_future_years: >
+    Sales in later financial years (FY 2027-28 onwards) are taxed with
+    these same rules. That is an assumption: every Budget can change them.
+  concordance_source: https://www.incometaxindia.gov.in/documents/d/guest/english-salient-features-of-new-income-tax-act-pdf
+
+rules:
+
+  # ---------------- Income slabs ----------------
+  NR_SLABS:
+    desc: "New regime slab rates (default regime). Income here = taxable income after the standard deduction."
+    bands:            # [upper limit of band in rupees (null = no limit), rate]
+      - [400000, 0.00]
+      - [800000, 0.05]
+      - [1200000, 0.10]
+      - [1600000, 0.15]
+      - [2000000, 0.20]
+      - [2400000, 0.25]
+      - [null, 0.30]
+    basic_exemption: 400000
+    status: partly_checked
+    section_1961: "115BAC"
+    section_2025: "202 (to verify)"
+    sources:
+      - https://www.business-standard.com/budget/news/budget-2026-ltcg-tax-rates-unchanged-for-fy27-fm-sitharaman-126020100424_1.html
+      - https://www.businesstoday.in/personal-finance/tax/story/tax-slabs-fy-2026-27-what-budget-2026-changed-for-individual-taxpayers-and-which-regime-works-best-514044-2026-02-01
+      - https://scroll.in/latest/1090410/scroll_in
+    note: "Budget 2026 left the FY 2025-26 slabs unchanged for FY 2026-27 (several news sources)."
+
+  NR_STD_DEDUCTION:
+    desc: "Standard deduction from salary or employer pension, new regime"
+    amount: 75000
+    status: partly_checked
+    section_1961: "16(ia)"
+    sources:
+      - https://www.hdfc.bank.in/blogs/union-budget/budget-2026-27-income-tax-act-2026-tax-slabs-stt
+
+  NR_REBATE:
+    desc: "Rebate (old 87A) in the new regime: tax on slab income is nil when total income is up to 12 lakh"
+    income_limit: 1200000
+    max_rebate: 60000
+    marginal_relief: true
+    applies_to_special_rate_income: false   # never reduces tax on STCG 111A / LTCG 112A
+    status: partly_checked
+    section_1961: "87A"
+    section_2025: "156"
+    sources:
+      - https://www.hdfc.bank.in/blogs/union-budget/budget-2026-27-income-tax-act-2026-tax-slabs-stt
+      - https://cleartax.in/s/income-tax-act-2025-section-numbers-old-vs-new
+    note: "Finance Act 2025 made explicit that the rebate does not apply to tax on special-rate capital gains."
+
+  OR_SLABS:
+    desc: "Old regime slab rates by age (60-79 = senior, 80+ = super senior)"
+    bands_below_60:
+      - [250000, 0.00]
+      - [500000, 0.05]
+      - [1000000, 0.20]
+      - [null, 0.30]
+    bands_60_to_79:
+      - [300000, 0.00]
+      - [500000, 0.05]
+      - [1000000, 0.20]
+      - [null, 0.30]
+    bands_80_plus:
+      - [500000, 0.00]
+      - [1000000, 0.20]
+      - [null, 0.30]
+    status: partly_checked
+    section_1961: "First Schedule"
+    sources:
+      - https://newsable.asianetnews.com/amp/business/income-tax-slabs-fy-2026-27-new-and-old-regime-rates-after-budget-2026-articleshow-qfyug0k
+    note: "Old regime slabs have not changed since FY 2014-15."
+
+  OR_STD_DEDUCTION:
+    desc: "Standard deduction from salary or employer pension, old regime"
+    amount: 50000
+    status: partly_checked
+    section_1961: "16(ia)"
+    sources:
+      - https://cleartax.in/s/income-tax-slabs
+
+  OR_REBATE:
+    desc: "Rebate (old 87A) in the old regime: up to 12,500 when total income is up to 5 lakh. Not available against LTCG 112A."
+    income_limit: 500000
+    max_rebate: 12500
+    status: to_verify
+    section_1961: "87A"
+
+  OR_DEDUCTION_CAPS:
+    desc: "Caps on the common old-regime deductions (Chapter VI-A and house property)"
+    sec_80C: 150000          # EPF employee share, PPF, life insurance premium, ELSS, NSC ...
+    sec_80CCD_1B: 50000      # extra NPS contribution
+    sec_80D_below_60: 25000  # health insurance, self and family
+    sec_80D_senior: 50000
+    sec_80TTA: 10000         # savings-account interest, below 60
+    sec_80TTB_senior: 50000  # all bank/post-office interest, seniors only
+    sec_24b_home_loan: 200000
+    status: to_verify
+    section_1961: "80C, 80CCD(1B), 80D, 80TTA, 80TTB, 24(b)"
+
+  # ---------------- Surcharge and cess ----------------
+  SURCHARGE:
+    desc: "Surcharge on income tax for high incomes. Rate depends on total income. New regime is capped at 25%."
+    bands_new:              # [threshold above which the rate applies, rate]
+      - [5000000, 0.10]
+      - [10000000, 0.15]
+      - [20000000, 0.25]
+    bands_old:
+      - [5000000, 0.10]
+      - [10000000, 0.15]
+      - [20000000, 0.25]
+      - [50000000, 0.37]
+    special_rate_cap: 0.15   # max surcharge on STCG 111A, LTCG 112A/112 and dividends
+    marginal_relief: true
+    status: to_verify
+    section_1961: "Finance Act, Part I of First Schedule"
+    sources:
+      - https://cleartax.in/s/income-tax-surcharge
+
+  CESS:
+    desc: "Health and Education Cess on (tax + surcharge)"
+    rate: 0.04
+    status: partly_checked
+    sources:
+      - https://www.hdfc.bank.in/blogs/union-budget/budget-2026-27-income-tax-act-2026-tax-slabs-stt
+
+  # ---------------- Capital gains ----------------
+  CG_EQUITY_LT:
+    desc: "LTCG on listed equity shares and equity-oriented funds (65%+ in Indian equity) held more than 12 months"
+    holding_months: 12
+    rate: 0.125
+    annual_exemption: 125000      # first 1.25 lakh of such gains each financial year is tax-free
+    indexation: false
+    status: partly_checked
+    section_1961: "112A"
+    sources:
+      - https://www.business-standard.com/budget/news/budget-2026-ltcg-tax-rates-unchanged-for-fy27-fm-sitharaman-126020100424_1.html
+    note: "Budget 2026 left LTCG at 12.5% and the 1.25 lakh exemption unchanged."
+
+  CG_EQUITY_ST:
+    desc: "STCG on listed equity shares and equity-oriented funds held 12 months or less"
+    rate: 0.20
+    status: partly_checked
+    section_1961: "111A"
+    sources:
+      - https://www.hdfc.bank.in/blogs/union-budget/budget-2026-27-income-tax-act-2026-tax-slabs-stt
+
+  CG_GRANDFATHER:
+    desc: "Equity bought before 1 Feb 2018: cost = higher of actual cost and (lower of FMV on 31 Jan 2018 and sale price)"
+    cutoff_buy_before: 2018-02-01
+    fmv_date: 2018-01-31
+    status: to_verify
+    section_1961: "112A(2), 55(2)(ac)"
+
+  CG_BASIC_EXEMPTION_SHORTFALL:
+    desc: >
+      Resident individuals: if income other than STCG 111A / LTCG 112A is
+      below the basic exemption limit, the unused part of the limit
+      reduces those gains. This is why a student with no other income
+      pays nothing on small equity gains.
+    status: to_verify
+    section_1961: "111A(1) proviso, 112A(4)"
+
+  CG_DEBT_SPECIFIED:
+    desc: >
+      'Specified mutual funds' (more than 65% in debt and money-market
+      instruments) bought on or after 1 April 2023: every gain is taxed at
+      slab rate whatever the holding period. Liquid, target-maturity and
+      corporate bond funds fall here.
+    cutoff_buy_on_or_after: 2023-04-01
+    status: to_verify
+    section_1961: "50AA"
+    sources:
+      - https://cleartax.in/s/debt-mutual-funds-taxation
+
+  CG_DEBT_OLD:
+    desc: "Debt funds bought before 1 April 2023: LTCG after 24 months at 12.5% without indexation; else slab"
+    holding_months: 24
+    rate: 0.125
+    status: to_verify
+    section_1961: "112"
+
+  CG_GOLD_ETF:
+    desc: "Gold ETF (listed units): LTCG after 12 months at 12.5% without indexation; else slab. No 1.25 lakh exemption."
+    holding_months: 12
+    rate: 0.125
+    status: to_verify
+    section_1961: "112"
+
+  CG_GOLD_FOF:
+    desc: "Gold fund-of-funds (not 'specified' from 1 April 2025): LTCG after 24 months at 12.5%; else slab"
+    holding_months: 24
+    rate: 0.125
+    status: to_verify
+    section_1961: "112, 50AA as amended by Finance Act 2024"
+
+  CG_GOLD_PHYSICAL:
+    desc: "Physical gold (coins, bars, jewellery): LTCG after 24 months at 12.5% without indexation; else slab"
+    holding_months: 24
+    rate: 0.125
+    status: to_verify
+    section_1961: "112"
+
+  CG_UNLISTED:
+    desc: "Unlisted shares (startup stakes): LTCG after 24 months at 12.5% without indexation; else slab"
+    holding_months: 24
+    rate: 0.125
+    status: to_verify
+    section_1961: "112"
+
+  # ---------------- Products ----------------
+  FD_INTEREST:
+    desc: "Bank FD interest is taxed every year at slab rate as it accrues, even if not paid out"
+    status: partly_checked
+    section_1961: "56, 145"
+    sources:
+      - https://cleartax.in/s/fixed-deposit-tax
+
+  INSURANCE_PAYOUT:
+    desc: >
+      Maturity or surrender proceeds of a life policy are tax-free if the
+      yearly premium is at most 10% of the sum assured (policies issued
+      from 1 April 2012). Policies issued from 1 April 2023 with total
+      yearly premium above 5 lakh are taxable. Surrender within 2 years of
+      start reverses the 80C deduction (old regime).
+    premium_pct_of_sa_max: 0.10
+    high_premium_from: 2023-04-01
+    high_premium_limit: 500000
+    reversal_if_surrendered_within_years: 2
+    status: to_verify
+    section_1961: "10(10D), 80C(5)"
+
+  PPF_EPF:
+    desc: "PPF fully tax-free (EEE). EPF interest tax-free except on employee contributions above 2.5 lakh a year."
+    epf_contribution_threshold: 250000
+    status: to_verify
+    section_1961: "10(11), 10(12)"
+
+  NPS_EXIT_GOVT:
+    desc: "NPS exit at superannuation for government subscribers: up to 60% lump sum (tax-free), at least 40% buys an annuity (annuity income taxed at slab)"
+    lump_sum_max: 0.60
+    annuity_min: 0.40
+    lump_sum_tax_free: 0.60
+    small_corpus_full_withdrawal: 800000
+    status: partly_checked
+    section_1961: "10(12A)"
+    sources:
+      - https://www.businesstoday.in/personal-finance/retirement-planning/story/pfrda-eases-nps-exit-rules-for-non-government-subscribers-lowers-mandatory-annuity-to-20-507010-2025-12-17
+      - https://upstox.com/news/personal-finance/investing/new-nps-exit-rules-2025-for-government-subscribers-central-government-employees-5-key-things-to-know/article-186314
+    note: "One July 2026 guide claims 80% for government subscribers; not confirmed by PFRDA text, so 60:40 is kept."
+
+  NPS_EXIT_NONGOVT:
+    desc: "NPS exit for non-government subscribers (PFRDA, Dec 2025): up to 80% lump sum, at least 20% annuity. Tax on the lump sum above 60% is unclear."
+    lump_sum_max: 0.80
+    annuity_min: 0.20
+    lump_sum_tax_free: 0.60
+    status: partly_checked
+    sources:
+      - https://www.businesstoday.in/personal-finance/retirement-planning/story/pfrda-eases-nps-exit-rules-for-non-government-subscribers-lowers-mandatory-annuity-to-20-507010-2025-12-17
+
+  GOVT_PENSION:
+    desc: "Pension from a former employer (incl. state old pension scheme) is taxed as salary; standard deduction applies"
+    status: to_verify
+    section_1961: "17(1)(ii), 16(ia)"
+
+  # ---------------- Small transaction costs ----------------
+  STAMP_DUTY_MF:
+    desc: "Stamp duty on mutual fund purchases (not on redemption)"
+    rate: 0.00005
+    status: to_verify
+    sources:
+      - https://www.amfiindia.com/
+
+  STT_EQUITY_MF:
+    desc: "Securities Transaction Tax on redemption of equity-oriented fund units"
+    rate: 0.00001
+    status: to_verify
+    note: "Budget 2026 raised STT on futures and options; MF redemption rate assumed unchanged."
+
+# Which capital-gains rule each product tax class uses.
+tax_classes:
+  equity:          {lt_rule: CG_EQUITY_LT, st_rule: CG_EQUITY_ST, lt_months: 12, kind: equity}
+  debt_specified:  {slab_rule: CG_DEBT_SPECIFIED, kind: slab}
+  debt_old:        {lt_rule: CG_DEBT_OLD, lt_months: 24, kind: other}
+  gold_etf:        {lt_rule: CG_GOLD_ETF, lt_months: 12, kind: other}
+  gold_fof:        {lt_rule: CG_GOLD_FOF, lt_months: 24, kind: other}
+  gold_physical:   {lt_rule: CG_GOLD_PHYSICAL, lt_months: 24, kind: other}
+  unlisted:        {lt_rule: CG_UNLISTED, lt_months: 24, kind: other}
+  exempt:          {kind: exempt}

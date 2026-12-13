@@ -1,0 +1,104 @@
+# Persona D: 60-year-old retired textile and manufacturing entrepreneur.
+# The businesses are now a family business that still pays him (Q12).
+# Withdrawals start now, so a crash in year one hurts most (sequence risk).
+# Heavy in FDs and a policy that matures in a year. Covers the brief's
+# "cautious older" persona.
+
+sheet_total: 57950000
+
+persona:
+  id: d
+  name: "D Retired entrepreneur, 60"
+  short: "60, retired, family-business pay, FD-heavy, withdrawals start now"
+  age: 60
+  city: Surat
+  occupation: "Retired textile and manufacturing entrepreneur"
+  employment: retired
+  regime: new
+  compare_regimes: true
+  income:
+    salary: 1200000              # (assumption) pay from the family company (director's salary)
+  old_regime_deductions:
+    sec_80D: 50000
+    sec_80TTB: 50000
+  expenses_annual: 1800000
+  monthly_saving: 0
+  retirement_age: 60
+  life_expectancy: 90
+  retirement_spending_today: 1800000
+  income_streams:
+    - {name: "Family business pay", start_age: 60, end_age: 72, annual_today: 1200000, indexed: true, taxable_as: salary}
+  risk:
+    ruin_limit: 0.05             # cautious older persona
+    liquidity_months: 12
+    life_cover_need: 0           # children are independent
+    comfort: low
+  current_saving_allocation: {}
+  proposed_saving_allocation: {}
+  advisor_note: "A distributor proposes moving FDs, the policy and the equity funds into a REGULAR balanced advantage fund, and gold into an ETF."
+
+holdings:
+  - id: ci_fd
+    name: "Senior-citizen bank FDs"
+    product_type: fd
+    value: 18000000
+    params: {rate: 0.075, months_to_maturity: 6, premature_penalty: 0.01}
+    proposal:
+      action: switch
+      targets: [{fund_key: icici_baf_regular, share: 1.0}]
+
+  - id: ci_lic
+    name: "LIC endowment maturing Dec 2027"
+    product_type: endowment
+    value: 1950000               # surrender value (assumption)
+    params:
+      issue_date: 2007-12-20
+      term_years: 20
+      premiums_paid: 19
+      annual_premium: 100000
+      sum_assured: 1200000
+      vested_bonus: 1026000
+      bonus_per_1000: 45
+      final_additional_bonus: 150000
+      agent_commission_renewal: 0.05
+    proposal:
+      action: surrender_and_invest
+      targets: [{fund_key: icici_baf_regular, share: 1.0}]
+
+  - id: ci_equity_regular
+    name: "Large-cap fund, regular plan (SIPs 2012-2019)"
+    product_type: mutual_fund
+    fund_key: icici_largecap_regular
+    value: 4000000
+    cost_basis: 1500000
+    sip:
+      start: 2012-04-05
+      end: 2019-03-05
+    proposal:
+      action: switch
+      targets: [{fund_key: icici_baf_regular, share: 1.0}]
+
+  - id: ci_gold_physical
+    name: "Gold coins"
+    product_type: gold_physical
+    value: 1000000
+    cost_basis: 300000
+    buy_date: 2015-05-01
+    params: {buyback_deduction: 0.03, storage_cost_annual: 5000}
+    proposal:
+      action: switch
+      targets: [{fund_key: nippon_goldbees_etf, share: 1.0}]
+
+  - id: ci_scss
+    name: "Senior Citizens' Savings Scheme"
+    product_type: scss
+    value: 3000000
+    locked: true
+    params: {rate: 0.082, maturity_date: 2031-06-01, interest_taxable: true}
+
+  - id: ci_house
+    name: "Own house"
+    product_type: real_estate
+    value: 30000000
+    locked: true
+    params: {illiquid: true}

@@ -1,0 +1,126 @@
+# P0: the brief's reference investor.
+# 45, salaried, Pune, 30% slab, about ₹70 lakh, retires at 60.
+# Numbers marked (assumption) are not in the brief; each is listed in
+# REASONING_LOG.md with why it was chosen. Change them here.
+
+sheet_total: 7000000
+
+persona:
+  id: p0
+  name: "P0 Reference investor (the brief)"
+  short: "45, Pune, salaried, 30% slab, ₹70 lakh, retires at 60"
+  age: 45
+  city: Pune
+  occupation: "Salaried professional"
+  employment: salaried
+  regime: new                    # decision D12: new regime is the main case
+  compare_regimes: true          # old regime is run alongside
+  income:
+    salary: 3000000              # (assumption) ~₹30 lakh puts him in the 30% slab in both regimes
+  old_regime_deductions:
+    sec_80C: 150000              # capped at 1.5 lakh (see detail below)
+    sec_80D: 25000               # health insurance (assumption)
+  deduction_detail_80C:          # what fills 80C: already above the cap WITHOUT the policy
+    epf_employee_share: 144000
+    ppf: 50000
+    endowment_premium: 135000
+  expenses_annual: 1200000       # (assumption) ₹1 lakh a month household spending
+  monthly_saving: 40000          # (assumption) new money invested each month, besides EPF/PPF
+  saving_growth: 0.05            # grows with salary
+  retirement_age: 60
+  life_expectancy: 90
+  retirement_spending_today: 840000   # Q7 plan: 70% of today's spending, in today's rupees
+  risk:
+    ruin_limit: 0.10
+    liquidity_months: 6
+    life_cover_need: 10000000    # (assumption) ~8x yearly spending until 60
+    existing_term_cover: 7500000 # (assumption) term plan already held
+    comfort: moderate
+  current_saving_allocation:     # where new money goes today: the SIP continues
+    ci_active_largecap: 1.0
+  proposed_saving_allocation:    # the advisor's PI for new money
+    uti_nifty50_direct: 1.0
+  advisor_note: "The brief's proposal: index fund (direct), surrender policy into hybrid + term, FDs to liquid + target maturity, gold to ETF."
+
+holdings:
+  - id: ci_active_largecap
+    name: "Active large-cap fund, regular plan"
+    product_type: mutual_fund
+    fund_key: icici_largecap_regular
+    value: 1500000
+    cost_basis: 600000
+    sip:                         # Q3 plan: monthly SIP; 12 years makes the 2.5x gain realistic
+      start: 2014-12-10
+      end: 2026-11-10
+    proposal:
+      action: switch
+      targets: [{fund_key: uti_nifty50_direct, share: 1.0}]
+
+  - id: ci_endowment
+    name: "Endowment insurance policy (20-year, 8 premiums paid)"
+    product_type: endowment
+    value: 1000000               # surrender value today (brief)
+    params:
+      issue_date: 2019-01-20
+      term_years: 20
+      premiums_paid: 8
+      annual_premium: 135000     # (assumption) 6.75% of sum assured -> proceeds tax-free
+      sum_assured: 2000000       # (assumption, Q4 open)
+      vested_bonus: 720000       # (assumption) 8 years x ₹45 per ₹1,000 sum assured
+      bonus_per_1000: 45         # (assumption) simple reversionary bonus, not guaranteed
+      final_additional_bonus: 250000   # (assumption) paid only at maturity or death
+      expected_irr: 0.05         # brief: implied return about 5%; A4 checks the model reproduces it
+      agent_commission_renewal: 0.05   # (approximate) renewal commission on each premium
+    proposal:
+      action: surrender_and_invest
+      targets: [{fund_key: icici_baf_direct, share: 1.0}]
+      term_cover: {sum_assured: 5000000, annual_premium: 14000, to_age: 60, premium_status: approximate}
+      note: "Surrender; buy term cover; invest in a hybrid fund (brief)"
+
+  - id: ci_fd
+    name: "Bank fixed deposits"
+    product_type: fd
+    value: 1000000
+    params:
+      rate: 0.07                 # brief
+      months_to_maturity: 7      # (assumption) FDs mature in July 2027
+      premature_penalty: 0.01    # (assumption) typical bank penalty on breaking early
+    proposal:
+      action: switch
+      targets:
+        - {fund_key: hdfc_liquid_direct, share: 0.3}       # emergency money
+        - {fund_key: bharat_bond_2030_direct, share: 0.7}  # target-maturity debt fund
+
+  - id: ci_epf
+    name: "EPF"
+    product_type: epf
+    value: 1400000               # (assumption) EPF + PPF = ₹20 lakh in the brief, split 14 + 6
+    locked: true
+    params: {rate: 0.0825, monthly_contribution: 24000, contribution_growth: 0.05}
+
+  - id: ci_ppf
+    name: "PPF"
+    product_type: ppf
+    value: 600000
+    locked: true
+    params: {rate: 0.071, annual_contribution: 50000}
+
+  - id: ci_gold_physical
+    name: "Physical gold (coins)"
+    product_type: gold_physical
+    value: 500000
+    cost_basis: 150000           # (assumption) bought in 2019
+    buy_date: 2019-10-15
+    params:
+      buyback_deduction: 0.03    # (assumption) jeweller/bank deducts ~3% when buying back coins
+      storage_cost_annual: 3000  # (assumption) bank locker share
+    proposal:
+      action: switch
+      targets: [{fund_key: nippon_goldbees_etf, share: 1.0}]
+
+  - id: ci_plot
+    name: "Real estate (plot)"
+    product_type: real_estate
+    value: 1000000
+    locked: true
+    params: {illiquid: true}

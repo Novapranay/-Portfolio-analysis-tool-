@@ -1,0 +1,68 @@
+# Run-wide settings. Every number a result depends on lives here or in
+# rules/, products/ or personas/, never inside the Python code.
+# "approximate" = a starting value from general knowledge; the A3/A7 logs
+# print the historical figure next to it so you can judge it.
+
+as_of: 2026-12-13            # valuation date for every holding
+rulebook: tax_FY2026-27.yaml
+comparison_rulebook: tax_FY2025-26.yaml
+
+monte_carlo:
+  paths: 20000               # brief asks for at least 2,000; 20,000 measured necessary (decision D7)
+  seed: 42
+  check_seed: 43             # second seed for the convergence check
+  model: bootstrap           # bootstrap (base) | student_t (check)
+  block_months: 12           # block bootstrap keeps 12-month runs together (crashes, correlations)
+  history_start: 2010-07-01  # first month every Monte Carlo series has real data
+  student_t_df: 5            # fat tails for the check model
+  sensitivity_paths: 5000    # paths per sensitivity re-run (A9)
+  bisection_paths: 3000
+  liquidation_gain_real: spending  # wealth measure: gains taxed as if drawn down at one year's spending (D30)
+
+# Capital market assumptions: long-run NOMINAL returns a year, GROSS of
+# fund expenses (TER is subtracted per product). The bootstrap keeps the
+# historical ups and downs but shifts each series so its long-run growth
+# equals these numbers (decision D16).
+cma:
+  equity: 0.115              # approximate: Nifty 50 TRI long-run 11-12%
+  equity_vol_note: "volatility comes from history, not from this file"
+  debt: 0.0725               # approximate: corporate bond / target-maturity
+  liquid: 0.0625             # approximate: near the repo rate + spread
+  gold: 0.08                 # approximate: long-run INR gold
+  hybrid: 0.095              # approximate: balanced advantage, between equity and debt
+  arbitrage: 0.065           # approximate: close to liquid funds before tax
+  inflation: 0.05            # approximate: CPI (RBI target 4% +/- 2%)
+  real_estate_real: 0.01     # plot/house growth above inflation (approximate)
+  unlisted_equity: 0.14      # startup stakes: higher return, far higher risk (approximate)
+  unlisted_extra_vol: 0.30
+  active_alpha: 0.0          # active fund return before fees minus index; 0 base, +/-1% sensitivity
+  inflation_2026_fill: 0.035 # World Bank has no 2026 CPI yet: synthetic fill (labelled)
+
+# The "best overall outcome" rule (Reasoning doc). Change thresholds here.
+outcome_rule:
+  objective_age: 80          # rank on 10th-percentile real wealth at this age
+  objective_percentile: 10
+  materiality: 0.03          # a switch must beat Stay by 3% on the objective
+  tie_band: 0.02             # within 2%: prefer shorter break-even, then less tax today
+  default_ruin_limit: 0.10
+  default_liquidity_months: 6
+
+sensitivity:
+  equity_shift: [-0.02, 0.02]
+  inflation_shift: [-0.01, 0.01]
+  alpha: [-0.01, 0.01]
+  retirement_age_shift: [-3, 3]
+  ltcg_rate_shock: 0.15      # LTCG raised from 12.5% to 15%
+  slab_rate_shock: 0.05      # slab rates 5 points higher
+
+data:
+  cache_dir: data/cache
+  mfapi_max_age_days: 7      # re-download NAVs older than this (unless --offline)
+  max_gap_bdays: 5           # longer gaps are flagged, never silently filled
+  jump_flag: 0.15            # daily NAV move above 15% is flagged (often a merger)
+  worldbank_cpi_url: "https://api.worldbank.org/v2/country/IND/indicator/FP.CPI.TOTL.ZG?format=json&per_page=60"
+
+backtest:
+  windows_years: [1, 3, 5, 10]
+
+risk_free_rate: 0.065        # approximate 10-year G-sec yield; used to value guarantees

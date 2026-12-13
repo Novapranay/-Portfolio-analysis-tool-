@@ -1,0 +1,33 @@
+{
+  "regime_compare": {
+    "tax_new": 412152.0,
+    "tax_old": 627952.0,
+    "better": "new",
+    "lost_80c_on_surrender": 0.0,
+    "table": "|  | New regime | Old regime |\n|---|---|---|\n| Income tax this year (no switch) | ₹4,12,152 | ₹6,27,952 |\n| Tax on the advisor's switch | ₹4,22,643 | ₹4,44,223 |",
+    "notes": [
+      "The new regime costs ₹2,15,800 less tax a year for this person today."
+    ]
+  },
+  "commission_meter": {
+    "now_per_year": 33000.0,
+    "after_per_year": 140713.8408951623,
+    "term_first_year": 0.0,
+    "lifetime": {
+      "stay": 606140.3813424631,
+      "advisor_full_switch": 3282812.427773896,
+      "selective_switch": 880145.5450494298,
+      "tax_smart": 882969.0211140809,
+      "same_fund_direct": 33687.32330617112
+    },
+    "table": "| Item | Basis | Per year |\n|---|---|---|\n| ci_lic | renewal commission on ₹1,00,000 premium | ₹5,000 |\n| ci_equity_regular | trail 0.70% of ₹40,00,000 | ₹28,000 |\n| -> icici_baf_regular | trail 0.60% of ₹1,78,19,109 | ₹1,06,915 |\n| -> icici_baf_regular | trail 0.60% of ₹19,49,902 | ₹11,699 |\n| -> icici_baf_regular | trail 0.60% of ₹36,83,295 | ₹22,100 |\n| -> nippon_goldbees_etf | trail 0.00% of ₹8,63,794 | ₹0 |",
+    "notes": [
+      "Advisor/distributor earns about ₹33,000 a year from what you hold today; after the advisor's proposal about ₹1,40,714 a year.",
+      "CONFLICT FLAG: the proposal increases what the advisor earns from you.",
+      "Lifetime commission (median path, today's rupees): stay ₹6.1 L, advisor_full_switch ₹32.8 L, selective_switch ₹8.8 L, tax_smart ₹8.8 L, same_fund_direct ₹0.3 L."
+    ]
+  },
+  "calendar_steps": [
+    "Switch today: equity regular, into direct plans (see the strategy table for the targets)."
+  ]
+}

@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+
+# run outputs are reproducible from the code + cache; only the submitted batch (runs/final) is kept in git,
+# so the reports, proposals and agent thinking logs can be read without a 30-minute run
+runs/*
+!runs/.gitkeep
+!runs/LATEST
+!runs/final/
+
+# NAV cache: kept OUT of git by default (re-download with `python run.py ...` without --offline).
+# To make the submission fully reproducible offline, delete this line and commit data/cache/.
+data/cache/

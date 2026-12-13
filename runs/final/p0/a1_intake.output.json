@@ -1,0 +1,1427 @@
+{
+  "as_of": "2026-12-13",
+  "persona": {
+    "id": "p0",
+    "name": "P0 Reference investor (the brief)",
+    "short": "45, Pune, salaried, 30% slab, ₹70 lakh, retires at 60",
+    "age": 45.0,
+    "city": "Pune",
+    "occupation": "Salaried professional",
+    "employment": "salaried",
+    "regime": "new",
+    "compare_regimes": true,
+    "resident": true,
+    "income": {
+      "salary": 3000000.0
+    },
+    "old_regime_deductions": {
+      "sec_80C": 150000.0,
+      "sec_80D": 25000.0
+    },
+    "deduction_detail_80C": {
+      "epf_employee_share": 144000.0,
+      "ppf": 50000.0,
+      "endowment_premium": 135000.0
+    },
+    "expenses_annual": 1200000.0,
+    "monthly_saving": 40000.0,
+    "saving_growth": 0.05,
+    "saving_start_age": null,
+    "saving_schedule": [],
+    "retirement_age": 60.0,
+    "life_expectancy": 90.0,
+    "retirement_spending_today": 840000.0,
+    "income_streams": [],
+    "risk": {
+      "ruin_limit": 0.1,
+      "liquidity_months": 6.0,
+      "life_cover_need": 10000000.0,
+      "existing_term_cover": 7500000.0,
+      "comfort": "moderate"
+    },
+    "ltcg_exemption_used_this_fy": 0.0,
+    "current_saving_allocation": {
+      "ci_active_largecap": 1.0
+    },
+    "proposed_saving_allocation": {
+      "uti_nifty50_direct": 1.0
+    },
+    "direct_saving_allocation": {},
+    "chunked": 0,
+    "pension_scenarios": {},
+    "pension_case": null,
+    "advisor_note": "The brief's proposal: index fund (direct), surrender policy into hybrid + term, FDs to liquid + target maturity, gold to ETF.",
+    "notes": [],
+    "assumptions": []
+  },
+  "holdings": [
+    {
+      "id": "ci_active_largecap",
+      "name": "Active large-cap fund, regular plan",
+      "product_type": "mutual_fund",
+      "fund_key": "icici_largecap_regular",
+      "value": 1500000.0,
+      "cost_basis": 600000.0,
+      "buy_date": null,
+      "sip": {
+        "start": "2014-12-10",
+        "end": "2026-11-10",
+        "day": null,
+        "lump_sums": []
+      },
+      "lots": [
+        {
+          "lot_id": "ci_active_largecap-L001",
+          "buy_date": "2014-12-10",
+          "units": 208.2953717582785,
+          "cost": 4166.666666666667,
+          "value": 20829.53717582785,
+          "fmv_31jan2018": 6349.182120828719
+        },
+        {
+          "lot_id": "ci_active_largecap-L002",
+          "buy_date": "2015-01-10",
+          "units": 205.9396162354973,
+          "cost": 4166.666666666667,
+          "value": 20593.96162354973,
+          "fmv_31jan2018": 6277.374856365624
+        },
+        {
+          "lot_id": "ci_active_largecap-L003",
+          "buy_date": "2015-02-10",
+          "units": 203.6105035710585,
+          "cost": 4166.666666666667,
+          "value": 20361.05035710585,
+          "fmv_31jan2018": 6206.379709610218
+        },
+        {
+          "lot_id": "ci_active_largecap-L004",
+          "buy_date": "2015-03-10",
+          "units": 201.52943830432832,
+          "cost": 4166.666666666667,
+          "value": 20152.943830432832,
+          "fmv_31jan2018": 6142.945451459085
+        },
+        {
+          "lot_id": "ci_active_largecap-L005",
+          "buy_date": "2015-04-10",
+          "units": 199.25020337327405,
+          "cost": 4166.666666666667,
+          "value": 19925.020337327405,
+          "fmv_31jan2018": 6073.470659238489
+        },
+        {
+          "lot_id": "ci_active_largecap-L006",
+          "buy_date": "2015-05-10",
+          "units": 197.0690386940965,
+          "cost": 4166.666666666667,
+          "value": 19706.90386940965,
+          "fmv_31jan2018": 6006.985207993378
+        },
+        {
+          "lot_id": "ci_active_largecap-L007",
+          "buy_date": "2015-06-10",
+          "units": 194.84024948791318,
+          "cost": 4166.666666666667,
+          "value": 19484.024948791317,
+          "fmv_31jan2018": 5939.048083613021
+        },
+        {
+          "lot_id": "ci_active_largecap-L008",
+          "buy_date": "2015-07-10",
+          "units": 192.70735996975782,
+          "cost": 4166.666666666667,
+          "value": 19270.73599697578,
+          "fmv_31jan2018": 5874.0341378874755
+        },
+        {
+          "lot_id": "ci_active_largecap-L009",
+          "buy_date": "2015-08-10",
+          "units": 190.527899986095,
+          "cost": 4166.666666666667,
+          "value": 19052.7899986095,
+          "fmv_31jan2018": 5807.600648537593
+        },
+        {
+          "lot_id": "ci_active_largecap-L010",
+          "buy_date": "2015-09-10",
+          "units": 188.3730890133529,
+          "cost": 4166.666666666667,
+          "value": 18837.30890133529,
+          "fmv_31jan2018": 5741.918501179194
+        },
+        {
+          "lot_id": "ci_active_largecap-L011",
+          "buy_date": "2015-10-10",
+          "units": 186.31099461491576,
+          "cost": 4166.666666666667,
+          "value": 18631.099461491576,
+          "fmv_31jan2018": 5679.062505985926
+        },
+        {
+          "lot_id": "ci_active_largecap-L012",
+          "buy_date": "2015-11-10",
+          "units": 184.2038755233391,
+          "cost": 4166.666666666667,
+          "value": 18420.38755233391,
+          "fmv_31jan2018": 5614.83408482724
+        },
+        {
+          "lot_id": "ci_active_largecap-L013",
+          "buy_date": "2015-12-10",
+          "units": 182.18742093379743,
+          "cost": 4166.666666666667,
+          "value": 18218.742093379744,
+          "fmv_31jan2018": 5553.369265329293
+        },
+        {
+          "lot_id": "ci_active_largecap-L014",
+          "buy_date": "2016-01-10",
+          "units": 180.12693817115544,
+          "cost": 4166.666666666667,
+          "value": 18012.693817115545,
+          "fmv_31jan2018": 5490.562395419461
+        },
+        {
+          "lot_id": "ci_active_largecap-L015",
+          "buy_date": "2016-02-10",
+          "units": 178.0897588242673,
+          "cost": 4166.666666666667,
+          "value": 17808.97588242673,
+          "fmv_31jan2018": 5428.465851569251
+        },
+        {
+          "lot_id": "ci_active_largecap-L016",
+          "buy_date": "2016-03-10",
+          "units": 176.20487363858993,
+          "cost": 4166.666666666667,
+          "value": 17620.487363858992,
+          "fmv_31jan2018": 5371.011481749619
+        },
+        {
+          "lot_id": "ci_active_largecap-L017",
+          "buy_date": "2016-04-10",
+          "units": 174.21205161517614,
+          "cost": 4166.666666666667,
+          "value": 17421.205161517613,
+          "fmv_31jan2018": 5310.267021350682
+        },
+        {
+          "lot_id": "ci_active_largecap-L018",
+          "buy_date": "2016-05-10",
+          "units": 172.30497615308377,
+          "cost": 4166.666666666667,
+          "value": 17230.497615308377,
+          "fmv_31jan2018": 5252.136255771121
+        },
+        {
+          "lot_id": "ci_active_largecap-L019",
+          "buy_date": "2016-06-10",
+          "units": 170.35626075077352,
+          "cost": 4166.666666666667,
+          "value": 17035.62607507735,
+          "fmv_31jan2018": 5192.7362370069495
+        },
+        {
+          "lot_id": "ci_active_largecap-L020",
+          "buy_date": "2016-07-10",
+          "units": 168.49139410303292,
+          "cost": 4166.666666666667,
+          "value": 16849.13941030329,
+          "fmv_31jan2018": 5135.892064821957
+        },
+        {
+          "lot_id": "ci_active_largecap-L021",
+          "buy_date": "2016-08-10",
+          "units": 166.58580912124114,
+          "cost": 4166.666666666667,
+          "value": 16658.580912124115,
+          "fmv_31jan2018": 5077.806731509067
+        },
+        {
+          "lot_id": "ci_active_largecap-L022",
+          "buy_date": "2016-09-10",
+          "units": 164.70177570973672,
+          "cost": 4166.666666666667,
+          "value": 16470.177570973672,
+          "fmv_31jan2018": 5020.378325153262
+        },
+        {
+          "lot_id": "ci_active_largecap-L023",
+          "buy_date": "2016-10-10",
+          "units": 162.8988079350795,
+          "cost": 4166.666666666667,
+          "value": 16289.880793507951,
+          "fmv_31jan2018": 4965.42093141641
+        },
+        {
+          "lot_id": "ci_active_largecap-L024",
+          "buy_date": "2016-11-10",
+          "units": 161.05647335410353,
+          "cost": 4166.666666666667,
+          "value": 16105.647335410353,
+          "fmv_31jan2018": 4909.2635733177785
+        },
+        {
+          "lot_id": "ci_active_largecap-L025",
+          "buy_date": "2016-12-10",
+          "units": 159.29341020492936,
+          "cost": 4166.666666666667,
+          "value": 15929.341020492935,
+          "fmv_31jan2018": 4855.522537546619
+        },
+        {
+          "lot_id": "ci_active_largecap-L026",
+          "buy_date": "2017-01-10",
+          "units": 157.49185154491084,
+          "cost": 4166.666666666667,
+          "value": 15749.185154491084,
+          "fmv_31jan2018": 4800.608095918566
+        },
+        {
+          "lot_id": "ci_active_largecap-L027",
+          "buy_date": "2017-02-10",
+          "units": 155.7106679500084,
+          "cost": 4166.666666666667,
+          "value": 15571.066795000841,
+          "fmv_31jan2018": 4746.314719454148
+        },
+        {
+          "lot_id": "ci_active_largecap-L028",
+          "buy_date": "2017-03-10",
+          "units": 154.11917803643905,
+          "cost": 4166.666666666667,
+          "value": 15411.917803643906,
+          "fmv_31jan2018": 4697.803515295277
+        },
+        {
+          "lot_id": "ci_active_largecap-L029",
+          "buy_date": "2017-04-10",
+          "units": 152.37613832431737,
+          "cost": 4166.666666666667,
+          "value": 15237.613832431738,
+          "fmv_31jan2018": 4644.672826491782
+        },
+        {
+          "lot_id": "ci_active_largecap-L030",
+          "buy_date": "2017-05-10",
+          "units": 150.70809761351396,
+          "cost": 4166.666666666667,
+          "value": 15070.809761351396,
+          "fmv_31jan2018": 4593.828229377365
+        },
+        {
+          "lot_id": "ci_active_largecap-L031",
+          "buy_date": "2017-06-10",
+          "units": 149.00363615436606,
+          "cost": 4166.666666666667,
+          "value": 14900.363615436605,
+          "fmv_31jan2018": 4541.873468545607
+        },
+        {
+          "lot_id": "ci_active_largecap-L032",
+          "buy_date": "2017-07-10",
+          "units": 147.37251376278647,
+          "cost": 4166.666666666667,
+          "value": 14737.251376278646,
+          "fmv_31jan2018": 4492.15420191918
+        },
+        {
+          "lot_id": "ci_active_largecap-L033",
+          "buy_date": "2017-08-10",
+          "units": 145.70577671398777,
+          "cost": 4166.666666666667,
+          "value": 14570.577671398776,
+          "fmv_31jan2018": 4441.349342545558
+        },
+        {
+          "lot_id": "ci_active_largecap-L034",
+          "buy_date": "2017-09-10",
+          "units": 144.05788994003956,
+          "cost": 4166.666666666667,
+          "value": 14405.788994003955,
+          "fmv_31jan2018": 4391.1190702453
+        },
+        {
+          "lot_id": "ci_active_largecap-L035",
+          "buy_date": "2017-10-10",
+          "units": 142.48090795470418,
+          "cost": 4166.666666666667,
+          "value": 14248.090795470418,
+          "fmv_31jan2018": 4343.050091363811
+        },
+        {
+          "lot_id": "ci_active_largecap-L036",
+          "buy_date": "2017-11-10",
+          "units": 140.86949343804042,
+          "cost": 4166.666666666667,
+          "value": 14086.94934380404,
+          "fmv_31jan2018": 4293.93155285726
+        },
+        {
+          "lot_id": "ci_active_largecap-L037",
+          "buy_date": "2017-12-10",
+          "units": 139.32741439240414,
+          "cost": 4166.666666666667,
+          "value": 13932.741439240413,
+          "fmv_31jan2018": 4246.92647241399
+        },
+        {
+          "lot_id": "ci_active_largecap-L038",
+          "buy_date": "2018-01-10",
+          "units": 137.75166490186524,
+          "cost": 4166.666666666667,
+          "value": 13775.166490186524,
+          "fmv_31jan2018": 4198.895061980902
+        },
+        {
+          "lot_id": "ci_active_largecap-L039",
+          "buy_date": "2018-02-10",
+          "units": 136.1937366453438,
+          "cost": 4166.666666666667,
+          "value": 13619.373664534378,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L040",
+          "buy_date": "2018-03-10",
+          "units": 134.801725673867,
+          "cost": 4166.666666666667,
+          "value": 13480.172567386699,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L041",
+          "buy_date": "2018-04-10",
+          "units": 133.27716030759876,
+          "cost": 4166.666666666667,
+          "value": 13327.716030759875,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L042",
+          "buy_date": "2018-05-10",
+          "units": 131.8181934925967,
+          "cost": 4166.666666666667,
+          "value": 13181.81934925967,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L043",
+          "buy_date": "2018-06-10",
+          "units": 130.32737094237902,
+          "cost": 4166.666666666667,
+          "value": 13032.737094237902,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L044",
+          "buy_date": "2018-07-10",
+          "units": 128.90069506743873,
+          "cost": 4166.666666666667,
+          "value": 12890.069506743872,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L045",
+          "buy_date": "2018-08-10",
+          "units": 127.44286851213805,
+          "cost": 4166.666666666667,
+          "value": 12744.286851213805,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L046",
+          "buy_date": "2018-09-10",
+          "units": 126.00152951933057,
+          "cost": 4166.666666666667,
+          "value": 12600.152951933058,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L047",
+          "buy_date": "2018-10-10",
+          "units": 124.6222080378109,
+          "cost": 4166.666666666667,
+          "value": 12462.22080378109,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L048",
+          "buy_date": "2018-11-10",
+          "units": 123.21276983297676,
+          "cost": 4166.666666666667,
+          "value": 12321.276983297676,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L049",
+          "buy_date": "2018-12-10",
+          "units": 121.86397652168536,
+          "cost": 4166.666666666667,
+          "value": 12186.397652168536,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L050",
+          "buy_date": "2019-01-10",
+          "units": 120.48573305282815,
+          "cost": 4166.666666666667,
+          "value": 12048.573305282815,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L051",
+          "buy_date": "2019-02-10",
+          "units": 119.12307708664126,
+          "cost": 4166.666666666667,
+          "value": 11912.307708664126,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L052",
+          "buy_date": "2019-03-10",
+          "units": 117.90554216657011,
+          "cost": 4166.666666666667,
+          "value": 11790.554216657012,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L053",
+          "buy_date": "2019-04-10",
+          "units": 116.57206735250787,
+          "cost": 4166.666666666667,
+          "value": 11657.206735250787,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L054",
+          "buy_date": "2019-05-10",
+          "units": 115.29596890149816,
+          "cost": 4166.666666666667,
+          "value": 11529.596890149816,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L055",
+          "buy_date": "2019-06-10",
+          "units": 113.99200754507734,
+          "cost": 4166.666666666667,
+          "value": 11399.200754507734,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L056",
+          "buy_date": "2019-07-10",
+          "units": 112.74415265531306,
+          "cost": 4166.666666666667,
+          "value": 11274.415265531306,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L057",
+          "buy_date": "2019-08-10",
+          "units": 111.46905154271008,
+          "cost": 4166.666666666667,
+          "value": 11146.905154271008,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L058",
+          "buy_date": "2019-09-10",
+          "units": 110.20837142497975,
+          "cost": 4166.666666666667,
+          "value": 11020.837142497974,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L059",
+          "buy_date": "2019-10-10",
+          "units": 109.00193548146645,
+          "cost": 4166.666666666667,
+          "value": 10900.193548146644,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L060",
+          "buy_date": "2019-11-10",
+          "units": 107.76915767494712,
+          "cost": 4166.666666666667,
+          "value": 10776.915767494713,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L061",
+          "buy_date": "2019-12-10",
+          "units": 106.58942347018474,
+          "cost": 4166.666666666667,
+          "value": 10658.942347018474,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L062",
+          "buy_date": "2020-01-10",
+          "units": 105.3839304201455,
+          "cost": 4166.666666666667,
+          "value": 10538.39304201455,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L063",
+          "buy_date": "2020-02-10",
+          "units": 104.19207111955703,
+          "cost": 4166.666666666667,
+          "value": 10419.207111955702,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L064",
+          "buy_date": "2020-03-10",
+          "units": 103.08931208043624,
+          "cost": 4166.666666666667,
+          "value": 10308.931208043625,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L065",
+          "buy_date": "2020-04-10",
+          "units": 101.92340419576651,
+          "cost": 4166.666666666667,
+          "value": 10192.34041957665,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L066",
+          "buy_date": "2020-05-10",
+          "units": 100.80766265347621,
+          "cost": 4166.666666666667,
+          "value": 10080.766265347622,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L067",
+          "buy_date": "2020-06-10",
+          "units": 99.66755951037725,
+          "cost": 4166.666666666667,
+          "value": 9966.755951037725,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L068",
+          "buy_date": "2020-07-10",
+          "units": 98.57651239080866,
+          "cost": 4166.666666666667,
+          "value": 9857.651239080866,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L069",
+          "buy_date": "2020-08-10",
+          "units": 97.4616428595229,
+          "cost": 4166.666666666667,
+          "value": 9746.164285952289,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L070",
+          "buy_date": "2020-09-10",
+          "units": 96.35938215402778,
+          "cost": 4166.666666666667,
+          "value": 9635.938215402779,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L071",
+          "buy_date": "2020-10-10",
+          "units": 95.304549198761,
+          "cost": 4166.666666666667,
+          "value": 9530.4549198761,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L072",
+          "buy_date": "2020-11-10",
+          "units": 94.22668454806826,
+          "cost": 4166.666666666667,
+          "value": 9422.668454806826,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L073",
+          "buy_date": "2020-12-10",
+          "units": 93.19519794131573,
+          "cost": 4166.666666666667,
+          "value": 9319.519794131573,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L074",
+          "buy_date": "2021-01-10",
+          "units": 92.14118939377242,
+          "cost": 4166.666666666667,
+          "value": 9214.118939377242,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L075",
+          "buy_date": "2021-02-10",
+          "units": 91.09910135332427,
+          "cost": 4166.666666666667,
+          "value": 9109.910135332428,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L076",
+          "buy_date": "2021-03-10",
+          "units": 90.16799430171497,
+          "cost": 4166.666666666667,
+          "value": 9016.799430171497,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L077",
+          "buy_date": "2021-04-10",
+          "units": 89.14822248076032,
+          "cost": 4166.666666666667,
+          "value": 8914.822248076032,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L078",
+          "buy_date": "2021-05-10",
+          "units": 88.17232910251256,
+          "cost": 4166.666666666667,
+          "value": 8817.232910251256,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L079",
+          "buy_date": "2021-06-10",
+          "units": 87.17512763093708,
+          "cost": 4166.666666666667,
+          "value": 8717.512763093708,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L080",
+          "buy_date": "2021-07-10",
+          "units": 86.22083345169759,
+          "cost": 4166.666666666667,
+          "value": 8622.083345169758,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L081",
+          "buy_date": "2021-08-10",
+          "units": 85.24570278572035,
+          "cost": 4166.666666666667,
+          "value": 8524.570278572035,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L082",
+          "buy_date": "2021-09-10",
+          "units": 84.28160054266203,
+          "cost": 4166.666666666667,
+          "value": 8428.160054266204,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L083",
+          "buy_date": "2021-10-10",
+          "units": 83.35898140804656,
+          "cost": 4166.666666666667,
+          "value": 8335.898140804657,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L084",
+          "buy_date": "2021-11-10",
+          "units": 82.41621739381154,
+          "cost": 4166.666666666667,
+          "value": 8241.621739381153,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L085",
+          "buy_date": "2021-12-10",
+          "units": 81.51401835297021,
+          "cost": 4166.666666666667,
+          "value": 8151.4018352970215,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L086",
+          "buy_date": "2022-01-10",
+          "units": 80.59212029398725,
+          "cost": 4166.666666666667,
+          "value": 8059.2120293987255,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L087",
+          "buy_date": "2022-02-10",
+          "units": 79.68064861378342,
+          "cost": 4166.666666666667,
+          "value": 7968.064861378341,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L088",
+          "buy_date": "2022-03-10",
+          "units": 78.86624745395912,
+          "cost": 4166.666666666667,
+          "value": 7886.624745395911,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L089",
+          "buy_date": "2022-04-10",
+          "units": 77.97429485591344,
+          "cost": 4166.666666666667,
+          "value": 7797.429485591344,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L090",
+          "buy_date": "2022-05-10",
+          "units": 77.12072093255397,
+          "cost": 4166.666666666667,
+          "value": 7712.072093255397,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L091",
+          "buy_date": "2022-06-10",
+          "units": 76.24850969365733,
+          "cost": 4166.666666666667,
+          "value": 7624.850969365732,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L092",
+          "buy_date": "2022-07-10",
+          "units": 75.41382770403762,
+          "cost": 4166.666666666667,
+          "value": 7541.382770403762,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L093",
+          "buy_date": "2022-08-10",
+          "units": 74.56092089382767,
+          "cost": 4166.666666666667,
+          "value": 7456.092089382767,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L094",
+          "buy_date": "2022-09-10",
+          "units": 73.71766019294606,
+          "cost": 4166.666666666667,
+          "value": 7371.766019294605,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L095",
+          "buy_date": "2022-10-10",
+          "units": 72.91068306608588,
+          "cost": 4166.666666666667,
+          "value": 7291.068306608588,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L096",
+          "buy_date": "2022-11-10",
+          "units": 72.08608603902375,
+          "cost": 4166.666666666667,
+          "value": 7208.608603902376,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L097",
+          "buy_date": "2022-12-10",
+          "units": 71.29696953090196,
+          "cost": 4166.666666666667,
+          "value": 7129.696953090196,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L098",
+          "buy_date": "2023-01-10",
+          "units": 70.49062309933126,
+          "cost": 4166.666666666667,
+          "value": 7049.062309933126,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L099",
+          "buy_date": "2023-02-10",
+          "units": 69.69339619376545,
+          "cost": 4166.666666666667,
+          "value": 6969.339619376546,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L100",
+          "buy_date": "2023-03-10",
+          "units": 68.98107289218935,
+          "cost": 4166.666666666667,
+          "value": 6898.107289218934,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L101",
+          "buy_date": "2023-04-10",
+          "units": 68.2009185274456,
+          "cost": 4166.666666666667,
+          "value": 6820.091852744559,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L102",
+          "buy_date": "2023-05-10",
+          "units": 67.4543324158076,
+          "cost": 4166.666666666667,
+          "value": 6745.43324158076,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L103",
+          "buy_date": "2023-06-10",
+          "units": 66.6914450084558,
+          "cost": 4166.666666666667,
+          "value": 6669.14450084558,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L104",
+          "buy_date": "2023-07-10",
+          "units": 65.96138289663328,
+          "cost": 4166.666666666667,
+          "value": 6596.138289663329,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L105",
+          "buy_date": "2023-08-10",
+          "units": 65.21538028151349,
+          "cost": 4166.666666666667,
+          "value": 6521.538028151349,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L106",
+          "buy_date": "2023-09-10",
+          "units": 64.47781472270343,
+          "cost": 4166.666666666667,
+          "value": 6447.781472270342,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L107",
+          "buy_date": "2023-10-10",
+          "units": 63.77198491835311,
+          "cost": 4166.666666666667,
+          "value": 6377.198491835311,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L108",
+          "buy_date": "2023-11-10",
+          "units": 63.050743709765605,
+          "cost": 4166.666666666667,
+          "value": 6305.07437097656,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L109",
+          "buy_date": "2023-12-10",
+          "units": 62.36053585628611,
+          "cost": 4166.666666666667,
+          "value": 6236.0535856286115,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L110",
+          "buy_date": "2024-01-10",
+          "units": 61.65525769524508,
+          "cost": 4166.666666666667,
+          "value": 6165.525769524508,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L111",
+          "buy_date": "2024-02-10",
+          "units": 60.957956009672245,
+          "cost": 4166.666666666667,
+          "value": 6095.795600967224,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L112",
+          "buy_date": "2024-03-10",
+          "units": 60.31278276113535,
+          "cost": 4166.666666666667,
+          "value": 6031.278276113535,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L113",
+          "buy_date": "2024-04-10",
+          "units": 59.6306640472893,
+          "cost": 4166.666666666667,
+          "value": 5963.06640472893,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L114",
+          "buy_date": "2024-05-10",
+          "units": 58.97789533732622,
+          "cost": 4166.666666666667,
+          "value": 5897.789533732622,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L115",
+          "buy_date": "2024-06-10",
+          "units": 58.31087378283798,
+          "cost": 4166.666666666667,
+          "value": 5831.087378283798,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L116",
+          "buy_date": "2024-07-10",
+          "units": 57.67255263608944,
+          "cost": 4166.666666666667,
+          "value": 5767.255263608944,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L117",
+          "buy_date": "2024-08-10",
+          "units": 57.02029409938504,
+          "cost": 4166.666666666667,
+          "value": 5702.029409938504,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L118",
+          "buy_date": "2024-09-10",
+          "units": 56.375412402776284,
+          "cost": 4166.666666666667,
+          "value": 5637.541240277628,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L119",
+          "buy_date": "2024-10-10",
+          "units": 55.75827848659832,
+          "cost": 4166.666666666667,
+          "value": 5575.827848659832,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L120",
+          "buy_date": "2024-11-10",
+          "units": 55.127669791950964,
+          "cost": 4166.666666666667,
+          "value": 5512.766979195097,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L121",
+          "buy_date": "2024-12-10",
+          "units": 54.52419474319377,
+          "cost": 4166.666666666667,
+          "value": 5452.419474319377,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L122",
+          "buy_date": "2025-01-10",
+          "units": 53.907543149799125,
+          "cost": 4166.666666666667,
+          "value": 5390.754314979912,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L123",
+          "buy_date": "2025-02-10",
+          "units": 53.2978656931052,
+          "cost": 4166.666666666667,
+          "value": 5329.7865693105205,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L124",
+          "buy_date": "2025-03-10",
+          "units": 52.75311807380539,
+          "cost": 4166.666666666667,
+          "value": 5275.311807380539,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L125",
+          "buy_date": "2025-04-10",
+          "units": 52.1564968037442,
+          "cost": 4166.666666666667,
+          "value": 5215.649680374419,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L126",
+          "buy_date": "2025-05-10",
+          "units": 51.58554677864011,
+          "cost": 4166.666666666667,
+          "value": 5158.554677864011,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L127",
+          "buy_date": "2025-06-10",
+          "units": 51.00213037483979,
+          "cost": 4166.666666666667,
+          "value": 5100.213037483979,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L128",
+          "buy_date": "2025-07-10",
+          "units": 50.44381704088546,
+          "cost": 4166.666666666667,
+          "value": 5044.381704088546,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L129",
+          "buy_date": "2025-08-10",
+          "units": 49.873313243412085,
+          "cost": 4166.666666666667,
+          "value": 4987.3313243412085,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L130",
+          "buy_date": "2025-09-10",
+          "units": 49.309261665497495,
+          "cost": 4166.666666666667,
+          "value": 4930.92616654975,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L131",
+          "buy_date": "2025-10-10",
+          "units": 48.76947993338242,
+          "cost": 4166.666666666667,
+          "value": 4876.947993338242,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L132",
+          "buy_date": "2025-11-10",
+          "units": 48.21791236504702,
+          "cost": 4166.666666666667,
+          "value": 4821.791236504702,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L133",
+          "buy_date": "2025-12-10",
+          "units": 47.69007748420982,
+          "cost": 4166.666666666667,
+          "value": 4769.007748420982,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L134",
+          "buy_date": "2026-01-10",
+          "units": 47.15071762005662,
+          "cost": 4166.666666666667,
+          "value": 4715.071762005662,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L135",
+          "buy_date": "2026-02-10",
+          "units": 46.61745774731474,
+          "cost": 4166.666666666667,
+          "value": 4661.745774731474,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L136",
+          "buy_date": "2026-03-10",
+          "units": 46.14098934102085,
+          "cost": 4166.666666666667,
+          "value": 4614.098934102085,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L137",
+          "buy_date": "2026-04-10",
+          "units": 45.619149179383285,
+          "cost": 4166.666666666667,
+          "value": 4561.9149179383285,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L138",
+          "buy_date": "2026-05-10",
+          "units": 45.119762603110665,
+          "cost": 4166.666666666667,
+          "value": 4511.976260311067,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L139",
+          "buy_date": "2026-06-10",
+          "units": 44.60947219655185,
+          "cost": 4166.666666666667,
+          "value": 4460.947219655185,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L140",
+          "buy_date": "2026-07-10",
+          "units": 44.12113841588519,
+          "cost": 4166.666666666667,
+          "value": 4412.113841588519,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L141",
+          "buy_date": "2026-08-10",
+          "units": 43.622142136624454,
+          "cost": 4166.666666666667,
+          "value": 4362.214213662445,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L142",
+          "buy_date": "2026-09-10",
+          "units": 43.128789349251186,
+          "cost": 4166.666666666667,
+          "value": 4312.878934925118,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L143",
+          "buy_date": "2026-10-10",
+          "units": 42.65666440086132,
+          "cost": 4166.666666666667,
+          "value": 4265.666440086132,
+          "fmv_31jan2018": null
+        },
+        {
+          "lot_id": "ci_active_largecap-L144",
+          "buy_date": "2026-11-10",
+          "units": 42.17423086478465,
+          "cost": 4166.666666666667,
+          "value": 4217.42308648056,
+          "fmv_31jan2018": null
+        }
+      ],
+      "locked": false,
+      "params": {},
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "uti_nifty50_direct",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_endowment",
+      "name": "Endowment insurance policy (20-year, 8 premiums paid)",
+      "product_type": "endowment",
+      "fund_key": null,
+      "value": 1000000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": false,
+      "params": {
+        "issue_date": "2019-01-20",
+        "term_years": 20,
+        "premiums_paid": 8,
+        "annual_premium": 135000,
+        "sum_assured": 2000000,
+        "vested_bonus": 720000,
+        "bonus_per_1000": 45,
+        "final_additional_bonus": 250000,
+        "expected_irr": 0.05,
+        "agent_commission_renewal": 0.05
+      },
+      "proposal": {
+        "action": "surrender_and_invest",
+        "targets": [
+          {
+            "fund_key": "icici_baf_direct",
+            "share": 1.0
+          }
+        ],
+        "term_cover": {
+          "sum_assured": 5000000.0,
+          "annual_premium": 14000.0,
+          "to_age": 60,
+          "premium_status": "approximate"
+        },
+        "note": "Surrender; buy term cover; invest in a hybrid fund (brief)"
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_fd",
+      "name": "Bank fixed deposits",
+      "product_type": "fd",
+      "fund_key": null,
+      "value": 1000000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": false,
+      "params": {
+        "rate": 0.07,
+        "months_to_maturity": 7,
+        "premature_penalty": 0.01
+      },
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "hdfc_liquid_direct",
+            "share": 0.3
+          },
+          {
+            "fund_key": "bharat_bond_2030_direct",
+            "share": 0.7
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_epf",
+      "name": "EPF",
+      "product_type": "epf",
+      "fund_key": null,
+      "value": 1400000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": true,
+      "params": {
+        "rate": 0.0825,
+        "monthly_contribution": 24000,
+        "contribution_growth": 0.05
+      },
+      "proposal": {
+        "action": "retain",
+        "targets": [],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_ppf",
+      "name": "PPF",
+      "product_type": "ppf",
+      "fund_key": null,
+      "value": 600000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": true,
+      "params": {
+        "rate": 0.071,
+        "annual_contribution": 50000
+      },
+      "proposal": {
+        "action": "retain",
+        "targets": [],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_gold_physical",
+      "name": "Physical gold (coins)",
+      "product_type": "gold_physical",
+      "fund_key": null,
+      "value": 500000.0,
+      "cost_basis": 150000.0,
+      "buy_date": "2019-10-15",
+      "sip": null,
+      "lots": [
+        {
+          "lot_id": "ci_gold_physical-L001",
+          "buy_date": "2019-10-15",
+          "units": 4999.999999999997,
+          "cost": 150000.0,
+          "value": 500000.0,
+          "fmv_31jan2018": null
+        }
+      ],
+      "locked": false,
+      "params": {
+        "buyback_deduction": 0.03,
+        "storage_cost_annual": 3000
+      },
+      "proposal": {
+        "action": "switch",
+        "targets": [
+          {
+            "fund_key": "nippon_goldbees_etf",
+            "share": 1.0
+          }
+        ],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    },
+    {
+      "id": "ci_plot",
+      "name": "Real estate (plot)",
+      "product_type": "real_estate",
+      "fund_key": null,
+      "value": 1000000.0,
+      "cost_basis": null,
+      "buy_date": null,
+      "sip": null,
+      "lots": [],
+      "locked": true,
+      "params": {
+        "illiquid": true
+      },
+      "proposal": {
+        "action": "retain",
+        "targets": [],
+        "term_cover": null,
+        "note": ""
+      },
+      "note": ""
+    }
+  ],
+  "total_value": 7000000.0,
+  "switchable_value": 4000000.0,
+  "defaults_applied": [],
+  "sheet_total": 7000000.0,
+  "source_file": "personas\\p0_pune_45.yaml"
+}

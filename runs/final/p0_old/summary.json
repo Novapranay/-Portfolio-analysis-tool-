@@ -1,0 +1,65 @@
+{
+  "case_id": "p0_old",
+  "persona": "p0",
+  "regime": "old",
+  "pension_case": null,
+  "pick": "tax_smart",
+  "why": [
+    "Within 2% of the best: tax_smart, selective_switch, advisor_full_switch; tie broken by shorter break-even, then less tax today.",
+    "tax_smart beats stay by 33.5% on P10 wealth at 80 (≥ 3%)."
+  ],
+  "audit_passed": true,
+  "failures": 0,
+  "warnings": 1,
+  "flips": [
+    "alpha +1%"
+  ],
+  "thresholds": {
+    "alpha": 0.011953125000000004,
+    "equity_shift": null,
+    "alpha_keep_manager": 0.006474609374999999
+  },
+  "objective": {
+    "stay": 13415475.847689807,
+    "advisor_full_switch": 17713257.33739393,
+    "new_money_only": 16854689.27518103,
+    "selective_switch": 17797229.498429287,
+    "tax_smart": 17909190.519469544,
+    "same_fund_direct": 15460780.03590209
+  },
+  "ruin": {
+    "stay": 0.012,
+    "advisor_full_switch": 0.0039,
+    "new_money_only": 0.00475,
+    "selective_switch": 0.0043,
+    "tax_smart": 0.0042,
+    "same_fund_direct": 0.00725
+  },
+  "regime_cmp": {
+    "tax_new": 497640.0,
+    "tax_old": 692640.0,
+    "better": "new",
+    "lost_80c_on_surrender": 0.0,
+    "notes": [
+      "The new regime costs ₹1,95,000 less tax a year for this person today.",
+      "Old regime: 80C without the policy premium is ₹1,94,000 (cap ₹1,50,000), so surrendering the policy loses ₹0 of deduction - nothing."
+    ]
+  },
+  "commission": {
+    "now_per_year": 17250.0,
+    "after_per_year": 0.0,
+    "term_first_year": 4200.0,
+    "lifetime": {
+      "stay": 4404762.034819894,
+      "advisor_full_switch": 0.0,
+      "new_money_only": 1154066.2925802856,
+      "selective_switch": 0.0,
+      "tax_smart": 17244.088670993675,
+      "same_fund_direct": 27566.320790541366
+    },
+    "notes": [
+      "Advisor/distributor earns about ₹17,250 a year from what you hold today; after the advisor's proposal about ₹0 a year, plus ~₹4,200 first-year term-insurance commission.",
+      "Lifetime commission (median path, today's rupees): stay ₹44.0 L, advisor_full_switch ₹0.0 L, new_money_only ₹11.5 L, selective_switch ₹0.0 L, tax_smart ₹0.2 L, same_fund_direct ₹0.3 L."
+    ]
+  }
+}

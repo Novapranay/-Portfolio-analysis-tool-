@@ -1,0 +1,59 @@
+{
+  "case_id": "c",
+  "persona": "c",
+  "regime": "new",
+  "pension_case": null,
+  "pick": "tax_smart",
+  "why": [
+    "Within 2% of the best: tax_smart, selective_switch, advisor_full_switch; tie broken by shorter break-even, then less tax today.",
+    "tax_smart beats stay by 27.8% on P10 wealth at 80 (≥ 3%)."
+  ],
+  "audit_passed": true,
+  "failures": 0,
+  "warnings": 1,
+  "flips": [
+    "inflation +1%",
+    "alpha +1%",
+    "retire 3y earlier",
+    "LTCG 15%"
+  ],
+  "thresholds": {
+    "alpha": 0.007265625000000001,
+    "equity_shift": null,
+    "alpha_keep_manager": 0.001201171875
+  },
+  "objective": {
+    "stay": 75098693.17073882,
+    "advisor_full_switch": 97336215.01527472,
+    "new_money_only": 91599435.83137262,
+    "selective_switch": 95447077.9369397,
+    "tax_smart": 96008267.82944863,
+    "same_fund_direct": 91131259.51603554
+  },
+  "ruin": {
+    "stay": 5e-05,
+    "advisor_full_switch": 5e-05,
+    "new_money_only": 5e-05,
+    "selective_switch": 5e-05,
+    "tax_smart": 5e-05,
+    "same_fund_direct": 5e-05
+  },
+  "regime_cmp": {},
+  "commission": {
+    "now_per_year": 27999.999999999996,
+    "after_per_year": 0.0,
+    "term_first_year": 0.0,
+    "lifetime": {
+      "stay": 36340731.131680086,
+      "advisor_full_switch": 0.0,
+      "new_money_only": 6023789.071810335,
+      "selective_switch": 0.0,
+      "tax_smart": 39325.69084237085,
+      "same_fund_direct": 39325.69084237085
+    },
+    "notes": [
+      "Advisor/distributor earns about ₹28,000 a year from what you hold today; after the advisor's proposal about ₹0 a year.",
+      "Lifetime commission (median path, today's rupees): stay ₹3.63 Cr, advisor_full_switch ₹0.0 L, new_money_only ₹60.2 L, selective_switch ₹0.0 L, tax_smart ₹0.4 L, same_fund_direct ₹0.4 L."
+    ]
+  }
+}

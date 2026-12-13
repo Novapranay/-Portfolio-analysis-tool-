@@ -1,0 +1,41 @@
+{
+  "regime_compare": null,
+  "commission_meter": {
+    "now_per_year": 1050.0,
+    "after_per_year": 0.0,
+    "term_first_year": 0.0,
+    "lifetime": {
+      "stay": 12894591.236138767,
+      "advisor_full_switch": 0.0,
+      "new_money_only": 538811.5482062751,
+      "selective_switch": 0.0,
+      "tax_smart": 768.0203736629101,
+      "same_fund_direct": 768.0203736629103
+    },
+    "table": "| Item | Basis | Per year |\n|---|---|---|\n| ci_flexi_regular | trail 0.70% of ₹1,50,000 | ₹1,050 |\n| -> uti_nifty50_direct | trail 0.00% of ₹1,48,210 | ₹0 |",
+    "notes": [
+      "Advisor/distributor earns about ₹1,050 a year from what you hold today; after the advisor's proposal about ₹0 a year.",
+      "Lifetime commission (median path, today's rupees): stay ₹1.29 Cr, advisor_full_switch ₹0.0 L, new_money_only ₹5.4 L, selective_switch ₹0.0 L, tax_smart ₹0.0 L, same_fund_direct ₹0.0 L."
+    ]
+  },
+  "calendar_steps": [
+    "2027-06-16: ci_flexi_regular - 1 young lots (₹1,06,162): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-07-06: ci_flexi_regular - 1 young lots (₹2,648): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-08-06: ci_flexi_regular - 1 young lots (₹2,639): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-09-06: ci_flexi_regular - 1 young lots (₹2,630): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-10-06: ci_flexi_regular - 1 young lots (₹2,622): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-11-06: ci_flexi_regular - 1 young lots (₹2,613): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2027-12-06: ci_flexi_regular - 1 young lots (₹2,604): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-01-06: ci_flexi_regular - 1 young lots (₹2,595): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-02-06: ci_flexi_regular - 1 young lots (₹2,587): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-03-05: ci_flexi_regular - 1 young lots (₹2,579): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-04-05: ci_flexi_regular - 1 young lots (₹2,570): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-05-05: ci_flexi_regular - 1 young lots (₹2,562): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-06-05: ci_flexi_regular - 1 young lots (₹2,553): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-07-05: ci_flexi_regular - 1 young lots (₹2,544): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-08-05: ci_flexi_regular - 1 young lots (₹2,536): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-09-05: ci_flexi_regular - 1 young lots (₹2,527): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-10-05: ci_flexi_regular - 1 young lots (₹2,519): wait until long-term and load-free (avoids 20% short-term tax and the exit load)",
+    "2028-11-05: ci_flexi_regular - 1 young lots (₹2,510): wait until long-term and load-free (avoids 20% short-term tax and the exit load)"
+  ]
+}

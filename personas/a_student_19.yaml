@@ -1,0 +1,57 @@
+# Persona A: 19-year-old student with gift money in a regular-plan fund.
+# Tests a switch where tax is nil (income is below the basic exemption) and
+# only the exit load matters, and how a ~1.1% fee gap compounds over 40 years.
+
+sheet_total: 170000
+
+persona:
+  id: a
+  name: "A Student, 19"
+  short: "19, student, ₹1.5 lakh in a regular-plan fund, no income"
+  age: 19
+  city: Gandhinagar
+  occupation: "Engineering student"
+  employment: student
+  regime: new
+  income: {}
+  expenses_annual: 120000        # pocket money; parents pay the rest
+  monthly_saving: 2500           # current SIP from pocket money
+  saving_growth: 0.07
+  saving_schedule:
+    - {from_age: 22, monthly: 15000}   # (assumption) starts work at 22 and saves ₹15,000/month (today's rupees)
+  retirement_age: 60
+  life_expectancy: 90
+  retirement_spending_today: 600000    # (assumption) in today's rupees
+  risk:
+    ruin_limit: 0.10
+    liquidity_months: 1          # parents are the real emergency fund
+    life_cover_need: 0           # no dependants
+    comfort: high
+  current_saving_allocation:
+    ci_flexi_regular: 1.0
+  proposed_saving_allocation:
+    uti_nifty50_direct: 1.0
+  advisor_note: "A cousin suggests moving to a direct index fund."
+  notes:
+    - "Gift of ₹1 lakh in June 2025, then a ₹2,500 monthly SIP."
+
+holdings:
+  - id: ci_flexi_regular
+    name: "Flexi-cap fund, regular plan"
+    product_type: mutual_fund
+    fund_key: ppfas_flexi_regular
+    value: 150000
+    cost_basis: 142500
+    sip:
+      start: 2025-07-05
+      end: 2026-11-05
+      lump_sums: [{date: 2025-06-15, amount: 100000}]
+    proposal:
+      action: switch
+      targets: [{fund_key: uti_nifty50_direct, share: 1.0}]
+
+  - id: ci_savings
+    name: "Savings account"
+    product_type: cash
+    value: 20000
+    params: {rate: 0.025}

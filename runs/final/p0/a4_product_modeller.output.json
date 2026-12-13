@@ -1,0 +1,231 @@
+{
+  "m_slab": 0.312,
+  "models": {
+    "ci_active_largecap": {
+      "kind": "mutual_fund",
+      "value_today": 1500000.0,
+      "describe": {
+        "fund": "icici_largecap_regular",
+        "TER": "1.60%",
+        "asset driver": "equity_active",
+        "tax class": "equity",
+        "exit load": "one_pct_1y",
+        "lots": 144,
+        "cost": "₹6,00,000",
+        "cost for tax (grandfathered)": "₹6,39,375"
+      },
+      "mc_spec": {
+        "id": "ci_active_largecap",
+        "kind": "mutual_fund",
+        "value": 1500000.0,
+        "cost": 639374.8619545628,
+        "driver": "equity_active",
+        "ter": 0.016,
+        "tax_kind": "equity",
+        "fund_key": "icici_largecap_regular",
+        "liquid_from": null
+      }
+    },
+    "ci_endowment": {
+      "kind": "endowment",
+      "value_today": 1000000.0,
+      "describe": {
+        "issue": "2019-01-20",
+        "term": 20,
+        "premiums paid": 8,
+        "premiums left": 12,
+        "premium": "₹1,35,000",
+        "maturity": "2039-01-20 (₹40,50,000)",
+        "implied return (IRR) from today": "4.97%",
+        "death cover": "₹27,20,000"
+      },
+      "mc_spec": {
+        "id": "ci_endowment",
+        "kind": "endowment",
+        "value": 1000000.0,
+        "cost": 1000000.0,
+        "driver": "contract",
+        "rate": 0.049688215165594296,
+        "ter": 0.0,
+        "tax_kind": "exempt",
+        "liquid_from": "never",
+        "premiums": [
+          [
+            1,
+            135000.0
+          ],
+          [
+            13,
+            135000.0
+          ],
+          [
+            25,
+            135000.0
+          ],
+          [
+            37,
+            135000.0
+          ],
+          [
+            49,
+            135000.0
+          ],
+          [
+            61,
+            135000.0
+          ],
+          [
+            73,
+            135000.0
+          ],
+          [
+            85,
+            135000.0
+          ],
+          [
+            97,
+            135000.0
+          ],
+          [
+            109,
+            135000.0
+          ],
+          [
+            121,
+            135000.0
+          ],
+          [
+            133,
+            135000.0
+          ]
+        ],
+        "maturity": [
+          145,
+          4050000.0
+        ],
+        "death_cover": 2720000.0
+      }
+    },
+    "ci_fd": {
+      "kind": "fd",
+      "value_today": 1000000.0,
+      "describe": {
+        "rate": "7.00%",
+        "post-tax rate": "4.82%",
+        "months to maturity": 7,
+        "penalty": "1.0%"
+      },
+      "mc_spec": {
+        "id": "ci_fd",
+        "kind": "fd",
+        "value": 1000000.0,
+        "cost": 1000000.0,
+        "driver": "fixed",
+        "rate": 0.07,
+        "ter": 0.0,
+        "tax_kind": "interest",
+        "liquid_from": null,
+        "matures_in_months": 7,
+        "renew": true
+      }
+    },
+    "ci_epf": {
+      "kind": "epf",
+      "value_today": 1400000.0,
+      "describe": {
+        "rate": "8.25%",
+        "taxed": "no",
+        "unlocks": "at retirement (assumption)"
+      },
+      "mc_spec": {
+        "id": "ci_epf",
+        "kind": "epf",
+        "value": 1400000.0,
+        "cost": 1400000.0,
+        "driver": "fixed",
+        "rate": 0.0825,
+        "ter": 0.0,
+        "tax_kind": "exempt",
+        "liquid_from": "retirement",
+        "monthly_contribution": 24000,
+        "annual_contribution": 0,
+        "contribution_growth": 0.05
+      }
+    },
+    "ci_ppf": {
+      "kind": "ppf",
+      "value_today": 600000.0,
+      "describe": {
+        "rate": "7.10%",
+        "taxed": "no",
+        "unlocks": "at retirement (assumption)"
+      },
+      "mc_spec": {
+        "id": "ci_ppf",
+        "kind": "ppf",
+        "value": 600000.0,
+        "cost": 600000.0,
+        "driver": "fixed",
+        "rate": 0.071,
+        "ter": 0.0,
+        "tax_kind": "exempt",
+        "liquid_from": "retirement",
+        "monthly_contribution": 0,
+        "annual_contribution": 50000,
+        "contribution_growth": 0
+      }
+    },
+    "ci_gold_physical": {
+      "kind": "gold_physical",
+      "value_today": 500000.0,
+      "describe": {
+        "buy-back deduction": "3.0%",
+        "storage a year": "₹3,000",
+        "cost": "₹1,50,000"
+      },
+      "mc_spec": {
+        "id": "ci_gold_physical",
+        "kind": "gold_physical",
+        "value": 500000.0,
+        "cost": 150000.0,
+        "driver": "gold",
+        "ter": 0.006,
+        "tax_kind": "gold",
+        "liquid_from": null,
+        "exit_cost": 0.03
+      }
+    },
+    "ci_plot": {
+      "kind": "real_estate",
+      "value_today": 1000000.0,
+      "describe": {
+        "growth": "inflation + 1% real (approximate)",
+        "liquid": "no"
+      },
+      "mc_spec": {
+        "id": "ci_plot",
+        "kind": "real_estate",
+        "value": 1000000.0,
+        "cost": 1000000.0,
+        "driver": "real_estate",
+        "ter": 0.0,
+        "tax_kind": "exempt",
+        "liquid_from": "never",
+        "financial": false
+      }
+    }
+  },
+  "endowments": {
+    "ci_endowment": {
+      "irr": 0.049688215165594296,
+      "maturity_value": 4050000.0,
+      "maturity_date": "2039-01-20",
+      "fair_value_keep": 724455.656520904,
+      "pv_paid_up": 709255.785576897,
+      "pv_bonus_forfeited": 620598.8123797849,
+      "death_cover": 2720000.0,
+      "premiums_left": 12,
+      "exempt": true
+    }
+  }
+}

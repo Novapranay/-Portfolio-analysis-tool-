@@ -1,0 +1,233 @@
+# Fund catalogue: every real scheme the tool uses, with its MFapi.in code.
+#
+# Why real schemes (open question Q5): back-tests on real NAVs show what
+# actually happened, including the active fund's real performance.
+# These are STAND-INS chosen for long history and clean data, not product
+# recommendations. Swap any key for the client's actual scheme.
+#
+# Fields
+#   code        MFapi.in scheme code (https://api.mfapi.in/mf/<code>)
+#   plan        regular (pays distributor commission) or direct (no commission)
+#   asset       return driver used in the Monte Carlo (A7)
+#   tax_class   which rule in the tax rulebook applies on sale
+#   ter         Total Expense Ratio, % a year, already deducted from NAV daily
+#   ter_status  from_brief | approx_factsheet (check the latest factsheet)
+#   exit_load   key into rules/exit_loads.yaml
+#   direct_twin the same portfolio in the direct plan (for the commission meter)
+#   role        why this scheme is in the catalogue
+
+funds:
+  icici_largecap_regular:
+    code: 108466
+    name: "ICICI Prudential Large Cap Fund (erstwhile Bluechip) - Regular - Growth"
+    plan: regular
+    asset: equity_active
+    tax_class: equity
+    ter: 0.016
+    ter_status: from_brief
+    exit_load: one_pct_1y
+    direct_twin: icici_largecap_direct
+    role: "Stand-in for the brief's 'active large-cap fund, regular plan' (CI)"
+
+  icici_largecap_direct:
+    code: 120586
+    name: "ICICI Prudential Large Cap Fund - Direct - Growth"
+    plan: direct
+    asset: equity_active
+    tax_class: equity
+    ter: 0.009
+    ter_status: approx_factsheet
+    exit_load: one_pct_1y
+    role: "Direct twin of the CI fund; measures the real regular-vs-direct gap"
+
+  uti_nifty50_direct:
+    code: 120716
+    name: "UTI Nifty 50 Index Fund - Direct - Growth"
+    plan: direct
+    asset: equity
+    tax_class: equity
+    ter: 0.002
+    ter_status: from_brief
+    exit_load: nil
+    role: "The brief's PI: Nifty 50 index fund, direct plan (TER 0.2%)"
+
+  uti_nifty50_regular:
+    code: 100822
+    name: "UTI Nifty 50 Index Fund - Regular - Growth"
+    plan: regular
+    asset: equity
+    tax_class: equity
+    ter: 0.0045
+    ter_status: approx_factsheet
+    exit_load: nil
+    role: "Longest clean Nifty 50 history (from 2006); shapes Monte Carlo equity returns"
+
+  hdfc_nifty50_direct:
+    code: 119063
+    name: "HDFC Nifty 50 Index Fund - Direct - Growth"
+    plan: direct
+    asset: equity
+    tax_class: equity
+    ter: 0.002
+    ter_status: approx_factsheet
+    exit_load: nil
+    role: "Second Nifty 50 fund; with its TER added back it is the TRI proxy when no NSE file is present"
+
+  icici_baf_direct:
+    code: 120377
+    name: "ICICI Prudential Balanced Advantage Fund - Direct - Growth"
+    plan: direct
+    asset: hybrid
+    tax_class: equity
+    ter: 0.0085
+    ter_status: approx_factsheet
+    exit_load: baf_1y_30pct
+    role: "The 'hybrid fund' that replaces a surrendered endowment (direct plan)"
+
+  icici_baf_regular:
+    code: 104685
+    name: "ICICI Prudential Balanced Advantage Fund - Regular - Growth"
+    plan: regular
+    asset: hybrid
+    tax_class: equity
+    ter: 0.0145
+    ter_status: approx_factsheet
+    exit_load: baf_1y_30pct
+    direct_twin: icici_baf_direct
+    role: "What a commission-paid advisor typically proposes (personas B and D)"
+
+  hdfc_baf_regular:
+    code: 100119
+    name: "HDFC Balanced Advantage Fund - Regular - Growth"
+    plan: regular
+    asset: hybrid
+    tax_class: equity
+    ter: 0.014
+    ter_status: approx_factsheet
+    exit_load: baf_1y_30pct
+    role: "Long hybrid history (from 2006) for the Monte Carlo"
+
+  icici_corpbond_direct:
+    code: 120692
+    name: "ICICI Prudential Corporate Bond Fund - Direct - Growth"
+    plan: direct
+    asset: debt
+    tax_class: debt_specified
+    ter: 0.0035
+    ter_status: approx_factsheet
+    exit_load: nil
+    role: "Debt-fund proxy with history from 2013; fills Bharat Bond 2030 before 2020"
+
+  hdfc_corpbond_regular:
+    code: 113070
+    name: "HDFC Corporate Bond Fund - Regular - Growth"
+    plan: regular
+    asset: debt
+    tax_class: debt_specified
+    ter: 0.006
+    ter_status: approx_factsheet
+    exit_load: nil
+    role: "Long debt history (from 2010) for the Monte Carlo"
+
+  bharat_bond_2030_direct:
+    code: 147857
+    name: "Bharat Bond FOF - April 2030 - Direct - Growth"
+    plan: direct
+    asset: debt
+    tax_class: debt_specified
+    ter: 0.0006
+    ter_status: approx_factsheet
+    exit_load: nil
+    synthetic_fill_from: icici_corpbond_direct
+    role: "The brief's 'target-maturity debt fund' (matures April 2030)"
+
+  hdfc_liquid_direct:
+    code: 119091
+    name: "HDFC Liquid Fund - Direct - Growth"
+    plan: direct
+    asset: liquid
+    tax_class: debt_specified
+    ter: 0.002
+    ter_status: approx_factsheet
+    exit_load: liquid_graded
+    role: "The brief's emergency 'liquid fund'"
+
+  hdfc_liquid_regular:
+    code: 100868
+    name: "HDFC Liquid Fund - Regular - Growth"
+    plan: regular
+    asset: liquid
+    tax_class: debt_specified
+    ter: 0.003
+    ter_status: approx_factsheet
+    exit_load: liquid_graded
+    direct_twin: hdfc_liquid_direct
+    role: "Regular liquid fund held by persona E; long liquid history for the Monte Carlo"
+
+  sbi_gold_fof_direct:
+    code: 119788
+    name: "SBI Gold Fund (FoF) - Direct - Growth"
+    plan: direct
+    asset: gold
+    tax_class: gold_fof
+    ter: 0.0060
+    ter_status: approx_factsheet
+    exit_load: nil
+    role: "Gold history from 2013"
+
+  sbi_gold_etf:
+    code: 111954
+    name: "SBI Gold ETF - Growth"
+    plan: regular
+    asset: gold
+    tax_class: gold_etf
+    ter: 0.0065
+    ter_status: approx_factsheet
+    exit_load: gold_etf
+    role: "Longest gold history (from 2009): with TER added back it is the physical-gold price proxy"
+
+  nippon_goldbees_etf:
+    code: 140088
+    name: "Nippon India ETF Gold BeES"
+    plan: direct
+    asset: gold
+    tax_class: gold_etf
+    ter: 0.0080
+    ter_status: approx_factsheet
+    exit_load: gold_etf
+    synthetic_fill_from: sbi_gold_etf
+    role: "The brief's 'Gold ETF' (history from Nov 2016; earlier months are synthetic)"
+
+  kotak_arbitrage_direct:
+    code: 119771
+    name: "Kotak Arbitrage Fund - Direct - Growth"
+    plan: direct
+    asset: arbitrage
+    tax_class: equity
+    ter: 0.0043
+    ter_status: approx_factsheet
+    exit_load: arbitrage_1m
+    role: "Equity-taxed parking for a high-slab investor's cash buffer (persona C)"
+
+  ppfas_flexi_regular:
+    code: 122640
+    name: "Parag Parikh Flexi Cap Fund - Regular - Growth"
+    plan: regular
+    asset: equity_active
+    tax_class: equity
+    ter: 0.0133
+    ter_status: approx_factsheet
+    exit_load: ppfas_flexi
+    direct_twin: ppfas_flexi_direct
+    role: "Regular-plan active fund held by personas A and C"
+
+  ppfas_flexi_direct:
+    code: 122639
+    name: "Parag Parikh Flexi Cap Fund - Direct - Growth"
+    plan: direct
+    asset: equity_active
+    tax_class: equity
+    ter: 0.0063
+    ter_status: approx_factsheet
+    exit_load: ppfas_flexi
+    role: "Direct twin of the flexi-cap fund"

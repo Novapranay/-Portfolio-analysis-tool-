@@ -1,0 +1,164 @@
+{
+  "m_slab": 0.312,
+  "models": {
+    "ci_fd": {
+      "kind": "fd",
+      "value_today": 18000000.0,
+      "describe": {
+        "rate": "7.50%",
+        "post-tax rate": "5.16%",
+        "months to maturity": 6,
+        "penalty": "1.0%"
+      },
+      "mc_spec": {
+        "id": "ci_fd",
+        "kind": "fd",
+        "value": 18000000.0,
+        "cost": 18000000.0,
+        "driver": "fixed",
+        "rate": 0.075,
+        "ter": 0.0,
+        "tax_kind": "interest",
+        "liquid_from": null,
+        "matures_in_months": 6,
+        "renew": true
+      }
+    },
+    "ci_lic": {
+      "kind": "endowment",
+      "value_today": 1950000.0,
+      "describe": {
+        "issue": "2007-12-20",
+        "term": 20,
+        "premiums paid": 19,
+        "premiums left": 1,
+        "premium": "₹1,00,000",
+        "maturity": "2027-12-20 (₹24,30,000)",
+        "implied return (IRR) from today": "18.19%",
+        "death cover": "₹22,26,000"
+      },
+      "mc_spec": {
+        "id": "ci_lic",
+        "kind": "endowment",
+        "value": 1950000.0,
+        "cost": 1950000.0,
+        "driver": "contract",
+        "rate": 0.18189492622353043,
+        "ter": 0.0,
+        "tax_kind": "exempt",
+        "liquid_from": "never",
+        "premiums": [
+          [
+            0,
+            100000.0
+          ]
+        ],
+        "maturity": [
+          12,
+          2430000.0
+        ],
+        "death_cover": 2226000.0
+      }
+    },
+    "ci_equity_regular": {
+      "kind": "mutual_fund",
+      "value_today": 4000000.0,
+      "describe": {
+        "fund": "icici_largecap_regular",
+        "TER": "1.60%",
+        "asset driver": "equity_active",
+        "tax class": "equity",
+        "exit load": "one_pct_1y",
+        "lots": 84,
+        "cost": "₹15,00,000",
+        "cost for tax (grandfathered)": "₹18,77,671"
+      },
+      "mc_spec": {
+        "id": "ci_equity_regular",
+        "kind": "mutual_fund",
+        "value": 4000000.0,
+        "cost": 1877670.9264615304,
+        "driver": "equity_active",
+        "ter": 0.016,
+        "tax_kind": "equity",
+        "fund_key": "icici_largecap_regular",
+        "liquid_from": null
+      }
+    },
+    "ci_gold_physical": {
+      "kind": "gold_physical",
+      "value_today": 1000000.0,
+      "describe": {
+        "buy-back deduction": "3.0%",
+        "storage a year": "₹5,000",
+        "cost": "₹3,00,000"
+      },
+      "mc_spec": {
+        "id": "ci_gold_physical",
+        "kind": "gold_physical",
+        "value": 1000000.0,
+        "cost": 300000.0,
+        "driver": "gold",
+        "ter": 0.005,
+        "tax_kind": "gold",
+        "liquid_from": null,
+        "exit_cost": 0.03
+      }
+    },
+    "ci_scss": {
+      "kind": "scss",
+      "value_today": 3000000.0,
+      "describe": {
+        "rate": "8.20%",
+        "taxed": "interest at slab",
+        "unlocks": "2031-06-01"
+      },
+      "mc_spec": {
+        "id": "ci_scss",
+        "kind": "scss",
+        "value": 3000000.0,
+        "cost": 3000000.0,
+        "driver": "fixed",
+        "rate": 0.082,
+        "ter": 0.0,
+        "tax_kind": "interest",
+        "liquid_from": 54,
+        "monthly_contribution": 0,
+        "annual_contribution": 0,
+        "contribution_growth": 0
+      }
+    },
+    "ci_house": {
+      "kind": "real_estate",
+      "value_today": 30000000.0,
+      "describe": {
+        "growth": "inflation + 1% real (approximate)",
+        "liquid": "no"
+      },
+      "mc_spec": {
+        "id": "ci_house",
+        "kind": "real_estate",
+        "value": 30000000.0,
+        "cost": 30000000.0,
+        "driver": "real_estate",
+        "ter": 0.0,
+        "tax_kind": "exempt",
+        "liquid_from": "never",
+        "financial": false
+      }
+    }
+  },
+  "endowments": {
+    "ci_lic": {
+      "irr": 0.18189492622353043,
+      "maturity_value": 2430000.0,
+      "maturity_date": "2027-12-20",
+      "fair_value_keep": 2179156.860443384,
+      "pv_paid_up": 2031437.2431571945,
+      "pv_bonus_forfeited": 191326.49935552524,
+      "death_cover": 2226000.0,
+      "premiums_left": 1,
+      "exempt": true
+    }
+  }
+}

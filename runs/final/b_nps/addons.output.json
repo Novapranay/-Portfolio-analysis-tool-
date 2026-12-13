@@ -1,0 +1,34 @@
+{
+  "regime_compare": {
+    "tax_new": 0.0,
+    "tax_old": 70803.2,
+    "better": "new",
+    "lost_80c_on_surrender": 0.0,
+    "table": "|  | New regime | Old regime |\n|---|---|---|\n| Income tax this year (no switch) | ₹0 | ₹70,803 |\n| Tax on the advisor's switch | ₹0 | ₹0 |",
+    "notes": [
+      "The new regime costs ₹70,803 less tax a year for this person today."
+    ]
+  },
+  "commission_meter": {
+    "now_per_year": 1250.0,
+    "after_per_year": 6263.6868,
+    "term_first_year": 2700.0,
+    "lifetime": {
+      "stay": 6592.684577693644,
+      "advisor_full_switch": 1070494.820050836,
+      "new_money_only": 567558.3583073698,
+      "selective_switch": 6592.684577693644,
+      "tax_smart": 6592.684577693644,
+      "chunked": 1067088.31944961
+    },
+    "table": "| Item | Basis | Per year |\n|---|---|---|\n| ci_lic | renewal commission on ₹25,000 premium | ₹1,250 |\n| -> icici_baf_regular | trail 0.60% of ₹5,93,970 | ₹3,564 |\n| -> icici_baf_regular | trail 0.60% of ₹4,49,978 | ₹2,700 |",
+    "notes": [
+      "Advisor/distributor earns about ₹1,250 a year from what you hold today; after the advisor's proposal about ₹6,264 a year, plus ~₹2,700 first-year term-insurance commission.",
+      "CONFLICT FLAG: the proposal increases what the advisor earns from you.",
+      "Lifetime commission (median path, today's rupees): stay ₹0.1 L, advisor_full_switch ₹10.7 L, new_money_only ₹5.7 L, selective_switch ₹0.1 L, tax_smart ₹0.1 L, chunked ₹10.7 L."
+    ]
+  },
+  "calendar_steps": [
+    "Keep existing holdings."
+  ]
+}
