@@ -20,6 +20,8 @@ streamlit run app.py                             # browse the latest run
 The first run downloads NAVs from MFapi.in into `data/cache/` (no API key). After that, `--offline` uses the cache.
 Each run writes `runs/<batch>/<case>/` and points `runs/LATEST` at it.
 
+The dashboard reads those files and recomputes nothing, so it always shows the audited numbers. Open one case directly with `?case=d` (any case id) on its address. Its look follows the [unslop](https://github.com/heydamir/unslop) design guide by Damir Sokolovsky (@heydamir, CC BY 4.0): neutral surfaces, one ink accent, IBM Plex type, and every key figure shown as "stay → recommendation". The design notes are at the top of `app.py`; the theme is in `.streamlit/config.toml`.
+
 ## The cases
 
 | Case | Who | Main question |

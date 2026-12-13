@@ -1,0 +1,42 @@
+# Dashboard theme. Direction (see the comment at the top of app.py): a CA's ledger and a bank passbook.
+# Neutral graphite surfaces, one ink accent, IBM Plex Sans for the interface and IBM Plex Mono for figures.
+# Fonts load from Google Fonts; offline, the browser falls back to its own sans-serif and monospace.
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1f3d94"
+backgroundColor = "#fafafa"
+secondaryBackgroundColor = "#f4f4f5"
+textColor = "#171717"
+linkColor = "#1f3d94"
+borderColor = "#e7e7e9"
+dataframeBorderColor = "#e7e7e9"
+dataframeHeaderBackgroundColor = "#f4f4f5"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap, sans-serif"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap, monospace"
+headingFontWeights = [500, 500, 500, 500, 500, 500]
+headingFontSizes = ["1.75rem", "1.25rem", "1rem", "0.9375rem", "0.875rem", "0.875rem"]
+baseFontSize = 15
+metricValueFontSize = "28px"
+metricValueFontWeight = 500
+codeBackgroundColor = "#f4f4f5"
+redColor = "#dc2626"
+greenColor = "#15803d"
+orangeColor = "#b45309"
+chartCategoricalColors = ["#1f3d94", "#8a8a8a", "#b45309", "#0f766e", "#c4c4c8", "#525252", "#6d83c4"]
+
+[theme.sidebar]
+backgroundColor = "#f4f4f5"
+secondaryBackgroundColor = "#ffffff"
+headingFontSizes = ["1rem", "0.9375rem", "0.875rem", "0.8125rem", "0.8125rem", "0.8125rem"]
+headingFontWeights = [500, 500, 500, 500, 500, 500]

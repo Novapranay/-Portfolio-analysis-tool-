@@ -270,3 +270,17 @@ class ThinkingLog:
 
 def agent_file_stem(code: str, name: str) -> str:
     return f"{code.lower()}_{name.lower().replace(' ', '_').replace('-', '')}"
+
+
+# ---------------------------------------------------------------- plain words for clients (reporter and dashboard)
+PLAIN = {"stay": "Stay as you are", "advisor_full_switch": "The advisor's full switch",
+         "new_money_only": "Keep what you have; send new savings to the new plan",
+         "selective_switch": "Switch only what pays for itself", "tax_smart": "Tax-smart switch (exit calendar)",
+         "chunked": "Switch in chunks", "same_fund_direct": "Same funds, direct plans (keep the managers)"}
+
+# sensitivity labels (A9) in plain words
+PRETTY = {"alpha +1%": "the active fund beating the index by 1% a year", "alpha -1%": "the active fund lagging by 1%",
+          "equity -2%": "equity returns 2% lower", "equity +2%": "equity returns 2% higher",
+          "inflation +1%": "inflation 1% higher", "inflation -1%": "inflation 1% lower",
+          "retire 3y earlier": "retiring 3 years earlier", "retire 3y later": "retiring 3 years later",
+          "LTCG 15%": "LTCG tax rising to 15%", "slab +5 pts": "slab rates 5 points higher", "seed 43": "a new random seed"}

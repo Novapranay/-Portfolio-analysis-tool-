@@ -11,7 +11,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-from .common import ThinkingLog, inr, lakh, md_table, pct  # noqa: E402
+from .common import PLAIN, PRETTY, ThinkingLog, inr, lakh, md_table, pct  # noqa: E402
 
 C_STAY, C_PICK, C_ADV = "#6b7280", "#2563eb", "#d97706"
 
@@ -24,10 +24,6 @@ def _age(ages: dict, a) -> dict:
     return {}
 
 
-PLAIN = {"stay": "Stay as you are", "advisor_full_switch": "The advisor's full switch",
-         "new_money_only": "Keep what you have; send new savings to the new plan",
-         "selective_switch": "Switch only what pays for itself", "tax_smart": "Tax-smart switch (exit calendar)",
-         "chunked": "Switch in chunks", "same_fund_direct": "Same funds, direct plans (keep the managers)"}
 
 
 def _kind(e: dict) -> str:
@@ -262,11 +258,6 @@ def proposal_pdf(case: dict, path: Path):
     y -= 0.02
     flips = rec.get("flips") or []
     th = rec.get("thresholds") or {}
-    PRETTY = {"alpha +1%": "the active fund beating the index by 1% a year", "alpha -1%": "the active fund lagging by 1%",
-              "equity -2%": "equity returns 2% lower", "equity +2%": "equity returns 2% higher",
-              "inflation +1%": "inflation 1% higher", "inflation -1%": "inflation 1% lower",
-              "retire 3y earlier": "retiring 3 years earlier", "retire 3y later": "retiring 3 years later",
-              "LTCG 15%": "LTCG tax rising to 15%", "slab +5 pts": "slab rates 5 points higher", "seed 43": "a new random seed"}
     txt = ("Holds under every sensitivity tested (equity ±2%, inflation ±1%, active-fund alpha ±1%, retirement ±3 years, "
            "LTCG 15%, slab +5 points, a new random seed)." if not flips else
            "Changes under: " + "; ".join(PRETTY.get(f, f) for f in flips) + ".")
