@@ -12,6 +12,8 @@ Sokolovsky (@heydamir, https://github.com/heydamir/unslop, CC BY 4.0):
 - Character: frank, exact, unhurried.
 - World:     a chartered accountant's ledger and a bank passbook: ruled columns,
              figures in ink, rupees in lakh and crore.
+- Theme:     dark graphite (Pranay's choice): surfaces stay grey, the ink accent is lifted
+             to a lighter blue so it keeps its contrast, the primary button is off-white.
 - Moments:   the wealth fan (staying put in pencil grey, the recommendation in ink,
              the P10 at 80 that the decision rests on marked) and the strategy ranking.
 - Signature: every key figure is a "stay → pick" pair, pencil to ink.
@@ -37,17 +39,19 @@ RUNS = ROOT / "runs"
 
 st.set_page_config(page_title="Portfolio Transition Intelligence", layout="wide")
 
-# ------------------------------------------------------------------ tokens (light graphite ramp, one ink accent)
-INK, INK_SOFT = "#1f3d94", "rgba(31,61,148,0.12)"
-PENCIL, PENCIL_SOFT = "#8a8a8a", "rgba(115,115,115,0.14)"
-T1, T2, T3, LINE, GRID = "#171717", "#525252", "#737373", "rgba(23,23,23,0.08)", "#ececee"
+# ------------------------------------------------------------------ tokens (dark graphite ramp, one ink accent)
+INK, INK_SOFT = "#7d9be6", "rgba(125,155,230,0.16)"
+PENCIL, PENCIL_SOFT = "#8e8e94", "rgba(161,161,166,0.10)"
+T1, T2, T3, LINE, GRID = "#ededed", "#a1a1a6", "#85858b", "rgba(237,237,237,0.08)", "#232326"
+MARK, ZERO = "#3a3a3e", "#5a5a60"   # the age-80 rule and the zero line
 MONO = "IBM Plex Mono, ui-monospace, monospace"
 SANS = "IBM Plex Sans, system-ui, sans-serif"
 
 CSS = """
 <style>
-:root{--bg:#fafafa;--card:#fff;--raised:#f4f4f5;--line:rgba(23,23,23,.08);--t1:#171717;--t2:#525252;--t3:#737373;
---ink:#1f3d94;--ink-soft:rgba(31,61,148,.08);--pos:#15803d;--neg:#dc2626;--warn:#b45309;
+:root{--bg:#141415;--card:#19191b;--raised:#232325;--deep:#0f0f10;--line:rgba(237,237,237,.08);--line2:rgba(237,237,237,.2);
+--t1:#ededed;--t2:#a1a1a6;--t3:#85858b;--ink:#7d9be6;--ink-soft:rgba(125,155,230,.1);--pos:#4cc38a;--neg:#e5484d;
+--warn:#e0a050;--bar:#4a4a50;--bar-dim:#2e2e32;
 --mono:'IBM Plex Mono',ui-monospace,monospace;--ease:cubic-bezier(.22,1,.36,1)}
 .block-container{padding:32px 32px 64px!important;max-width:1440px}
 header[data-testid="stHeader"]{background:transparent}
@@ -66,9 +70,9 @@ section[data-testid="stSidebar"] .block-container,[data-testid="stSidebarContent
 [data-testid="stSidebar"] [data-testid="stRadioOption"]{display:flex;align-items:center;width:100%;min-height:36px;
  padding:0 12px;margin:0;border-radius:8px;border:1px solid transparent;box-sizing:border-box;cursor:pointer;
  transition:background-color .15s var(--ease),border-color .15s var(--ease)}
-[data-testid="stSidebar"] [data-testid="stRadioOption"]:hover{background:rgba(23,23,23,.04)}
-[data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"]{background:#fff;border-color:var(--line);
- box-shadow:0 1px 2px rgba(0,0,0,.05)}
+[data-testid="stSidebar"] [data-testid="stRadioOption"]:hover{background:rgba(237,237,237,.04)}
+[data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"]{background:var(--raised);
+ border-color:var(--line);box-shadow:inset 0 1px 0 rgba(255,255,255,.06)}
 [data-testid="stSidebar"] [data-testid="stRadioOption"] > div > div:not([data-testid]){display:none}
 [data-testid="stSidebar"] [data-testid="stRadioOption"] p{font-size:14px;color:var(--t2);margin:0}
 [data-testid="stSidebar"] [data-testid="stRadioOption"][data-selected="true"] p{color:var(--t1);font-weight:500}
@@ -82,6 +86,11 @@ div[data-testid="stVerticalBlockBorderWrapper"][style*="border"]{background:var(
 .stMarkdown td{border-bottom:1px solid var(--line);padding:8px 12px;font-variant-numeric:tabular-nums}
 .stMarkdown table tr:last-child td{border-bottom:0}
 code{font-size:.85em}
+[data-testid="stBaseButton-primary"]{background:#ededed!important;border-color:#ededed!important;color:#141415!important;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+[data-testid="stBaseButton-primary"] p{color:#141415!important;font-weight:500}
+[data-testid="stBaseButton-primary"]:hover{background:#ffffff!important;border-color:#ffffff!important}
+[data-testid="stSidebar"]{border-right:1px solid var(--line)}
 
 /* ---------- custom pieces ---------- */
 .p-head{margin:0 0 24px}
@@ -106,13 +115,13 @@ code{font-size:.85em}
 .p-list li{margin:0!important}
 .p-list li{display:flex;gap:10px;font-size:14px;line-height:20px;color:var(--t2);padding:8px 0;border-top:1px solid var(--line)}
 .p-list li:first-child{border-top:0;padding-top:0}
-.dot{flex:0 0 8px;width:8px;height:8px;border-radius:50%;margin-top:6px;background:#c4c4c8}
-.dot.pos{background:#16a34a}.dot.warn{background:#d97706}.dot.neg{background:var(--neg)}.dot.ink{background:var(--ink)}
+.dot{flex:0 0 8px;width:8px;height:8px;border-radius:50%;margin-top:6px;background:#5a5a60}
+.dot.pos{background:var(--pos)}.dot.warn{background:var(--warn)}.dot.neg{background:var(--neg)}.dot.ink{background:var(--ink)}
 .p-notice{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:12px;background:var(--card);
  padding:12px 16px;font-size:14px;color:var(--t1);margin:0 0 16px}
 .p-key{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--t2);margin:0 0 8px}
 .p-key i{display:inline-block;width:16px;height:2px;vertical-align:middle;margin-right:8px;background:var(--ink)}
-.p-key i.pencil{background:#8a8a8a}
+.p-key i.pencil{background:#8e8e94}
 .p-key span.note{color:var(--t3);font-family:var(--mono);font-size:12px}
 /* strategy ranking: a list with thin bars */
 .p-rank{display:flex;flex-direction:column}
@@ -122,9 +131,9 @@ code{font-size:.85em}
 .p-rank .name{font-size:14px;color:var(--t1)}
 .p-rank .name small{display:block;font-family:var(--mono);font-size:12px;color:var(--t3);margin-top:4px}
 .p-rank .bar{height:6px;border-radius:3px;background:var(--raised)}
-.p-rank .bar span{display:block;height:6px;border-radius:3px;background:#c4c4c8}
+.p-rank .bar span{display:block;height:6px;border-radius:3px;background:var(--bar)}
 .p-rank .row.pick .bar span{background:var(--ink)}
-.p-rank .row.fail .bar span{background:#e4e4e7}
+.p-rank .row.fail .bar span{background:var(--bar-dim)}
 .p-rank .val{font-variant-numeric:tabular-nums;font-size:15px;text-align:right;color:var(--t1)}
 .p-rank .row.pick .val{font-weight:500}
 .fail-text{color:var(--neg)}
@@ -133,10 +142,10 @@ code{font-size:.85em}
 .p-ledger .r{display:grid;grid-template-columns:1fr 160px 140px;gap:16px;align-items:center;padding:10px 0;
  border-top:1px solid var(--line);font-size:14px;color:var(--t2)}
 .p-ledger .r:first-child{border-top:0}
-.p-ledger .r.total{color:var(--t1);font-weight:500;border-top:1px solid rgba(23,23,23,.24)}
+.p-ledger .r.total{color:var(--t1);font-weight:500;border-top:1px solid var(--line2)}
 .p-ledger .amt{text-align:right;font-variant-numeric:tabular-nums;color:var(--t1)}
 .p-ledger .bar{height:6px;border-radius:3px;background:var(--raised)}
-.p-ledger .bar span{display:block;height:6px;border-radius:3px;background:#9a9aa0}
+.p-ledger .bar span{display:block;height:6px;border-radius:3px;background:var(--bar)}
 /* tables */
 .p-tablewrap{overflow:auto;border:1px solid var(--line);border-radius:12px;background:var(--card);margin:0 0 16px}
 .p-table{border-collapse:collapse;width:100%;font-size:13px}
@@ -299,7 +308,7 @@ def fan_chart(ink_name: str, ink_fan: dict, grey_name: str, grey_fan: dict | Non
            alt.Tooltip("p90:Q", title="P90, ₹ Cr", format=",.2f")]
     layers.append(alt.Chart(df).mark_rule(opacity=0).encode(x=x, tooltip=tip))
     if mark_age is not None:
-        layers.append(alt.Chart(pd.DataFrame({"age": [mark_age]})).mark_rule(color="#d4d4d8", strokeWidth=1).encode(x=x))
+        layers.append(alt.Chart(pd.DataFrame({"age": [mark_age]})).mark_rule(color=MARK, strokeWidth=1).encode(x=x))
         at = df.loc[(df.age - mark_age).abs() < 0.26].groupby("role").first().reset_index()
         at["lbl"] = at.p10.map(lambda v: lakh(v * 1e7))
         for role, col, dy in (("grey", PENCIL, 14), ("ink", INK, -12)):
@@ -539,9 +548,9 @@ with tabs[2]:
         if lines:
             ld = pd.DataFrame(lines)
             hs = list(dict.fromkeys(ld.holding))
-            pal = [INK, "#b45309", "#0f766e", PENCIL, "#6d83c4", "#525252"][:len(hs)]
+            pal = [INK, "#e0a050", "#4fb8a8", PENCIL, "#c9b28a", "#d4d4d8"][:len(hs)]
             ch = alt.layer(
-                alt.Chart(pd.DataFrame({"y": [0]})).mark_rule(color="#a1a1aa", strokeWidth=1).encode(y="y:Q"),
+                alt.Chart(pd.DataFrame({"y": [0]})).mark_rule(color=ZERO, strokeWidth=1).encode(y="y:Q"),
                 alt.Chart(ld).mark_line(strokeWidth=2).encode(
                     x=alt.X("year:Q", title="Years from today", axis=alt.Axis(grid=False, tickCount=10)),
                     y=alt.Y("gap:Q", title=None, axis=alt.Axis(labelExpr="'₹' + datum.label + ' L'", tickCount=5)),

@@ -1,5 +1,5 @@
 # Dashboard theme. Direction (see the comment at the top of app.py): a CA's ledger and a bank passbook.
-# Neutral graphite surfaces, one ink accent, IBM Plex Sans for the interface and IBM Plex Mono for figures.
+# Dark graphite surfaces, one ink accent (lifted to a lighter blue for contrast), IBM Plex Sans for the interface and IBM Plex Mono for figures.
 # Fonts load from Google Fonts; offline, the browser falls back to its own sans-serif and monospace.
 
 [client]
@@ -9,15 +9,15 @@ toolbarMode = "viewer"
 gatherUsageStats = false
 
 [theme]
-base = "light"
-primaryColor = "#1f3d94"
-backgroundColor = "#fafafa"
-secondaryBackgroundColor = "#f4f4f5"
-textColor = "#171717"
-linkColor = "#1f3d94"
-borderColor = "#e7e7e9"
-dataframeBorderColor = "#e7e7e9"
-dataframeHeaderBackgroundColor = "#f4f4f5"
+base = "dark"
+primaryColor = "#7d9be6"
+backgroundColor = "#141415"
+secondaryBackgroundColor = "#232325"
+textColor = "#ededed"
+linkColor = "#8aa6ec"
+borderColor = "#2a2a2d"
+dataframeBorderColor = "#2a2a2d"
+dataframeHeaderBackgroundColor = "#1d1d1f"
 showWidgetBorder = true
 showSidebarBorder = true
 baseRadius = "8px"
@@ -29,14 +29,14 @@ headingFontSizes = ["1.75rem", "1.25rem", "1rem", "0.9375rem", "0.875rem", "0.87
 baseFontSize = 15
 metricValueFontSize = "28px"
 metricValueFontWeight = 500
-codeBackgroundColor = "#f4f4f5"
-redColor = "#dc2626"
-greenColor = "#15803d"
-orangeColor = "#b45309"
-chartCategoricalColors = ["#1f3d94", "#8a8a8a", "#b45309", "#0f766e", "#c4c4c8", "#525252", "#6d83c4"]
+codeBackgroundColor = "#1d1d1f"
+redColor = "#e5484d"
+greenColor = "#4cc38a"
+orangeColor = "#e0a050"
+chartCategoricalColors = ["#7d9be6", "#8e8e94", "#e0a050", "#4fb8a8", "#4a4a50", "#d4d4d8", "#c9b28a"]
 
 [theme.sidebar]
-backgroundColor = "#f4f4f5"
-secondaryBackgroundColor = "#ffffff"
+backgroundColor = "#0f0f10"
+secondaryBackgroundColor = "#19191b"
 headingFontSizes = ["1rem", "0.9375rem", "0.875rem", "0.8125rem", "0.8125rem", "0.8125rem"]
 headingFontWeights = [500, 500, 500, 500, 500, 500]
